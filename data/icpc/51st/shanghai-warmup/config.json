@@ -1,0 +1,86 @@
+{
+  "contest_name": {
+    "fallback_lang": "zh-CN",
+    "texts": {
+      "zh-CN": "「华为杯」第 51 届 ICPC 国际大学生程序设计竞赛区域赛上海站 - 热身赛",
+      "en": "The \"Huawei Cup\" 51st ICPC Asia Shanghai Regional Contest Warmup"
+    }
+  },
+  "start_time": 1796454000000,
+  "end_time": 1796461200000,
+  "penalty": 1200,
+  "frozen_time": 1800,
+  "problems": [
+    {
+      "id": "0",
+      "label": "A",
+      "balloon_color": {
+        "color": "#000000",
+        "background_color": "#ff0000"
+      }
+    },
+    {
+      "id": "1",
+      "label": "B",
+      "balloon_color": {
+        "color": "#000000",
+        "background_color": "#90ee90"
+      }
+    },
+    {
+      "id": "2",
+      "label": "C",
+      "balloon_color": {
+        "color": "#000000",
+        "background_color": "#000000"
+      }
+    },
+    {
+      "id": "3",
+      "label": "D",
+      "balloon_color": {
+        "color": "#000000",
+        "background_color": "#0000ff"
+      }
+    }
+  ],
+  "status_time_display": {
+    "correct": true,
+    "incorrect": true,
+    "pending": true
+  },
+  "medal": {
+    "official": {
+      "gold": 36,
+      "silver": 72,
+      "bronze": 108
+    }
+  },
+  "group": {
+    "official": "正式队伍",
+    "unofficial": "打星队伍",
+    "girl": "女队"
+  },
+  "logo": {
+    "preset": "ICPC"
+  },
+  "banner": {
+    "url": "icpc/51st/shanghai-warmup/contest/banner.png",
+    "mime": "image/png",
+    "width": 2400,
+    "height": 277
+  },
+  "options": {
+    "enable_organization": true,
+    "submission_timestamp_unit": "millisecond",
+    "organization_logo_template": {
+      "url": "https://r2.xcpcio.com/images/icpc/51st/shanghai/organizations/${organization_id}.png"
+    }
+  },
+  "organizations": {
+    "url": "organizations.json"
+  },
+  "seat_map": {
+    "url": "seat_map.json"
+  }
+}
