@@ -9,9 +9,9 @@
       "张浩"
     ],
     "coaches": "叶海荣",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "A区"
   },
   {
@@ -24,9 +24,9 @@
       "郭翀"
     ],
     "coaches": "祝胜林",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "A区"
   },
   {
@@ -39,9 +39,9 @@
       "李名骕"
     ],
     "coaches": "左劼",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "A区"
   },
   {
@@ -54,9 +54,9 @@
       "彭 鑫"
     ],
     "coaches": "王智",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "A区"
   },
   {
@@ -69,9 +69,9 @@
       "岑明壤"
     ],
     "coaches": "韦婷",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "A区"
   },
   {
@@ -84,9 +84,9 @@
       "何润元"
     ],
     "coaches": "马晨昊",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "A区"
   },
   {
@@ -99,9 +99,9 @@
       "李南锡"
     ],
     "coaches": "俞勇",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "A区"
   },
   {
@@ -114,9 +114,9 @@
       "喻洋"
     ],
     "coaches": "徐承志",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "A区"
   },
   {
@@ -129,9 +129,9 @@
       "朱家辉"
     ],
     "coaches": "韩姗姗",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "A区"
   },
   {
@@ -144,9 +144,9 @@
       "许倬钒"
     ],
     "coaches": "陈智",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "A区"
   },
   {
@@ -159,9 +159,9 @@
       "杨智杰"
     ],
     "coaches": "杨亚",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "A区"
   },
   {
@@ -174,9 +174,9 @@
       "谢俊喆"
     ],
     "coaches": "郭新友",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "A区"
   },
   {
@@ -189,9 +189,9 @@
       "胡明道"
     ],
     "coaches": "周健",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "A区"
   },
   {
@@ -204,9 +204,9 @@
       "梁梓豪"
     ],
     "coaches": "万海",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "A区"
   },
   {
@@ -219,9 +219,9 @@
       "陈可佳"
     ],
     "coaches": "陈旭龙",
-    "official": false,
-    "unofficial": 1,
-    "girl": false,
+    "group": [
+      "unofficial"
+    ],
     "location": "A区"
   },
   {
@@ -234,9 +234,9 @@
       "罗天祎"
     ],
     "coaches": "宋若鹏",
-    "official": false,
-    "unofficial": 1,
-    "girl": false,
+    "group": [
+      "unofficial"
+    ],
     "location": "A区"
   },
   {
@@ -249,9 +249,9 @@
       "高子烽"
     ],
     "coaches": "唐琳琳",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "A区"
   },
   {
@@ -264,9 +264,9 @@
       "孙书航"
     ],
     "coaches": "杜育根",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "A区"
   },
   {
@@ -279,9 +279,9 @@
       "蔡智铠"
     ],
     "coaches": "赵睿",
-    "official": false,
-    "unofficial": 1,
-    "girl": false,
+    "group": [
+      "unofficial"
+    ],
     "location": "A区"
   },
   {
@@ -294,9 +294,9 @@
       "钟舒晴"
     ],
     "coaches": "计培良",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "A区"
   },
   {
@@ -309,9 +309,9 @@
       "林嘉亮"
     ],
     "coaches": "柯海丰",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "A区"
   },
   {
@@ -324,9 +324,9 @@
       "孙秋延"
     ],
     "coaches": "鹿旭东",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "A区"
   },
   {
@@ -339,9 +339,9 @@
       "杨洋"
     ],
     "coaches": "陈茂彬",
-    "official": false,
-    "unofficial": 1,
-    "girl": false,
+    "group": [
+      "unofficial"
+    ],
     "location": "A区"
   },
   {
@@ -354,9 +354,9 @@
       "王啸烽"
     ],
     "coaches": "刘小锋",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "A区"
   },
   {
@@ -369,9 +369,9 @@
       "王奕然"
     ],
     "coaches": "傅仰耿",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "A区"
   },
   {
@@ -384,9 +384,9 @@
       "张泽鑫"
     ],
     "coaches": "陈广明",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "A区"
   },
   {
@@ -399,9 +399,9 @@
       "李浩"
     ],
     "coaches": "徐龙琴",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "A区"
   },
   {
@@ -414,9 +414,9 @@
       "苏弘烨"
     ],
     "coaches": "尹良泽",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "A区"
   },
   {
@@ -429,9 +429,9 @@
       "林家栋"
     ],
     "coaches": "陈志",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "A区"
   },
   {
@@ -444,9 +444,9 @@
       "何智恒"
     ],
     "coaches": "张修军",
-    "official": false,
-    "unofficial": 1,
-    "girl": false,
+    "group": [
+      "unofficial"
+    ],
     "location": "A区"
   },
   {
@@ -459,9 +459,9 @@
       "邱自臻"
     ],
     "coaches": "王晓鹏",
-    "official": false,
-    "unofficial": 1,
-    "girl": false,
+    "group": [
+      "unofficial"
+    ],
     "location": "A区"
   },
   {
@@ -474,9 +474,9 @@
       "李晨冉"
     ],
     "coaches": "詹锋",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "A区"
   },
   {
@@ -489,9 +489,9 @@
       "邹忠奇"
     ],
     "coaches": "马骏",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "A区"
   },
   {
@@ -504,9 +504,9 @@
       "徐慕政"
     ],
     "coaches": "杨亚",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "A区"
   },
   {
@@ -519,9 +519,9 @@
       "刘丰恺"
     ],
     "coaches": "冯启龙",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "A区"
   },
   {
@@ -534,9 +534,9 @@
       "骆其"
     ],
     "coaches": "陈茂彬",
-    "official": false,
-    "unofficial": 1,
-    "girl": false,
+    "group": [
+      "unofficial"
+    ],
     "location": "A区"
   },
   {
@@ -549,9 +549,9 @@
       "陈品文"
     ],
     "coaches": "陈叶芳",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "A区"
   },
   {
@@ -564,9 +564,9 @@
       "秦天俊"
     ],
     "coaches": "宋若鹏",
-    "official": false,
-    "unofficial": 1,
-    "girl": false,
+    "group": [
+      "unofficial"
+    ],
     "location": "A区"
   },
   {
@@ -579,9 +579,9 @@
       "方柏仲"
     ],
     "coaches": "吴迎笑",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "A区"
   },
   {
@@ -594,9 +594,9 @@
       "蒋文涛"
     ],
     "coaches": "王子民",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "A区"
   },
   {
@@ -609,9 +609,9 @@
       "杨乔棚"
     ],
     "coaches": "罗杰",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "A区"
   },
   {
@@ -624,9 +624,9 @@
       "袁煌峻"
     ],
     "coaches": "陈茂彬",
-    "official": false,
-    "unofficial": 1,
-    "girl": false,
+    "group": [
+      "unofficial"
+    ],
     "location": "A区"
   },
   {
@@ -639,9 +639,9 @@
       "陈涣焕"
     ],
     "coaches": "余立功",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "A区"
   },
   {
@@ -654,9 +654,9 @@
       "章霄宇"
     ],
     "coaches": "闻育",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "A区"
   },
   {
@@ -669,9 +669,9 @@
       "张能"
     ],
     "coaches": "吴磊",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "A区"
   },
   {
@@ -684,9 +684,9 @@
       "郑上锟"
     ],
     "coaches": "李闽溟",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "A区"
   },
   {
@@ -699,9 +699,9 @@
       "兰博望"
     ],
     "coaches": "韩建民",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "A区"
   },
   {
@@ -714,9 +714,9 @@
       "吴乐毅"
     ],
     "coaches": "刘明",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "A区"
   },
   {
@@ -729,9 +729,9 @@
       "陈佳林"
     ],
     "coaches": "詹锋",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "A区"
   },
   {
@@ -744,9 +744,9 @@
       "房田峰"
     ],
     "coaches": "刘小锋",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "A区"
   },
   {
@@ -759,9 +759,9 @@
       "陈景钧"
     ],
     "coaches": "胡永良",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "A区"
   },
   {
@@ -774,9 +774,9 @@
       "魏廷锋"
     ],
     "coaches": "张鉴新",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "A区"
   },
   {
@@ -789,9 +789,9 @@
       "郑昊驰"
     ],
     "coaches": "祝胜林",
-    "official": false,
-    "unofficial": 1,
-    "girl": false,
+    "group": [
+      "unofficial"
+    ],
     "location": "B区"
   },
   {
@@ -804,9 +804,9 @@
       "吴晓阳"
     ],
     "coaches": "容振邦",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "B区"
   },
   {
@@ -819,9 +819,9 @@
       "邹磊洋"
     ],
     "coaches": "屠添翼",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "B区"
   },
   {
@@ -834,9 +834,9 @@
       "戈志隆"
     ],
     "coaches": "陈英",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "B区"
   },
   {
@@ -849,9 +849,9 @@
       "廖凌翔"
     ],
     "coaches": "骆斯文",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "B区"
   },
   {
@@ -864,9 +864,9 @@
       "杨春昊"
     ],
     "coaches": "国林",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "B区"
   },
   {
@@ -879,9 +879,9 @@
       "夏铭浩"
     ],
     "coaches": "陈志",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "B区"
   },
   {
@@ -894,9 +894,9 @@
       "张训然"
     ],
     "coaches": "郑珺",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "B区"
   },
   {
@@ -909,9 +909,9 @@
       "周峻锋"
     ],
     "coaches": "刘兰",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "B区"
   },
   {
@@ -924,9 +924,9 @@
       "柳徐吉"
     ],
     "coaches": "李钧",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "B区"
   },
   {
@@ -939,9 +939,9 @@
       "马嘉豪"
     ],
     "coaches": "罗迅",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "B区"
   },
   {
@@ -954,9 +954,9 @@
       "林耐"
     ],
     "coaches": "杨超",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "B区"
   },
   {
@@ -969,9 +969,9 @@
       "廖铭源"
     ],
     "coaches": "吴舜歆",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "B区"
   },
   {
@@ -984,9 +984,9 @@
       "王一学"
     ],
     "coaches": "周春樵",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "B区"
   },
   {
@@ -999,9 +999,9 @@
       "王子豪"
     ],
     "coaches": "傅仰耿",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "B区"
   },
   {
@@ -1014,9 +1014,9 @@
       "丁汉彬"
     ],
     "coaches": "黄再祥",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "B区"
   },
   {
@@ -1029,9 +1029,9 @@
       "李雨轩"
     ],
     "coaches": "唐博",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "B区"
   },
   {
@@ -1044,9 +1044,9 @@
       "陈惠琼"
     ],
     "coaches": "郑琪",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "B区"
   },
   {
@@ -1059,9 +1059,9 @@
       "周轩熠"
     ],
     "coaches": "王灿",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "B区"
   },
   {
@@ -1074,9 +1074,9 @@
       "宋锦儒"
     ],
     "coaches": "梁冠健",
-    "official": false,
-    "unofficial": 1,
-    "girl": false,
+    "group": [
+      "unofficial"
+    ],
     "location": "B区"
   },
   {
@@ -1089,9 +1089,9 @@
       "范涛"
     ],
     "coaches": "徐洪珍",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "B区"
   },
   {
@@ -1104,9 +1104,9 @@
       "卢逸荣"
     ],
     "coaches": "陈旭龙",
-    "official": false,
-    "unofficial": 1,
-    "girl": false,
+    "group": [
+      "unofficial"
+    ],
     "location": "B区"
   },
   {
@@ -1119,9 +1119,9 @@
       "周亚男"
     ],
     "coaches": "饶浩",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "B区"
   },
   {
@@ -1134,9 +1134,9 @@
       "林泰良"
     ],
     "coaches": "肖如良",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "B区"
   },
   {
@@ -1149,9 +1149,9 @@
       "李高飞"
     ],
     "coaches": "张修军",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "B区"
   },
   {
@@ -1164,9 +1164,9 @@
       "邹品聪"
     ],
     "coaches": "林文水",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "B区"
   },
   {
@@ -1179,9 +1179,9 @@
       "吴慧一"
     ],
     "coaches": "黄龙军",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "B区"
   },
   {
@@ -1194,9 +1194,9 @@
       "徐靖琦"
     ],
     "coaches": "邓佳",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "B区"
   },
   {
@@ -1209,9 +1209,9 @@
       "毛宝文"
     ],
     "coaches": "张嘉",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "B区"
   },
   {
@@ -1224,9 +1224,9 @@
       "张锐"
     ],
     "coaches": "陈旭龙",
-    "official": false,
-    "unofficial": 1,
-    "girl": false,
+    "group": [
+      "unofficial"
+    ],
     "location": "B区"
   },
   {
@@ -1239,9 +1239,9 @@
       "王一丁"
     ],
     "coaches": "刘淼",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "B区"
   },
   {
@@ -1254,9 +1254,9 @@
       "秦浩越"
     ],
     "coaches": "王和兴",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "B区"
   },
   {
@@ -1269,9 +1269,9 @@
       "金智宇"
     ],
     "coaches": "刘福泉",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "B区"
   },
   {
@@ -1284,9 +1284,9 @@
       "高延子鹏"
     ],
     "coaches": "徐鹏飞",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "B区"
   },
   {
@@ -1299,9 +1299,9 @@
       "杨洋"
     ],
     "coaches": "陈智",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "B区"
   },
   {
@@ -1314,9 +1314,9 @@
       "韩英姿"
     ],
     "coaches": "叶梦杰",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "B区"
   },
   {
@@ -1329,9 +1329,9 @@
       "张皓然"
     ],
     "coaches": "戴经国",
-    "official": false,
-    "unofficial": 1,
-    "girl": false,
+    "group": [
+      "unofficial"
+    ],
     "location": "B区"
   },
   {
@@ -1344,9 +1344,9 @@
       "郝舒扬"
     ],
     "coaches": "倪庆剑",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "B区"
   },
   {
@@ -1359,9 +1359,9 @@
       "杨幸龙"
     ],
     "coaches": "邹春然",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "B区"
   },
   {
@@ -1374,9 +1374,9 @@
       "马承乾"
     ],
     "coaches": "林文水",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "B区"
   },
   {
@@ -1389,9 +1389,9 @@
       "杨博乔"
     ],
     "coaches": "唐博",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "B区"
   },
   {
@@ -1404,9 +1404,9 @@
       "向宇飞"
     ],
     "coaches": "李泓澍",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "B区"
   },
   {
@@ -1419,9 +1419,9 @@
       "沈钊诚"
     ],
     "coaches": "陈茂彬",
-    "official": false,
-    "unofficial": 1,
-    "girl": false,
+    "group": [
+      "unofficial"
+    ],
     "location": "B区"
   },
   {
@@ -1434,9 +1434,9 @@
       "沈志恒"
     ],
     "coaches": "刘杰",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "B区"
   },
   {
@@ -1449,9 +1449,9 @@
       "齐浩均"
     ],
     "coaches": "吴舜歆",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "B区"
   },
   {
@@ -1464,9 +1464,9 @@
       "舒浩轩"
     ],
     "coaches": "陈梓豪",
-    "official": false,
-    "unofficial": 1,
-    "girl": false,
+    "group": [
+      "unofficial"
+    ],
     "location": "B区"
   },
   {
@@ -1479,9 +1479,9 @@
       "蔡昊润"
     ],
     "coaches": "马骏",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "B区"
   },
   {
@@ -1494,9 +1494,9 @@
       "李梓灏"
     ],
     "coaches": "孙宣东",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "B区"
   },
   {
@@ -1509,9 +1509,9 @@
       "陈君霖"
     ],
     "coaches": "陈茂彬",
-    "official": false,
-    "unofficial": 1,
-    "girl": false,
+    "group": [
+      "unofficial"
+    ],
     "location": "B区"
   },
   {
@@ -1524,9 +1524,9 @@
       "葛轩铭"
     ],
     "coaches": "李佳",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "B区"
   },
   {
@@ -1539,9 +1539,9 @@
       "吴宇扬"
     ],
     "coaches": "常化文",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "B区"
   },
   {
@@ -1554,9 +1554,9 @@
       "张城玮"
     ],
     "coaches": "孙大烈",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "B区"
   },
   {
@@ -1569,9 +1569,9 @@
       "彭俊朗"
     ],
     "coaches": "丘凯伦",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "C区"
   },
   {
@@ -1584,9 +1584,9 @@
       "杜佳蔚"
     ],
     "coaches": "杨骏",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "C区"
   },
   {
@@ -1599,9 +1599,9 @@
       "韦锦成"
     ],
     "coaches": "陈梓豪",
-    "official": false,
-    "unofficial": 1,
-    "girl": false,
+    "group": [
+      "unofficial"
+    ],
     "location": "C区"
   },
   {
@@ -1614,9 +1614,9 @@
       "高俊杰"
     ],
     "coaches": "刘卫平 侯睿",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "C区"
   },
   {
@@ -1629,9 +1629,9 @@
       "彭程"
     ],
     "coaches": "史继筠",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "C区"
   },
   {
@@ -1644,9 +1644,9 @@
       "吴明恩"
     ],
     "coaches": "王子民",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "C区"
   },
   {
@@ -1659,9 +1659,9 @@
       "常铭"
     ],
     "coaches": "杨鹏",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "C区"
   },
   {
@@ -1674,9 +1674,9 @@
       "苏昱霖"
     ],
     "coaches": "陈旭龙",
-    "official": false,
-    "unofficial": 1,
-    "girl": false,
+    "group": [
+      "unofficial"
+    ],
     "location": "C区"
   },
   {
@@ -1689,9 +1689,9 @@
       "战翔宇"
     ],
     "coaches": "张锋",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "C区"
   },
   {
@@ -1704,9 +1704,9 @@
       "黄子君"
     ],
     "coaches": "董文永",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "C区"
   },
   {
@@ -1719,9 +1719,9 @@
       "赵哲宇"
     ],
     "coaches": "陈旭龙",
-    "official": false,
-    "unofficial": 1,
-    "girl": false,
+    "group": [
+      "unofficial"
+    ],
     "location": "C区"
   },
   {
@@ -1734,9 +1734,9 @@
       "陈荧荧"
     ],
     "coaches": "田小霞",
-    "official": false,
-    "unofficial": 1,
-    "girl": false,
+    "group": [
+      "unofficial"
+    ],
     "location": "C区"
   },
   {
@@ -1749,9 +1749,9 @@
       "陈昕亮"
     ],
     "coaches": "肖如良",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "C区"
   },
   {
@@ -1764,9 +1764,9 @@
       "蒋国华"
     ],
     "coaches": "叶俊民",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "C区"
   },
   {
@@ -1779,9 +1779,9 @@
       "张文杰"
     ],
     "coaches": "霍颖瑜",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "C区"
   },
   {
@@ -1794,9 +1794,9 @@
       "罗伟杰"
     ],
     "coaches": "李熹",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "C区"
   },
   {
@@ -1809,9 +1809,9 @@
       "许兴城"
     ],
     "coaches": "夏军宝",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "C区"
   },
   {
@@ -1824,9 +1824,9 @@
       "周子羽"
     ],
     "coaches": "孙未未",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "C区"
   },
   {
@@ -1839,9 +1839,9 @@
       "陈荣泽"
     ],
     "coaches": "陈志",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "C区"
   },
   {
@@ -1854,9 +1854,9 @@
       "徐兆恺"
     ],
     "coaches": "孙未未",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "C区"
   },
   {
@@ -1869,9 +1869,9 @@
       "彭鸿祥"
     ],
     "coaches": "王子民",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "C区"
   },
   {
@@ -1884,9 +1884,9 @@
       "谢佳贤"
     ],
     "coaches": "王晓鹏",
-    "official": false,
-    "unofficial": 1,
-    "girl": false,
+    "group": [
+      "unofficial"
+    ],
     "location": "C区"
   },
   {
@@ -1899,9 +1899,9 @@
       "陈嘉鑫"
     ],
     "coaches": "田小霞",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "C区"
   },
   {
@@ -1914,9 +1914,9 @@
       "张昱东"
     ],
     "coaches": "王和兴",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "C区"
   },
   {
@@ -1929,9 +1929,9 @@
       "胡欢"
     ],
     "coaches": "陈旭龙",
-    "official": false,
-    "unofficial": 1,
-    "girl": false,
+    "group": [
+      "unofficial"
+    ],
     "location": "C区"
   },
   {
@@ -1944,9 +1944,9 @@
       "罗毅锐"
     ],
     "coaches": "杨亚",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "C区"
   },
   {
@@ -1959,9 +1959,9 @@
       "李扬帆"
     ],
     "coaches": "沈俊",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "C区"
   },
   {
@@ -1974,9 +1974,9 @@
       "林佳壕"
     ],
     "coaches": "苗德成",
-    "official": false,
-    "unofficial": 1,
-    "girl": false,
+    "group": [
+      "unofficial"
+    ],
     "location": "C区"
   },
   {
@@ -1989,9 +1989,9 @@
       "田烨"
     ],
     "coaches": "左劼",
-    "official": false,
-    "unofficial": 1,
-    "girl": false,
+    "group": [
+      "unofficial"
+    ],
     "location": "C区"
   },
   {
@@ -2004,9 +2004,9 @@
       "胡沛玮"
     ],
     "coaches": "赵金伟",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "C区"
   },
   {
@@ -2019,9 +2019,9 @@
       "张立"
     ],
     "coaches": "安海兵",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "C区"
   },
   {
@@ -2034,9 +2034,9 @@
       "陈俊豪"
     ],
     "coaches": "黄娟",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "C区"
   },
   {
@@ -2049,9 +2049,9 @@
       "赖吉勇"
     ],
     "coaches": "袁辉勇",
-    "official": false,
-    "unofficial": 1,
-    "girl": false,
+    "group": [
+      "unofficial"
+    ],
     "location": "C区"
   },
   {
@@ -2064,9 +2064,9 @@
       "徐海天"
     ],
     "coaches": "陈琰宏",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "C区"
   },
   {
@@ -2079,9 +2079,9 @@
       "蔡培伟"
     ],
     "coaches": "张庆",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "C区"
   },
   {
@@ -2094,9 +2094,9 @@
       "古鸣浩"
     ],
     "coaches": "张子臻",
-    "official": false,
-    "unofficial": 1,
-    "girl": false,
+    "group": [
+      "unofficial"
+    ],
     "location": "C区"
   },
   {
@@ -2109,9 +2109,9 @@
       "王瑞"
     ],
     "coaches": "韩姗姗",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "C区"
   },
   {
@@ -2124,9 +2124,9 @@
       "蒋弦峰"
     ],
     "coaches": "周绪川",
-    "official": false,
-    "unofficial": 1,
-    "girl": false,
+    "group": [
+      "unofficial"
+    ],
     "location": "C区"
   },
   {
@@ -2139,9 +2139,9 @@
       "蒋卓彧"
     ],
     "coaches": "尹良泽",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "C区"
   },
   {
@@ -2154,9 +2154,9 @@
       "曾洋旭"
     ],
     "coaches": "谢勇",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "C区"
   },
   {
@@ -2169,9 +2169,9 @@
       "邱恺铭"
     ],
     "coaches": "万海",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "C区"
   },
   {
@@ -2184,9 +2184,9 @@
       "李佳强"
     ],
     "coaches": "罗勇军",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "C区"
   },
   {
@@ -2199,9 +2199,9 @@
       "骆天赐"
     ],
     "coaches": "何道敬",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "C区"
   },
   {
@@ -2214,9 +2214,9 @@
       "张良正"
     ],
     "coaches": "王宇华",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "C区"
   },
   {
@@ -2229,9 +2229,9 @@
       "谢书泱"
     ],
     "coaches": "孙大烈",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "C区"
   },
   {
@@ -2244,9 +2244,9 @@
       "马嘉震"
     ],
     "coaches": "毕方明",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "C区"
   },
   {
@@ -2259,9 +2259,9 @@
       "章宏宇"
     ],
     "coaches": "何琨",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "C区"
   },
   {
@@ -2274,9 +2274,9 @@
       "林地波"
     ],
     "coaches": "甘玲",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "C区"
   },
   {
@@ -2289,9 +2289,9 @@
       "何隽哲"
     ],
     "coaches": "陈茂彬",
-    "official": false,
-    "unofficial": 1,
-    "girl": false,
+    "group": [
+      "unofficial"
+    ],
     "location": "C区"
   },
   {
@@ -2304,9 +2304,9 @@
       "罗祉茗"
     ],
     "coaches": "陈广明",
-    "official": false,
-    "unofficial": 1,
-    "girl": false,
+    "group": [
+      "unofficial"
+    ],
     "location": "C区"
   },
   {
@@ -2319,9 +2319,9 @@
       "吴铿南"
     ],
     "coaches": "朱映辉",
-    "official": false,
-    "unofficial": 1,
-    "girl": false,
+    "group": [
+      "unofficial"
+    ],
     "location": "C区"
   },
   {
@@ -2334,9 +2334,9 @@
       "侯思齐"
     ],
     "coaches": "陈佳星",
-    "official": false,
-    "unofficial": 1,
-    "girl": false,
+    "group": [
+      "unofficial"
+    ],
     "location": "C区"
   },
   {
@@ -2349,9 +2349,9 @@
       "冯韵涵"
     ],
     "coaches": "林永钢",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "D区"
   },
   {
@@ -2364,9 +2364,9 @@
       "程籽实"
     ],
     "coaches": "肖春芸",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "D区"
   },
   {
@@ -2379,9 +2379,9 @@
       "陈昌"
     ],
     "coaches": "高文宇",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "D区"
   },
   {
@@ -2394,9 +2394,9 @@
       "秦睿智"
     ],
     "coaches": "潘锦基",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "D区"
   },
   {
@@ -2409,9 +2409,9 @@
       "王诚俊"
     ],
     "coaches": "王晓鹏",
-    "official": false,
-    "unofficial": 1,
-    "girl": false,
+    "group": [
+      "unofficial"
+    ],
     "location": "D区"
   },
   {
@@ -2424,9 +2424,9 @@
       "曹予严"
     ],
     "coaches": "徐小波",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "D区"
   },
   {
@@ -2439,9 +2439,9 @@
       "陈骏鹏"
     ],
     "coaches": "邱晟",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "D区"
   },
   {
@@ -2454,9 +2454,9 @@
       "陈睿轩"
     ],
     "coaches": "潘理",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "D区"
   },
   {
@@ -2469,9 +2469,9 @@
       "陈载元"
     ],
     "coaches": "徐恩友",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "D区"
   },
   {
@@ -2484,9 +2484,9 @@
       "陈漫璟"
     ],
     "coaches": "冼楚华",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "D区"
   },
   {
@@ -2499,9 +2499,9 @@
       "陈凯煜"
     ],
     "coaches": "陈琰宏",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "D区"
   },
   {
@@ -2514,9 +2514,9 @@
       "朱俊杰"
     ],
     "coaches": "李顺新",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "D区"
   },
   {
@@ -2529,9 +2529,9 @@
       "张莉曼"
     ],
     "coaches": "叶海荣",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "D区"
   },
   {
@@ -2544,9 +2544,9 @@
       "叶祖晨"
     ],
     "coaches": "谢勇",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "D区"
   },
   {
@@ -2559,9 +2559,9 @@
       "杨博涵"
     ],
     "coaches": "陈佳星",
-    "official": false,
-    "unofficial": 1,
-    "girl": false,
+    "group": [
+      "unofficial"
+    ],
     "location": "D区"
   },
   {
@@ -2574,9 +2574,9 @@
       "周骁逸"
     ],
     "coaches": "朱晓旭",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "D区"
   },
   {
@@ -2589,9 +2589,9 @@
       "黄磊"
     ],
     "coaches": "陈寅",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "D区"
   },
   {
@@ -2604,9 +2604,9 @@
       "卢奕沛"
     ],
     "coaches": "钟勇",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "D区"
   },
   {
@@ -2619,9 +2619,9 @@
       "廖俊杰"
     ],
     "coaches": "高宇宁",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "D区"
   },
   {
@@ -2634,9 +2634,9 @@
       "杨博松"
     ],
     "coaches": "甘玲",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "D区"
   },
   {
@@ -2649,9 +2649,9 @@
       "戴骏腾"
     ],
     "coaches": "万海",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "D区"
   },
   {
@@ -2664,9 +2664,9 @@
       "李建成"
     ],
     "coaches": "林连南",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "D区"
   },
   {
@@ -2679,9 +2679,9 @@
       "何洋"
     ],
     "coaches": "焦贤沛",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "D区"
   },
   {
@@ -2694,9 +2694,9 @@
       "张乐天"
     ],
     "coaches": "喻剑",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "D区"
   },
   {
@@ -2709,9 +2709,9 @@
       "胡培真"
     ],
     "coaches": "冼楚华",
-    "official": false,
-    "unofficial": 1,
-    "girl": false,
+    "group": [
+      "unofficial"
+    ],
     "location": "D区"
   },
   {
@@ -2724,9 +2724,9 @@
       "冯建华"
     ],
     "coaches": "赵睿",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "D区"
   },
   {
@@ -2739,9 +2739,9 @@
       "涂嘉一"
     ],
     "coaches": "李强",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "D区"
   },
   {
@@ -2754,9 +2754,9 @@
       "邱晓睿"
     ],
     "coaches": "秦建斌",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "D区"
   },
   {
@@ -2769,9 +2769,9 @@
       "韦祖豪"
     ],
     "coaches": "詹锋",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "D区"
   },
   {
@@ -2784,9 +2784,9 @@
       "荣钰洁"
     ],
     "coaches": "宋若鹏",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "D区"
   },
   {
@@ -2799,9 +2799,9 @@
       "朱天乐"
     ],
     "coaches": "陈再良",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "D区"
   },
   {
@@ -2814,9 +2814,9 @@
       "陈鑫"
     ],
     "coaches": "倪庆剑",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "D区"
   },
   {
@@ -2829,9 +2829,9 @@
       "郑景元"
     ],
     "coaches": "张晓莹",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "D区"
   },
   {
@@ -2844,9 +2844,9 @@
       "梁展博"
     ],
     "coaches": "琚洁慧",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "D区"
   },
   {
@@ -2859,9 +2859,9 @@
       "莫雯琦"
     ],
     "coaches": "董文永",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "D区"
   },
   {
@@ -2874,9 +2874,9 @@
       "林丰"
     ],
     "coaches": "单振宇",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "D区"
   },
   {
@@ -2889,9 +2889,9 @@
       "叶文定"
     ],
     "coaches": "贺冰琰",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "D区"
   },
   {
@@ -2904,9 +2904,9 @@
       "鲍鼎丞"
     ],
     "coaches": "李钧",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "D区"
   },
   {
@@ -2919,9 +2919,9 @@
       "王宇轩"
     ],
     "coaches": "俞勇",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "D区"
   },
   {
@@ -2934,9 +2934,9 @@
       "邹桐"
     ],
     "coaches": "贺再红",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "D区"
   },
   {
@@ -2949,9 +2949,9 @@
       "余栋"
     ],
     "coaches": "盛泳潘",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "D区"
   },
   {
@@ -2964,9 +2964,9 @@
       "徐晓轩"
     ],
     "coaches": "朱旭东",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "D区"
   },
   {
@@ -2979,9 +2979,9 @@
       "韩忆"
     ],
     "coaches": "梁晶晶",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "D区"
   },
   {
@@ -2994,9 +2994,9 @@
       "林朝政"
     ],
     "coaches": "刘利",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "D区"
   },
   {
@@ -3009,9 +3009,9 @@
       "熊廷杨"
     ],
     "coaches": "于海雯",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "D区"
   },
   {
@@ -3024,9 +3024,9 @@
       "彭德鑫"
     ],
     "coaches": "孙宣东",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "D区"
   },
   {
@@ -3039,9 +3039,9 @@
       "李忠昊"
     ],
     "coaches": "邱维阳",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "D区"
   },
   {
@@ -3054,9 +3054,9 @@
       "蔡钦成"
     ],
     "coaches": "叶梦杰",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "D区"
   },
   {
@@ -3069,9 +3069,9 @@
       "谭傲"
     ],
     "coaches": "陆坤",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "D区"
   },
   {
@@ -3084,9 +3084,9 @@
       "刘天阳"
     ],
     "coaches": "王和兴",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "D区"
   },
   {
@@ -3099,9 +3099,9 @@
       "邓本永"
     ],
     "coaches": "何琨",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "D区"
   },
   {
@@ -3114,9 +3114,9 @@
       "王大禹"
     ],
     "coaches": "宋友",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "D区"
   },
   {
@@ -3129,9 +3129,9 @@
       "刘圆博"
     ],
     "coaches": "周健",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "E区"
   },
   {
@@ -3144,9 +3144,9 @@
       "齐湘儒"
     ],
     "coaches": "陈佳星",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "E区"
   },
   {
@@ -3159,9 +3159,9 @@
       "郭彦麟"
     ],
     "coaches": "龙慧",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "E区"
   },
   {
@@ -3174,9 +3174,9 @@
       "胡传陆"
     ],
     "coaches": "陈木生",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "E区"
   },
   {
@@ -3189,9 +3189,9 @@
       "贺卓宇"
     ],
     "coaches": "马骏",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "E区"
   },
   {
@@ -3204,9 +3204,9 @@
       "刘加盛"
     ],
     "coaches": "章英",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "E区"
   },
   {
@@ -3219,9 +3219,9 @@
       "谷嘉良"
     ],
     "coaches": "董文永",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "E区"
   },
   {
@@ -3234,9 +3234,9 @@
       "刘逸杰"
     ],
     "coaches": "周卫祥",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "E区"
   },
   {
@@ -3249,9 +3249,9 @@
       "杨天浩"
     ],
     "coaches": "祝胜林",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "E区"
   },
   {
@@ -3264,9 +3264,9 @@
       "黄钰"
     ],
     "coaches": "王灿",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "E区"
   },
   {
@@ -3279,9 +3279,9 @@
       "周岱昕"
     ],
     "coaches": "张子臻",
-    "official": false,
-    "unofficial": 1,
-    "girl": false,
+    "group": [
+      "unofficial"
+    ],
     "location": "E区"
   },
   {
@@ -3294,9 +3294,9 @@
       "黄博奕"
     ],
     "coaches": "汪小平",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "E区"
   },
   {
@@ -3309,9 +3309,9 @@
       "李玉庭"
     ],
     "coaches": "汪云海",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "E区"
   },
   {
@@ -3324,9 +3324,9 @@
       "王荟斐"
     ],
     "coaches": "秦建斌",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "E区"
   },
   {
@@ -3339,9 +3339,9 @@
       "陈海堂"
     ],
     "coaches": "刘利",
-    "official": false,
-    "unofficial": 1,
-    "girl": false,
+    "group": [
+      "unofficial"
+    ],
     "location": "E区"
   },
   {
@@ -3354,9 +3354,9 @@
       "朱庆刚"
     ],
     "coaches": "张雪洁",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "E区"
   },
   {
@@ -3369,9 +3369,9 @@
       "刘君仪"
     ],
     "coaches": "陈旭龙",
-    "official": false,
-    "unofficial": 1,
-    "girl": false,
+    "group": [
+      "unofficial"
+    ],
     "location": "E区"
   },
   {
@@ -3384,9 +3384,9 @@
       "张梓俊"
     ],
     "coaches": "何春香",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "E区"
   },
   {
@@ -3399,9 +3399,9 @@
       "潘小康"
     ],
     "coaches": "郑关胜",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "E区"
   },
   {
@@ -3414,9 +3414,9 @@
       "杜思源"
     ],
     "coaches": "陈茂彬",
-    "official": false,
-    "unofficial": 1,
-    "girl": false,
+    "group": [
+      "unofficial"
+    ],
     "location": "E区"
   },
   {
@@ -3429,9 +3429,9 @@
       "祝胜毅"
     ],
     "coaches": "单振宇",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "E区"
   },
   {
@@ -3444,9 +3444,9 @@
       "陶哲"
     ],
     "coaches": "管希东",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "E区"
   },
   {
@@ -3459,9 +3459,9 @@
       "冯俊杰"
     ],
     "coaches": "刘兰",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "E区"
   },
   {
@@ -3474,9 +3474,9 @@
       "贺睿杰"
     ],
     "coaches": "王龙翔",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "E区"
   },
   {
@@ -3489,9 +3489,9 @@
       "吴俐伽"
     ],
     "coaches": "余立功",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "E区"
   },
   {
@@ -3504,9 +3504,9 @@
       "陈凯鑫"
     ],
     "coaches": "钟鏸",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "E区"
   },
   {
@@ -3519,9 +3519,9 @@
       "葛海彬"
     ],
     "coaches": "谢杰伟",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "E区"
   },
   {
@@ -3534,9 +3534,9 @@
       "孙悠然"
     ],
     "coaches": "马晨昊",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "E区"
   },
   {
@@ -3549,9 +3549,9 @@
       "洪栩栩"
     ],
     "coaches": "冼楚华",
-    "official": false,
-    "unofficial": 1,
-    "girl": false,
+    "group": [
+      "unofficial"
+    ],
     "location": "E区"
   },
   {
@@ -3564,9 +3564,9 @@
       "杜家楷"
     ],
     "coaches": "孙宣东",
-    "official": false,
-    "unofficial": 1,
-    "girl": false,
+    "group": [
+      "unofficial"
+    ],
     "location": "E区"
   },
   {
@@ -3579,9 +3579,9 @@
       "王宇龙"
     ],
     "coaches": "宋友",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "E区"
   },
   {
@@ -3594,9 +3594,9 @@
       "陆学弘"
     ],
     "coaches": "国林",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "E区"
   },
   {
@@ -3609,9 +3609,9 @@
       "邱思宇"
     ],
     "coaches": "孙大烈",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "E区"
   },
   {
@@ -3624,9 +3624,9 @@
       "张致"
     ],
     "coaches": "罗国杰",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "E区"
   },
   {
@@ -3639,9 +3639,9 @@
       "刘东升"
     ],
     "coaches": "王和兴",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "E区"
   },
   {
@@ -3654,9 +3654,9 @@
       "易俊霖"
     ],
     "coaches": "孙宣东",
-    "official": false,
-    "unofficial": 1,
-    "girl": false,
+    "group": [
+      "unofficial"
+    ],
     "location": "E区"
   },
   {
@@ -3669,9 +3669,9 @@
       "彭蔚祺"
     ],
     "coaches": "谢勇",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "E区"
   },
   {
@@ -3684,9 +3684,9 @@
       "莫国庆"
     ],
     "coaches": "陈雪松",
-    "official": false,
-    "unofficial": 1,
-    "girl": false,
+    "group": [
+      "unofficial"
+    ],
     "location": "E区"
   },
   {
@@ -3699,9 +3699,9 @@
       "黄子扬"
     ],
     "coaches": "李泓澍",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "E区"
   },
   {
@@ -3714,9 +3714,9 @@
       "朱济国"
     ],
     "coaches": "韦璐",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "E区"
   },
   {
@@ -3729,9 +3729,9 @@
       "敖浩博"
     ],
     "coaches": "宋炯",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "E区"
   },
   {
@@ -3744,9 +3744,9 @@
       "苏明强"
     ],
     "coaches": "罗伟",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "E区"
   },
   {
@@ -3759,9 +3759,9 @@
       "戴之恒"
     ],
     "coaches": "俞勇",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "E区"
   },
   {
@@ -3774,9 +3774,9 @@
       "李翔宇"
     ],
     "coaches": "王敬东",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "E区"
   },
   {
@@ -3789,9 +3789,9 @@
       "刘洋"
     ],
     "coaches": "郭东伟",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "E区"
   },
   {
@@ -3804,9 +3804,9 @@
       "郭骏东"
     ],
     "coaches": "蔡秋雯",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "E区"
   },
   {
@@ -3819,9 +3819,9 @@
       "王琨瑀"
     ],
     "coaches": "叶晨",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "E区"
   },
   {
@@ -3834,9 +3834,9 @@
       "黄万平"
     ],
     "coaches": "王龙翔",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "E区"
   },
   {
@@ -3849,9 +3849,9 @@
       "曾子华"
     ],
     "coaches": "唐博",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "E区"
   },
   {
@@ -3864,9 +3864,9 @@
       "周建政"
     ],
     "coaches": "黄伟",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "E区"
   },
   {
@@ -3879,9 +3879,9 @@
       "徐政中"
     ],
     "coaches": "张卫星",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "E区"
   },
   {
@@ -3894,9 +3894,9 @@
       "周路煜"
     ],
     "coaches": "曾雪强",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "E区"
   },
   {
@@ -3909,9 +3909,9 @@
       "赵恺捷"
     ],
     "coaches": "侯向辉",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "F区"
   },
   {
@@ -3924,9 +3924,9 @@
       "曾炜骅"
     ],
     "coaches": "吴舜歆",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "F区"
   },
   {
@@ -3939,9 +3939,9 @@
       "沈昕哲"
     ],
     "coaches": "柯海丰",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "F区"
   },
   {
@@ -3954,9 +3954,9 @@
       "朱怿翔"
     ],
     "coaches": "胡明晓",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "F区"
   },
   {
@@ -3969,9 +3969,9 @@
       "李哲彦"
     ],
     "coaches": "林文水",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "F区"
   },
   {
@@ -3984,9 +3984,9 @@
       "黄伟杰"
     ],
     "coaches": "童孟军",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "F区"
   },
   {
@@ -3999,9 +3999,9 @@
       "孙睿泽"
     ],
     "coaches": "张勤健",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "F区"
   },
   {
@@ -4014,9 +4014,9 @@
       "王俊超"
     ],
     "coaches": "陈智",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "F区"
   },
   {
@@ -4029,9 +4029,9 @@
       "周逸扬"
     ],
     "coaches": "赵雷",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "F区"
   },
   {
@@ -4044,9 +4044,9 @@
       "钟诚"
     ],
     "coaches": "左劼",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "F区"
   },
   {
@@ -4059,9 +4059,9 @@
       "王敬"
     ],
     "coaches": "徐承志",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "F区"
   },
   {
@@ -4074,9 +4074,9 @@
       "薛炜鹏"
     ],
     "coaches": "张子臻",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "F区"
   },
   {
@@ -4089,9 +4089,9 @@
       "于镓赫"
     ],
     "coaches": "陈旭龙",
-    "official": false,
-    "unofficial": 1,
-    "girl": false,
+    "group": [
+      "unofficial"
+    ],
     "location": "F区"
   },
   {
@@ -4104,9 +4104,9 @@
       "徐明山"
     ],
     "coaches": "喻琇瑛",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "F区"
   },
   {
@@ -4119,9 +4119,9 @@
       "马孜藤"
     ],
     "coaches": "李莉丽",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "F区"
   },
   {
@@ -4134,9 +4134,9 @@
       "张科禄"
     ],
     "coaches": "陈寅",
-    "official": false,
-    "unofficial": 1,
-    "girl": false,
+    "group": [
+      "unofficial"
+    ],
     "location": "F区"
   },
   {
@@ -4149,9 +4149,9 @@
       "粟宇"
     ],
     "coaches": "邓泽林",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "F区"
   },
   {
@@ -4164,9 +4164,9 @@
       "李俊杰"
     ],
     "coaches": "吕艳琳",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "F区"
   },
   {
@@ -4179,9 +4179,9 @@
       "吴振扬"
     ],
     "coaches": "杜晨杰",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "F区"
   },
   {
@@ -4194,9 +4194,9 @@
       "杨韵清"
     ],
     "coaches": "黄永锋",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "F区"
   },
   {
@@ -4209,9 +4209,9 @@
       "林炜钦"
     ],
     "coaches": "穆海伦",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "F区"
   },
   {
@@ -4224,9 +4224,9 @@
       "黄云垄"
     ],
     "coaches": "左劼",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "F区"
   },
   {
@@ -4239,9 +4239,9 @@
       "金炜东"
     ],
     "coaches": "王宇华",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "F区"
   },
   {
@@ -4254,9 +4254,9 @@
       "杜卓礼"
     ],
     "coaches": "陈晓梅",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "F区"
   },
   {
@@ -4269,9 +4269,9 @@
       "罗杰"
     ],
     "coaches": "张淑平",
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "location": "F区"
   },
   {
@@ -4284,9 +4284,9 @@
       "侯森凯"
     ],
     "coaches": "张炘",
-    "official": false,
-    "unofficial": 1,
-    "girl": false,
+    "group": [
+      "unofficial"
+    ],
     "location": "F区"
   },
   {
@@ -4299,9 +4299,9 @@
       "时庆钰"
     ],
     "coaches": "戴江齐",
-    "official": false,
-    "unofficial": 1,
-    "girl": false,
+    "group": [
+      "unofficial"
+    ],
     "location": "F区"
   },
   {
@@ -4311,9 +4311,9 @@
     "members": [
       "直播聊天室"
     ],
-    "official": false,
-    "unofficial": 1,
-    "girl": false,
+    "group": [
+      "unofficial"
+    ],
     "location": "F区"
   }
 ]

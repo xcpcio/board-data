@@ -8,10 +8,10 @@
       "杨佳昊",
       "郭昱哲"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "A07",
@@ -22,9 +22,9 @@
       "鲍睿钊",
       "黄旭"
     ],
-    "official": 0,
-    "unofficial": 1,
-    "girl": false
+    "group": [
+      "unofficial"
+    ]
   },
   {
     "id": "A04",
@@ -35,10 +35,10 @@
       "张帆",
       "陈彦澍"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "A08",
@@ -49,10 +49,10 @@
       "胡鸿捷",
       "袁茂恒"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "E35",
@@ -63,10 +63,10 @@
       "张玉印",
       "李辰"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "A06",
@@ -77,10 +77,10 @@
       "彭彦铭",
       "殷澄宇"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "F44",
@@ -91,10 +91,10 @@
       "李一阳",
       "赵玉航"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "F17",
@@ -105,10 +105,10 @@
       "李不凡",
       "董淑睿"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "G10",
@@ -119,10 +119,10 @@
       "李涵",
       "王强"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "G22",
@@ -133,10 +133,10 @@
       "王旭",
       "赵润朔"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "B08",
@@ -147,10 +147,10 @@
       "林志强",
       "龚泽民"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "A15",
@@ -161,10 +161,10 @@
       "徐陆军",
       "董欣谕"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "A03",
@@ -175,10 +175,10 @@
       "张圣哲",
       "黄巍赟"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "B33",
@@ -189,10 +189,10 @@
       "薛佳雯",
       "金秋池"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "A21",
@@ -203,10 +203,10 @@
       "张卓立",
       "葛子赫"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "D09",
@@ -217,10 +217,10 @@
       "王敬群",
       "罗潇阳"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "E40",
@@ -231,10 +231,10 @@
       "程子蕴",
       "黄家豪"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "C19",
@@ -245,10 +245,10 @@
       "翟一可",
       "陈俊杰"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "F09",
@@ -259,10 +259,10 @@
       "徐忠翰",
       "祝向博"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "F35",
@@ -273,10 +273,10 @@
       "尹尚龙",
       "张恒旭"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "C13",
@@ -287,10 +287,10 @@
       "王旭东",
       "田少奇"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "F19",
@@ -301,10 +301,10 @@
       "杜怡萌",
       "蒋志宇"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "F40",
@@ -315,10 +315,10 @@
       "崔凌宵",
       "陆浩楠"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "B24",
@@ -329,10 +329,10 @@
       "彭文俊",
       "郝励诚"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "F42",
@@ -343,10 +343,10 @@
       "李轩屹",
       "费芸璠"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "B04",
@@ -357,10 +357,10 @@
       "焦静颐",
       "闻瑞祥"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "G12",
@@ -371,10 +371,10 @@
       "李佳龙",
       "高佳然"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "B06",
@@ -385,10 +385,10 @@
       "曲浩禹",
       "陈哲良"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "A22",
@@ -399,10 +399,10 @@
       "张琦",
       "音乐乐"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "F05",
@@ -413,10 +413,10 @@
       "李想",
       "金晨烨"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "G32",
@@ -427,10 +427,10 @@
       "李泽卉",
       "陈锦聪"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "F28",
@@ -441,10 +441,10 @@
       "吴艺超",
       "邢大路"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "F25",
@@ -455,10 +455,10 @@
       "白云浩",
       "韩弘炜"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "C06",
@@ -469,10 +469,10 @@
       "李曜航",
       "梁绍涵"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "B34",
@@ -483,10 +483,10 @@
       "孙钰涛",
       "戴枭龙"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "D23",
@@ -497,10 +497,10 @@
       "豆盼",
       "赵洪博"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "C22",
@@ -511,10 +511,10 @@
       "常润",
       "李远卓"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "G06",
@@ -525,10 +525,10 @@
       "杨开开",
       "鲁家帆"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "C27",
@@ -539,10 +539,10 @@
       "宋佳勇",
       "庄忠旭"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "B01",
@@ -553,10 +553,10 @@
       "周佳璐",
       "戴钰俊"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "G18",
@@ -567,10 +567,10 @@
       "李宝玉",
       "杨楠"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "C18",
@@ -581,10 +581,10 @@
       "李佳祎",
       "江岸伟"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "F13",
@@ -595,10 +595,10 @@
       "张家宝",
       "王思远"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "C30",
@@ -609,10 +609,10 @@
       "尹祯帅",
       "杨芳萌"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "E23",
@@ -623,10 +623,10 @@
       "牛彦深",
       "郭梓浩"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "A32",
@@ -637,10 +637,10 @@
       "苏静怡",
       "詹超"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "E38",
@@ -651,9 +651,9 @@
       "蒙海涛",
       "陈世超"
     ],
-    "official": 0,
-    "unofficial": 1,
-    "girl": false
+    "group": [
+      "unofficial"
+    ]
   },
   {
     "id": "F14",
@@ -664,10 +664,10 @@
       "邓晨昊",
       "郑皓文"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "G19",
@@ -679,10 +679,10 @@
       "葛朋林",
       "颜一鸣"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "A18",
@@ -693,10 +693,10 @@
       "杨帅",
       "王康平"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "C08",
@@ -707,10 +707,10 @@
       "赵胜彬",
       "黄锦翔"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "G33",
@@ -721,10 +721,10 @@
       "林锦东",
       "葛政骅"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "F43",
@@ -735,10 +735,10 @@
       "李子宇",
       "郝义权"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "E17",
@@ -749,10 +749,10 @@
       "申达",
       "白玉涛"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "E16",
@@ -763,10 +763,10 @@
       "杨卜慈",
       "陈科衡"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "D16",
@@ -777,10 +777,10 @@
       "胡兆杨",
       "陈威"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "E04",
@@ -791,10 +791,10 @@
       "李楠",
       "王静怡"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "G27",
@@ -805,10 +805,10 @@
       "杨雨松",
       "郭昊"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "F26",
@@ -819,10 +819,10 @@
       "郝璐",
       "陈聪"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "F41",
@@ -833,10 +833,10 @@
       "刘泽宇",
       "罗扬皓"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "F20",
@@ -847,10 +847,10 @@
       "王维康",
       "赵一玮"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "G25",
@@ -861,10 +861,10 @@
       "梁泽宇",
       "郑江洪"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "G36",
@@ -875,10 +875,10 @@
       "徐敬磊",
       "李奕飞"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "D05",
@@ -889,10 +889,10 @@
       "张子昂",
       "高铖俊"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "F32",
@@ -903,10 +903,10 @@
       "董旭旸",
       "袁珺"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "D10",
@@ -917,10 +917,10 @@
       "顾严齐天",
       "马天奇"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "A34",
@@ -931,10 +931,10 @@
       "杜梦天",
       "杨帅佳"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "B23",
@@ -945,10 +945,10 @@
       "李繁耀",
       "黄屹"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "E06",
@@ -959,10 +959,10 @@
       "徐子毅",
       "金添"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "G15",
@@ -973,10 +973,10 @@
       "宋俊杰",
       "李宗洋"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "F33",
@@ -987,10 +987,11 @@
       "李佳颖",
       "罗佳琦"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": 1,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "girl",
+      "undergraduate"
+    ]
   },
   {
     "id": "C12",
@@ -1001,10 +1002,10 @@
       "赵相",
       "闫雨宁"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "G34",
@@ -1015,10 +1016,10 @@
       "杨阔海",
       "蔡晓荣"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "E15",
@@ -1029,10 +1030,10 @@
       "刘瑶",
       "郭金祥"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "B10",
@@ -1043,10 +1044,10 @@
       "程智宇",
       "赵宇康"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "D27",
@@ -1057,10 +1058,10 @@
       "石子阳",
       "薛威全"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "B35",
@@ -1071,10 +1072,10 @@
       "吴旁保",
       "张博文"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "B15",
@@ -1085,10 +1086,10 @@
       "孙相国",
       "朱梓潇"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "E24",
@@ -1099,10 +1100,10 @@
       "邱欣睿",
       "顾刘一舜"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "F31",
@@ -1113,10 +1114,10 @@
       "赵俊楠",
       "韩钰"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "C01",
@@ -1127,10 +1128,10 @@
       "张重言",
       "潘子龙"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "B12",
@@ -1141,10 +1142,10 @@
       "张广洋",
       "王宇航"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "F39",
@@ -1155,10 +1156,10 @@
       "杜帅虎",
       "米亦宸"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "B25",
@@ -1169,10 +1170,10 @@
       "康玮琦",
       "王轩宇"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "B07",
@@ -1183,10 +1184,10 @@
       "李嘉诺",
       "杨天宁"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "F34",
@@ -1197,10 +1198,10 @@
       "汤铠与",
       "蔚明航"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "F29",
@@ -1211,10 +1212,10 @@
       "董轲文",
       "蔡鑫毅"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "D26",
@@ -1225,10 +1226,10 @@
       "杨佳豪",
       "高泽文"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "E09",
@@ -1239,10 +1240,10 @@
       "甄德杰",
       "赵博皓"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "A30",
@@ -1253,10 +1254,10 @@
       "曹艳鹏",
       "王俊杰"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "B26",
@@ -1267,10 +1268,10 @@
       "刘栩如",
       "徐新高"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "E08",
@@ -1281,10 +1282,10 @@
       "赵泽铭",
       "郭冰冰"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "B18",
@@ -1295,10 +1296,10 @@
       "范怡鑫",
       "马肖峰"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "E05",
@@ -1309,10 +1310,10 @@
       "张子阳",
       "李明瑞"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "C05",
@@ -1323,10 +1324,10 @@
       "杨钊宁",
       "郭泽钊"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "E01",
@@ -1337,10 +1338,10 @@
       "林长乐",
       "齐诗郡"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "B17",
@@ -1351,10 +1352,10 @@
       "王心想",
       "石梓茜"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "D31",
@@ -1365,10 +1366,10 @@
       "吴奕含",
       "郭嘉兴"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "A11",
@@ -1379,10 +1380,10 @@
       "高森",
       "魏丽云"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "G30",
@@ -1393,10 +1394,10 @@
       "张鑫",
       "贝泽石"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "D08",
@@ -1407,10 +1408,11 @@
       "管蒙蒙",
       "蔡雨薇"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": 1,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "girl",
+      "undergraduate"
+    ]
   },
   {
     "id": "E39",
@@ -1421,10 +1423,10 @@
       "王莉",
       "高晓钟"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "D30",
@@ -1435,10 +1437,10 @@
       "王天琦",
       "闫保家"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "E10",
@@ -1449,10 +1451,10 @@
       "吴俊锋",
       "段言"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "G02",
@@ -1463,10 +1465,10 @@
       "王利航",
       "黄金来"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "E28",
@@ -1477,10 +1479,10 @@
       "程曹予",
       "谭斯文"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "A20",
@@ -1491,10 +1493,10 @@
       "白志伟",
       "赵鹏"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "E32",
@@ -1505,10 +1507,10 @@
       "皇雨琰",
       "谭克"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "E25",
@@ -1519,10 +1521,10 @@
       "贾靖轩",
       "顾培冉"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "G24",
@@ -1533,10 +1535,10 @@
       "孟坤",
       "霍文昊"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "G39",
@@ -1547,10 +1549,10 @@
       "李汪洋",
       "李玉灿"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "G14",
@@ -1561,10 +1563,10 @@
       "陈建斌",
       "陈文洁"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "E31",
@@ -1575,10 +1577,10 @@
       "赵成玉",
       "郝冰"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "D11",
@@ -1589,10 +1591,10 @@
       "才兴鲁",
       "李鑫"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "C29",
@@ -1603,10 +1605,10 @@
       "王铭颢",
       "邵高祥"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "F30",
@@ -1617,10 +1619,10 @@
       "孙思语",
       "王天阳"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "G37",
@@ -1631,10 +1633,10 @@
       "杨金硕",
       "谢海源"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "G11",
@@ -1645,10 +1647,10 @@
       "蔡明煜",
       "赵新宇"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "E42",
@@ -1659,10 +1661,10 @@
       "闵子波",
       "韩星雨"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "A09",
@@ -1673,10 +1675,10 @@
       "姚世成",
       "王洋"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "C17",
@@ -1687,10 +1689,10 @@
       "邹成",
       "陈好"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "D13",
@@ -1701,10 +1703,10 @@
       "贾晟炜",
       "韩泽旭"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "F27",
@@ -1715,10 +1717,10 @@
       "易函雨",
       "石浩"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "C25",
@@ -1729,10 +1731,10 @@
       "姜广涛",
       "赵泽阳"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "B29",
@@ -1743,10 +1745,10 @@
       "梁家兴",
       "王瑞阳"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "B16",
@@ -1757,10 +1759,10 @@
       "王旭",
       "郭继业"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "B32",
@@ -1771,10 +1773,10 @@
       "毛佳豪",
       "白培源"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "C16",
@@ -1785,10 +1787,10 @@
       "马承琪",
       "高子航"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "A33",
@@ -1799,10 +1801,10 @@
       "王奕雷",
       "王煜聪"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "E03",
@@ -1813,10 +1815,10 @@
       "赵宇晨",
       "雷百祥"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "G04",
@@ -1827,10 +1829,11 @@
       "葛昕娅",
       "许宏霞"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": 1,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "girl",
+      "undergraduate"
+    ]
   },
   {
     "id": "E33",
@@ -1841,10 +1844,10 @@
       "孙泽阳",
       "王天鹏"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "D21",
@@ -1855,10 +1858,10 @@
       "李林杰",
       "郝允献"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "A26",
@@ -1869,10 +1872,10 @@
       "李少茹",
       "褚智博"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "G09",
@@ -1883,10 +1886,10 @@
       "王子羲",
       "马一腾"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "F24",
@@ -1897,10 +1900,10 @@
       "王旭",
       "王明哲"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "C21",
@@ -1911,10 +1914,11 @@
       "焦子倩",
       "韩思雨"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": 1,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "girl",
+      "undergraduate"
+    ]
   },
   {
     "id": "F08",
@@ -1925,10 +1929,11 @@
       "杨振晴",
       "肖莹"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": 1,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "girl",
+      "undergraduate"
+    ]
   },
   {
     "id": "E37",
@@ -1939,10 +1944,10 @@
       "张天宇",
       "欧琪"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "A05",
@@ -1953,10 +1958,10 @@
       "李正阳",
       "王文博"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "F22",
@@ -1967,10 +1972,10 @@
       "李泽",
       "马亦可"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "F23",
@@ -1981,10 +1986,10 @@
       "宋欣然",
       "陈威"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "D24",
@@ -1995,10 +2000,10 @@
       "杜临风",
       "毕鹏智"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "G40",
@@ -2009,10 +2014,10 @@
       "王正",
       "陈奕成"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "F12",
@@ -2023,10 +2028,10 @@
       "曹祯浩",
       "汤知欣"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "D17",
@@ -2037,10 +2042,10 @@
       "赵文涛",
       "陈明"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "C02",
@@ -2051,10 +2056,10 @@
       "高雨",
       "齐晗羽"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "E41",
@@ -2065,10 +2070,10 @@
       "徐庆哲",
       "李盟航"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "E19",
@@ -2079,10 +2084,10 @@
       "焦家鑫",
       "申茂生"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "D07",
@@ -2093,10 +2098,10 @@
       "林佳磊",
       "韩文钊"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "B19",
@@ -2107,10 +2112,10 @@
       "苏博康",
       "薛英豪"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "B03",
@@ -2121,10 +2126,10 @@
       "杜欣宇",
       "谢子昊"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "G28",
@@ -2135,10 +2140,10 @@
       "王浩洋",
       "许凯豪"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "G31",
@@ -2149,10 +2154,10 @@
       "崔舒扬",
       "李济岑"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "E43",
@@ -2163,10 +2168,10 @@
       "李俊宇",
       "马理宝"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "D25",
@@ -2177,10 +2182,10 @@
       "胡晓恒",
       "郭佳帅"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "F04",
@@ -2191,10 +2196,10 @@
       "苏伟杰",
       "魏思远"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "A35",
@@ -2205,10 +2210,10 @@
       "张鑫磊",
       "郝锦洋"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "E22",
@@ -2219,10 +2224,10 @@
       "吴霆炜",
       "黄睿丁"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "D12",
@@ -2233,10 +2238,10 @@
       "吴松杨",
       "王晶杰"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "vocational": 1
+    "group": [
+      "official",
+      "vocational"
+    ]
   },
   {
     "id": "B14",
@@ -2247,10 +2252,10 @@
       "张鹏远",
       "霍泽润"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "D06",
@@ -2261,10 +2266,11 @@
       "刘凯",
       "秦玉静"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": 1,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "girl",
+      "undergraduate"
+    ]
   },
   {
     "id": "E29",
@@ -2275,10 +2281,10 @@
       "银韩柯",
       "靳晓媛"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "C04",
@@ -2289,10 +2295,10 @@
       "王奕曈",
       "高泽华"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "B21",
@@ -2303,10 +2309,10 @@
       "李夏楠",
       "杨旺"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "A12",
@@ -2317,10 +2323,10 @@
       "赵晨旭",
       "韩金昇"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "C14",
@@ -2331,10 +2337,10 @@
       "王恒",
       "郑顺航"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "F10",
@@ -2345,10 +2351,10 @@
       "张凯月",
       "蒋思民"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "F06",
@@ -2359,10 +2365,10 @@
       "王硕",
       "韩鹏举"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "G38",
@@ -2373,10 +2379,10 @@
       "李伊森",
       "殷佳伟"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "F37",
@@ -2387,10 +2393,10 @@
       "贾子建",
       "黄楚俊"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "C07",
@@ -2401,10 +2407,10 @@
       "孙佳兰",
       "韩文浩"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "E30",
@@ -2415,10 +2421,10 @@
       "孟令成",
       "甄佳庆"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "G13",
@@ -2429,10 +2435,10 @@
       "赵亚信",
       "高歌"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "F02",
@@ -2443,10 +2449,10 @@
       "席胜奎",
       "张海洋"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "B22",
@@ -2457,10 +2463,10 @@
       "王奕凡",
       "薛兆轩"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "D18",
@@ -2471,10 +2477,10 @@
       "张慧",
       "张照轩"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "A29",
@@ -2485,10 +2491,10 @@
       "李松坤",
       "杨玉冰"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "A01",
@@ -2499,10 +2505,10 @@
       "刘浩",
       "苑恩程"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "A02",
@@ -2513,10 +2519,10 @@
       "王泽镇",
       "赵怀胜"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "vocational": 1
+    "group": [
+      "official",
+      "vocational"
+    ]
   },
   {
     "id": "F11",
@@ -2527,10 +2533,10 @@
       "韩钊",
       "魏昕琪"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "C23",
@@ -2541,10 +2547,10 @@
       "史鸿宇",
       "王丽敏"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "B28",
@@ -2555,10 +2561,10 @@
       "张彦彤",
       "王佳楠"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "A24",
@@ -2569,10 +2575,10 @@
       "李瑞洋",
       "王天宇"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "vocational": 1
+    "group": [
+      "official",
+      "vocational"
+    ]
   },
   {
     "id": "A17",
@@ -2583,10 +2589,10 @@
       "张楚瑞",
       "陈芃宇"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "B13",
@@ -2597,10 +2603,10 @@
       "李木泽",
       "郝正辉"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "vocational": 1
+    "group": [
+      "official",
+      "vocational"
+    ]
   },
   {
     "id": "E34",
@@ -2611,10 +2617,10 @@
       "啜晓虎",
       "郑子俊"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "G20",
@@ -2625,10 +2631,10 @@
       "熊天诚",
       "黄睿"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "C03",
@@ -2639,10 +2645,10 @@
       "孙长玮",
       "祁子川"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "E26",
@@ -2653,10 +2659,10 @@
       "苗强",
       "邢梓桐"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "B05",
@@ -2667,10 +2673,10 @@
       "孙涛",
       "虞王煜"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "E11",
@@ -2681,10 +2687,10 @@
       "王洋",
       "胡博"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "E12",
@@ -2695,10 +2701,10 @@
       "陈密",
       "马子康"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "G29",
@@ -2709,10 +2715,10 @@
       "刘继程",
       "彭方圆"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "G01",
@@ -2723,10 +2729,10 @@
       "李安",
       "李路鑫"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "C20",
@@ -2737,10 +2743,10 @@
       "郭泽龙",
       "闫祥龙"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "B27",
@@ -2751,10 +2757,10 @@
       "耿先哲",
       "高振"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "vocational": 1
+    "group": [
+      "official",
+      "vocational"
+    ]
   },
   {
     "id": "C28",
@@ -2765,10 +2771,10 @@
       "杨迪",
       "许城"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "E36",
@@ -2779,10 +2785,10 @@
       "康大龙",
       "王怡亮"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "G08",
@@ -2793,10 +2799,10 @@
       "徐诺",
       "曹德立"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "G35",
@@ -2807,10 +2813,10 @@
       "陶亚星",
       "雷嫘"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "F18",
@@ -2821,10 +2827,10 @@
       "焦琛恒",
       "翟佳浩"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "C09",
@@ -2835,10 +2841,10 @@
       "苏壹杨",
       "郑宇"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "C10",
@@ -2849,10 +2855,10 @@
       "刘晨宇",
       "李子恒"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "vocational": 1
+    "group": [
+      "official",
+      "vocational"
+    ]
   },
   {
     "id": "G26",
@@ -2863,10 +2869,11 @@
       "刘晓慧",
       "李怡佳"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": 1,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "girl",
+      "undergraduate"
+    ]
   },
   {
     "id": "D15",
@@ -2877,10 +2884,10 @@
       "张海林",
       "王刚"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "A10",
@@ -2891,10 +2898,10 @@
       "何云帆",
       "孙吉喆"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "D22",
@@ -2905,10 +2912,10 @@
       "左亚兵",
       "李泽"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "A28",
@@ -2919,10 +2926,10 @@
       "张春惠",
       "祁晓雨"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "D04",
@@ -2933,10 +2940,10 @@
       "邵小龙",
       "齐明鑫"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "F01",
@@ -2947,10 +2954,10 @@
       "童文杰",
       "邱善晖"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "E13",
@@ -2961,10 +2968,10 @@
       "董泽澳",
       "邢恩颖"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "vocational": 1
+    "group": [
+      "official",
+      "vocational"
+    ]
   },
   {
     "id": "A31",
@@ -2975,10 +2982,10 @@
       "许中浩",
       "郝正阳"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "B20",
@@ -2989,10 +2996,10 @@
       "王一合",
       "高焕栋"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "C26",
@@ -3003,10 +3010,10 @@
       "刘旭普",
       "郭喜庆"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "vocational": 1
+    "group": [
+      "official",
+      "vocational"
+    ]
   },
   {
     "id": "B02",
@@ -3017,10 +3024,10 @@
       "谷少磊",
       "陈宇航"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "E20",
@@ -3031,10 +3038,10 @@
       "王亚鹏",
       "韩雪豪"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "G16",
@@ -3045,10 +3052,10 @@
       "杨枭羽",
       "赵永豪"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "C24",
@@ -3059,10 +3066,10 @@
       "袁晨陟",
       "陈晓彤"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "A14",
@@ -3073,10 +3080,10 @@
       "薛玉波",
       "赵士嘉"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "D29",
@@ -3088,10 +3095,10 @@
       "姜田俊杰",
       "徐靖贺"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "F07",
@@ -3102,10 +3109,10 @@
       "张晓冉",
       "韩家李"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "vocational": 1
+    "group": [
+      "official",
+      "vocational"
+    ]
   },
   {
     "id": "A27",
@@ -3116,10 +3123,10 @@
       "谢永杰",
       "郭临康"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "E07",
@@ -3130,10 +3137,10 @@
       "张子钊",
       "胡啸啸"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "G41",
@@ -3144,10 +3151,10 @@
       "尚美钰",
       "李达"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "A13",
@@ -3158,10 +3165,10 @@
       "郑子哲",
       "陈嘉林"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "C15",
@@ -3172,10 +3179,10 @@
       "王超越",
       "韩天瑞"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "C11",
@@ -3186,10 +3193,10 @@
       "白雨鑫",
       "贾晨曦"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "G23",
@@ -3200,10 +3207,10 @@
       "连海鹏",
       "饶浠文"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "E02",
@@ -3214,10 +3221,10 @@
       "王志云",
       "赵瑞"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "F21",
@@ -3228,10 +3235,10 @@
       "孔德普",
       "尚远谋"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "D01",
@@ -3242,10 +3249,10 @@
       "李瑞恒",
       "霍仕行"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "vocational": 1
+    "group": [
+      "official",
+      "vocational"
+    ]
   },
   {
     "id": "F38",
@@ -3257,10 +3264,10 @@
       "李子名",
       "范新鑫"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "G05",
@@ -3271,10 +3278,10 @@
       "李瑞琪",
       "牛彩宇"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "F03",
@@ -3285,10 +3292,10 @@
       "林丰",
       "邢警"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "vocational": 1
+    "group": [
+      "official",
+      "vocational"
+    ]
   },
   {
     "id": "A16",
@@ -3299,10 +3306,10 @@
       "孙泽旭",
       "邓逸夫"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "G42",
@@ -3313,9 +3320,9 @@
       "王梦琪",
       "邵竟轩"
     ],
-    "official": 0,
-    "unofficial": 1,
-    "girl": false
+    "group": [
+      "unofficial"
+    ]
   },
   {
     "id": "A25",
@@ -3326,10 +3333,10 @@
       "易佳",
       "闫冰儿"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "E27",
@@ -3340,10 +3347,10 @@
       "李云飞",
       "石昊昊"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "D28",
@@ -3354,10 +3361,11 @@
       "尹梦霞",
       "张雨涵"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": 1,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "girl",
+      "undergraduate"
+    ]
   },
   {
     "id": "D20",
@@ -3368,10 +3376,10 @@
       "周希升",
       "宋冰杰"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "F16",
@@ -3382,10 +3390,10 @@
       "王蒲",
       "高富轲"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "B11",
@@ -3396,10 +3404,10 @@
       "程宇航",
       "胡泽强"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "E14",
@@ -3410,10 +3418,10 @@
       "胡凯瑞",
       "马帅"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "G21",
@@ -3424,10 +3432,10 @@
       "李亦然",
       "李卓航"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "F15",
@@ -3438,10 +3446,10 @@
       "崔亚东",
       "王颖"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "D32",
@@ -3452,10 +3460,10 @@
       "罗俊杰",
       "马子垚"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "E44",
@@ -3466,10 +3474,10 @@
       "樊晓敏",
       "檀怡阳"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "G17",
@@ -3480,10 +3488,10 @@
       "曹润松",
       "韩鑫磊"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "G03",
@@ -3494,10 +3502,11 @@
       "田晓楠",
       "赵董旭"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": 1,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "girl",
+      "undergraduate"
+    ]
   },
   {
     "id": "D03",
@@ -3508,10 +3517,10 @@
       "王云蛟",
       "马翠明"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "A23",
@@ -3522,10 +3531,10 @@
       "姚明轩",
       "贺志杰"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "B09",
@@ -3536,10 +3545,10 @@
       "李哲",
       "辛希鸿"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "vocational": 1
+    "group": [
+      "official",
+      "vocational"
+    ]
   },
   {
     "id": "D19",
@@ -3550,10 +3559,10 @@
       "刘瑞奇",
       "刘航"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "E18",
@@ -3564,10 +3573,10 @@
       "宿筠昂",
       "赵记昌"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "vocational": 1
+    "group": [
+      "official",
+      "vocational"
+    ]
   },
   {
     "id": "A19",
@@ -3578,10 +3587,10 @@
       "王立业",
       "贺嘉琦"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "F36",
@@ -3592,10 +3601,10 @@
       "王永通",
       "许成俊"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "vocational": 1
+    "group": [
+      "official",
+      "vocational"
+    ]
   },
   {
     "id": "G07",
@@ -3606,10 +3615,10 @@
       "张恒",
       "赵雯"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "B31",
@@ -3620,10 +3629,10 @@
       "刘勇杰",
       "宋盏"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "E21",
@@ -3634,10 +3643,11 @@
       "陈妍伊",
       "黄子煜"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": 1,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "girl",
+      "undergraduate"
+    ]
   },
   {
     "id": "D14",
@@ -3648,10 +3658,10 @@
       "刘树奇",
       "卜卫东"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   },
   {
     "id": "D02",
@@ -3662,9 +3672,9 @@
       "边佳",
       "陈超然"
     ],
-    "official": 1,
-    "unofficial": false,
-    "girl": false,
-    "undergraduate": 1
+    "group": [
+      "official",
+      "undergraduate"
+    ]
   }
 ]

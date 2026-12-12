@@ -1,342 +1,456 @@
 [
   {
     "id": "120483163",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "name": "U Tokyo (Inoue, Isa, Takaya)",
     "icpc_id": "454144"
   },
   {
     "id": "120483129",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "name": "NJU (LIU, Ling, Zhang)",
     "icpc_id": "454134"
   },
   {
     "id": "120483167",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "name": "Tsinghua (Zhu, Yan, Wang)",
     "icpc_id": "454128"
   },
   {
     "id": "120483155",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "name": "Swarthmore (Mou, Leeds, Wang)",
     "icpc_id": "453877"
   },
   {
     "id": "120483135",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "name": "NYCU (Yu, Sheng, WU)",
     "icpc_id": "454143"
   },
   {
     "id": "120483191",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "name": "Zhejiang U (Lyu, Li, Zhang)",
     "icpc_id": "454135"
   },
   {
     "id": "120483123",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "name": "Kyoto U (Kadono, Yamaoka, Urakami)",
     "icpc_id": "454146"
   },
   {
     "id": "120483109",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "name": "Fudan U (Gao, Wen, Wu)",
     "icpc_id": "542753"
   },
   {
     "id": "120483087",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "name": "BUAA (Zhong, Wu, Deng)",
     "icpc_id": "561278"
   },
   {
     "id": "120483197",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "name": "Utrecht - Leiden (Spelier, Henstra, de Vries)",
     "icpc_id": "453864"
   },
   {
     "id": "120483091",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "name": "BINUS (Mualim, Yosef, Samuel)",
     "icpc_id": "454155"
   },
   {
     "id": "120483089",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "name": "BNU (Li, Wu, Jianrong)",
     "icpc_id": "561279"
   },
   {
     "id": "120483147",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "name": "SJTU (Meng, Liu, Sun)",
     "icpc_id": "454136"
   },
   {
     "id": "120483115",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "name": "Hangzhou Dianzi U (CHEN, Zhu, Gu)",
     "icpc_id": "454129"
   },
   {
     "id": "120483101",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "name": "Cornell* (Liao, Lou, He)",
     "icpc_id": "453876"
   },
   {
     "id": "120483095",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "name": "Charles U - Prague* (Volhejn, Bialas, Hladík)",
     "icpc_id": "453869"
   },
   {
     "id": "120483145",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "name": "SDU (Li, JingSheng, Huo)",
     "icpc_id": "454132"
   },
   {
     "id": "120483157",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "name": "CUHK (Chow, Wong, Wong)",
     "icpc_id": "454032"
   },
   {
     "id": "120483141",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "name": "Peking U (Wang, Yang, Guo)",
     "icpc_id": "454181"
   },
   {
     "id": "120483183",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "name": "Univ. of Tsukuba (Matsuzaki, Koike, Maeda)",
     "icpc_id": "454149"
   },
   {
     "id": "120483151",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "name": "SEU (Chen, Chen, Han)",
     "icpc_id": "551742"
   },
   {
     "id": "120483133",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "name": "NUS (Teo, Bay, Bansal)",
     "icpc_id": "454142"
   },
   {
     "id": "120483173",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "name": "UP Catalunya (Ortega, Folch Aldehuelo, Rodriguez Manso)",
     "icpc_id": "454205"
   },
   {
     "id": "120483177",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "name": "UESTC* (Zhou, Hu, Zhu)",
     "icpc_id": "454139"
   },
   {
     "id": "120483171",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "name": "UNI-FC (Miní Huambachano, Sanchez Rojas, Galván Oyola)",
     "icpc_id": "453583"
   },
   {
     "id": "120812998",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "name": "NTHU (Ho, Chen, Chen)",
     "icpc_id": "542766"
   },
   {
     "id": "120483185",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "name": "U Waterloo (Mahmoudian Bidgoli, Li, Leung)",
     "icpc_id": "453872"
   },
   {
     "id": "120483127",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "name": "McGill U (Hu, Vuong, Sogut)",
     "icpc_id": "454418"
   },
   {
     "id": "120483093",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "name": "Caltech (Yu, Chen, Leing)",
     "icpc_id": "453888"
   },
   {
     "id": "120483189",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "name": "Waseda U. (Yoshimura, Nagasawa, Yamada)",
     "icpc_id": "546331"
   },
   {
     "id": "120483193",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "name": "ZZU (Zhang, Su, Chen)",
     "icpc_id": "542752"
   },
   {
     "id": "120483161",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "name": "UT Austin (Lamoreaux, Maddur, Durvasula)",
     "icpc_id": "453581"
   },
   {
     "id": "120483103",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "name": "ECNU (Zhu, Zhao, Xie)",
     "icpc_id": "454133"
   },
   {
     "id": "120483111",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "name": "Fuzhou U (Li, Fu, Wu)",
     "icpc_id": "454137"
   },
   {
     "id": "120483181",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "name": "US - VNU (Nguyen, Pham, Nguyen-Diep)",
     "icpc_id": "557787"
   },
   {
     "id": "120483105",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "name": "ESCOM IPN (Ontiveros Salazar, Macías Márquez, González Vélez)",
     "icpc_id": "453567"
   },
   {
     "id": "120483195",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "name": "Zhongshan U (Huang, Li, Lin)",
     "icpc_id": "454130"
   },
   {
     "id": "120483117",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "name": "HUST (Le, Le, Tran)",
     "icpc_id": "557788"
   },
   {
     "id": "120483121",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "name": "KAIST (Shin, Cho, Ko)",
     "icpc_id": "454153"
   },
   {
     "id": "120483153",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "name": "SMU (Jiang, Yan, Yang)",
     "icpc_id": "542759"
   },
   {
     "id": "120483113",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "name": "Georgia Tech (Chen, Gao, Fatehpuria)",
     "icpc_id": "453886"
   },
   {
     "id": "120483159",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "name": "U Auckland (Zhang, Chen, Shen)",
     "icpc_id": "453590"
   },
   {
     "id": "121011386",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "name": "U Wisconsin - Madison"
   },
   {
     "id": "120483187",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "name": "Zagreb (Kišić, Klepec, Vidas)",
     "icpc_id": "453871"
   },
   {
     "id": "120483099",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "name": "Columbia U (Zhang, Xu, Tao)",
     "icpc_id": "454417"
   },
   {
     "id": "120483165",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "name": "UWA (Smith, Gee, Smith)",
     "icpc_id": "453561"
   },
   {
     "id": "120483179",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "name": "UET - VNU (Nguyen, Pham Tuan, Nguyen Minh)",
     "icpc_id": "454154"
   },
   {
     "id": "120483107",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "name": "FC-UNAM (Almendra Hernández, García Morán, Anaya Gonzalez)",
     "icpc_id": "453570"
   },
   {
     "id": "120483137",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "name": "NYU (Polizzotto, Li, Chen)",
     "icpc_id": "454420"
   },
   {
     "id": "120483097",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "name": "CUMT (Liwen, Jiang, Fan)",
     "icpc_id": "454140"
   },
   {
     "id": "120483175",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "name": "UC Berkeley (Yu, Guo, Balaji)",
     "icpc_id": "542746"
   },
   {
     "id": "120483149",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "name": "SHU (Miao, Cai, Zhou)",
     "icpc_id": "454127"
   },
   {
     "id": "120483085",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "name": "ADMU (Dulay, Cesista, Ortega)",
     "icpc_id": "454157"
   },
   {
     "id": "120483119",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "name": "ITSUR (Gutierrez Calderon, Martínez Villagómez, Mendoza García)",
     "icpc_id": "453569"
   },
   {
     "id": "120483131",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "name": "NUAA (Mao, Zhen, Xiang)",
     "icpc_id": "454141"
   },
   {
     "id": "120483125",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "name": "LAU (Haj Ahmad, Ayache, Al Kontar)",
     "icpc_id": "541511"
   },
   {
     "id": "120483139",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "name": "NYUAD (Wang, Liu, Mai)",
     "icpc_id": "453912"
   }

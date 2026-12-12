@@ -48,24 +48,8 @@ ALLOWED_EXTRA_FIELDS: dict[type[BaseModel], frozenset[str]] = {
     ),
     Team: frozenset(
         {
-            # legacy aliases normalised by @xcpcio/core createTeam()
+            # legacy alias normalised by @xcpcio/core createTeam()
             "team_name",
-            "official",
-            "unofficial",
-            "girl",
-            # contest-specific boolean flags normalised into `group`
-            "undergraduate",
-            "vocational",
-            "junior",
-            "xiangtan",
-            "jiangsu",
-            "invite",
-            "group_a",
-            "group_b",
-            "xx",
-            "highschool",
-            "gaozhi",
-            "girls",
         }
     ),
 }

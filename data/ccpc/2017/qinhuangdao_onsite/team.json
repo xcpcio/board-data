@@ -3,7 +3,9 @@
     "id": "1",
     "name": "十项全能",
     "organization": "南京理工大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "金力为",
       "徐锐韬",
@@ -15,7 +17,9 @@
     "id": "2",
     "name": "给楼上递PE",
     "organization": "武汉大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "成昌力",
       "王宇飞",
@@ -27,7 +31,9 @@
     "id": "3",
     "name": "希尔伯特空间队",
     "organization": "广东外语外贸大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "林泽聪",
       "谷韶鑫",
@@ -39,7 +45,9 @@
     "id": "4",
     "name": "Tju_WannaCry",
     "organization": "天津大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "傅旭洲",
       "张眸",
@@ -51,7 +59,9 @@
     "id": "5",
     "name": "我的队名不可能让你看到",
     "organization": "中国矿业大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "王泽泓",
       "汪浩港",
@@ -63,7 +73,9 @@
     "id": "6",
     "name": "别走，还能救",
     "organization": "南京晓庄学院",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "张锐捷",
       "李豪杰",
@@ -75,7 +87,9 @@
     "id": "7",
     "name": "1900",
     "organization": "北京林业大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "林旻",
       "张宇奇",
@@ -87,7 +101,9 @@
     "id": "8",
     "name": "唐红的恋歌",
     "organization": "重庆邮电大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "陈果",
       "张浩炜",
@@ -99,7 +115,9 @@
     "id": "9",
     "name": "里仁一队",
     "organization": "燕山大学里仁学院",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "张子旭",
       "李泽宇",
@@ -111,7 +129,9 @@
     "id": "10",
     "name": "传承下去",
     "organization": "哈尔滨商业大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "马凯欣",
       "张斯达",
@@ -123,7 +143,9 @@
     "id": "11",
     "name": "联邦调查局警告",
     "organization": "南京晓庄学院",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "赵鹏宇",
       "朱明航",
@@ -135,7 +157,9 @@
     "id": "12",
     "name": "时梭者",
     "organization": "上海大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "陈之豪",
       "陈嘉文",
@@ -147,7 +171,9 @@
     "id": "13",
     "name": "对不起，我爱你",
     "organization": "中山大学新华学院",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "张锦邦",
       "曾惠靖",
@@ -159,7 +185,9 @@
     "id": "14",
     "name": "电子发烧友",
     "organization": "西北民族大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "朱畅",
       "吕琳涵",
@@ -171,7 +199,9 @@
     "id": "15",
     "name": "中山大学_自动钢琴",
     "organization": "中山大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "徐锦涛",
       "谢泽晖",
@@ -183,7 +213,9 @@
     "id": "16",
     "name": "打得不错",
     "organization": "北京邮电大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "于天舒",
       "杜世航",
@@ -195,7 +227,9 @@
     "id": "17",
     "name": "哈理工15队",
     "organization": "哈尔滨理工大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "张禹",
       "于博",
@@ -207,7 +241,9 @@
     "id": "18",
     "name": "维纳战队",
     "organization": "河北北方学院",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "张培",
       "张国旭",
@@ -219,7 +255,9 @@
     "id": "19",
     "name": "一萌带二傻",
     "organization": "浙江师范大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "叶一凡",
       "卢金民",
@@ -231,7 +269,9 @@
     "id": "20",
     "name": "我觉得不行",
     "organization": "湘潭大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "黄龙",
       "王首勋",
@@ -243,7 +283,9 @@
     "id": "21",
     "name": "不看晕针",
     "organization": "浙江工业大学之江学院",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "王超",
       "黄圣跃",
@@ -255,7 +297,9 @@
     "id": "22",
     "name": "交院唯一队",
     "organization": "河北交通职业技术学院",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "张志宁",
       "李曼",
@@ -267,7 +311,9 @@
     "id": "23",
     "name": "额....",
     "organization": "华中师范大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "聂文尚",
       "王凌凤",
@@ -279,7 +325,9 @@
     "id": "24",
     "name": "内师大3队",
     "organization": "内蒙古师范大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "吴昊",
       "王鑫",
@@ -291,7 +339,9 @@
     "id": "25",
     "name": "ZJUT1",
     "organization": "浙江工业大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "黄坤",
       "张水强",
@@ -303,7 +353,9 @@
     "id": "26",
     "name": "试剑",
     "organization": "河北工业大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "解孟轩",
       "刘鸣江",
@@ -315,7 +367,9 @@
     "id": "27",
     "name": "新蜜蜂小分队",
     "organization": "浙江理工大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "张子扬",
       "严大力",
@@ -327,7 +381,9 @@
     "id": "28",
     "name": "淘汰之刃",
     "organization": "东北大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "茅佳峰",
       "岑榕",
@@ -339,7 +395,9 @@
     "id": "29",
     "name": "那个绿帽子很丑",
     "organization": "国防科技大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "邱昊中",
       "李博辉",
@@ -351,7 +409,9 @@
     "id": "30",
     "name": "随机",
     "organization": "浙江师范大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "陈梁港旭",
       "陈鑫磊",
@@ -363,7 +423,9 @@
     "id": "31",
     "name": "神奇海螺",
     "organization": "广东工业大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "邓宇",
       "苏子健",
@@ -375,7 +437,9 @@
     "id": "32",
     "name": "舟停靠,月色渐渐明了",
     "organization": "华东交通大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "晏显超",
       "徐逸飞",
@@ -387,7 +451,9 @@
     "id": "33",
     "name": "UESTC_星幻",
     "organization": "电子科技大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "万笛文",
       "韩世欣",
@@ -399,7 +465,9 @@
     "id": "34",
     "name": "我觉得OK",
     "organization": "郑州轻工业学院",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "申璞",
       "张宇",
@@ -411,7 +479,9 @@
     "id": "35",
     "name": "连连看",
     "organization": "吉林大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "黄鹤翔",
       "孟凡强",
@@ -423,7 +493,9 @@
     "id": "36",
     "name": "轻轻的一个稳",
     "organization": "哈尔滨工程大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "赵子翔",
       "杨卓",
@@ -435,7 +507,9 @@
     "id": "37",
     "name": "UnKnown",
     "organization": "武汉科技大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "汪志",
       "章哲铭",
@@ -447,7 +521,9 @@
     "id": "38",
     "name": "北上",
     "organization": "浙江大学城市学院",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "孙嘉炜",
       "周德阳",
@@ -459,7 +535,9 @@
     "id": "39",
     "name": "撕了字纸吃柿子",
     "organization": "南京晓庄学院",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "薛明怡",
       "郝云飞",
@@ -471,7 +549,9 @@
     "id": "40",
     "name": "河北大学云帆一队",
     "organization": "河北大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "周梦禹",
       "李朋彪",
@@ -483,7 +563,9 @@
     "id": "41",
     "name": "奉均衡之命",
     "organization": "中南民族大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "陈浩元",
       "杨雨昕",
@@ -495,7 +577,9 @@
     "id": "42",
     "name": "不会英语",
     "organization": "清华大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "方燠",
       "庄天翼",
@@ -507,7 +591,9 @@
     "id": "43",
     "name": "SYSU_观星者",
     "organization": "中山大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "何颂恒",
       "罗卓枫",
@@ -519,7 +605,9 @@
     "id": "44",
     "name": "这将是一场屠杀",
     "organization": "中北大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "陈权威",
       "李昌浩",
@@ -531,7 +619,9 @@
     "id": "45",
     "name": "如果奇迹有颜色",
     "organization": "吉林大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "陶锴",
       "黄昊天",
@@ -543,7 +633,9 @@
     "id": "46",
     "name": "墙角猫",
     "organization": "安徽大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "汪敏瑞",
       "孔晨皓",
@@ -555,7 +647,9 @@
     "id": "47",
     "name": "工匠队",
     "organization": "石家庄铁道大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "成志杨",
       "王中玉",
@@ -567,7 +661,9 @@
     "id": "48",
     "name": "凛冬将至",
     "organization": "长春理工大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "杨晓罡",
       "张晨晨",
@@ -579,7 +675,9 @@
     "id": "49",
     "name": "奔跑的MT",
     "organization": "长沙理工大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "杜荣",
       "杨栩",
@@ -591,7 +689,9 @@
     "id": "50",
     "name": "全给党",
     "organization": "北京大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "吉如一",
       "洪华敦",
@@ -603,7 +703,9 @@
     "id": "51",
     "name": "两位大佬多带带小弟我",
     "organization": "华南理工大学软件学院",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "余信志",
       "林安然",
@@ -615,7 +717,9 @@
     "id": "52",
     "name": "周六咸鱼队",
     "organization": "北京邮电大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "肖智轩",
       "陈博洋",
@@ -627,7 +731,9 @@
     "id": "53",
     "name": "终末之冬",
     "organization": "北京交通大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "高洪杰",
       "王之博",
@@ -639,7 +745,9 @@
     "id": "54",
     "name": "对不队",
     "organization": "大连理工大学软件学院",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "李煜峰",
       "高凯",
@@ -651,7 +759,9 @@
     "id": "55",
     "name": "队友不知道叫什么队名",
     "organization": "山东理工大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "李东庆",
       "赵祥宇",
@@ -663,7 +773,9 @@
     "id": "56",
     "name": "这辈子不可能打工的",
     "organization": "江西师范大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "胡涛",
       "王莞原",
@@ -675,7 +787,9 @@
     "id": "57",
     "name": "歪歪歪",
     "organization": "中国传媒大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "王怡楠",
       "卢玉洁",
@@ -687,7 +801,9 @@
     "id": "58",
     "name": "深藏功与名",
     "organization": "桂林电子科技大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "邹海樟",
       "杜国良",
@@ -699,7 +815,9 @@
     "id": "59",
     "name": "TJU_Are_you_hungry",
     "organization": "天津大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "姜铁",
       "郭谢帆",
@@ -711,7 +829,9 @@
     "id": "60",
     "name": "给我个银好不好",
     "organization": "河南大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "陈浩杰",
       "程春阳",
@@ -723,7 +843,9 @@
     "id": "61",
     "name": "红队列",
     "organization": "华南理工大学计算机学院",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "郭宇",
       "邵逸臻",
@@ -735,7 +857,9 @@
     "id": "62",
     "name": "圣剑号",
     "organization": "山东科技大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "王荣勋",
       "王文晖",
@@ -747,7 +871,9 @@
     "id": "63",
     "name": "ACarp",
     "organization": "浙江工业大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "范一磊",
       "朱欣定",
@@ -759,7 +885,9 @@
     "id": "64",
     "name": "从零开始",
     "organization": "南京邮电大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "李争彦",
       "张威",
@@ -771,7 +899,9 @@
     "id": "65",
     "name": "喵帕斯",
     "organization": "深圳大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "傅奕飞",
       "黄志伟",
@@ -783,7 +913,9 @@
     "id": "66",
     "name": "不太OK",
     "organization": "山东师范大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "宋俊阳",
       "孙文韬",
@@ -795,7 +927,9 @@
     "id": "67",
     "name": "说学逗唱",
     "organization": "西安交通大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "李子扬",
       "吴航",
@@ -807,7 +941,9 @@
     "id": "68",
     "name": "无尽挑战",
     "organization": "广东工业大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "叶境炫",
       "张立伟",
@@ -819,7 +955,9 @@
     "id": "69",
     "name": "保定职业技术学院国赛队",
     "organization": "保定职业技术学院",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "刘浩泽",
       "杨振通",
@@ -831,7 +969,9 @@
     "id": "70",
     "name": "QQ奶糖",
     "organization": "北京师范大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "曾耀辉",
       "孙科",
@@ -843,7 +983,9 @@
     "id": "71",
     "name": "随便乱搞",
     "organization": "北京林业大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "高佳萌",
       "凌伟博",
@@ -855,7 +997,9 @@
     "id": "72",
     "name": "人生已经如此的艰难",
     "organization": "北京航空航天大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "张少昂",
       "姜圣虎",
@@ -867,7 +1011,9 @@
     "id": "73",
     "name": "春风十里不如你",
     "organization": "重庆邮电大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "秦锐锋",
       "梁炬鸿",
@@ -879,7 +1025,9 @@
     "id": "74",
     "name": "CE使我快乐",
     "organization": "北京航空航天大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "林子义",
       "黄浩东",
@@ -891,8 +1039,10 @@
     "id": "75",
     "name": "想队名需要灵感",
     "organization": "南阳理工学院",
-    "official": 1,
-    "girl": 1,
+    "group": [
+      "official",
+      "girl"
+    ],
     "members": [
       "简晓冉",
       "耿曼",
@@ -904,7 +1054,9 @@
     "id": "76",
     "name": "牙髓发炎",
     "organization": "西北大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "成可",
       "张魁元",
@@ -916,7 +1068,9 @@
     "id": "77",
     "name": "诺伦",
     "organization": "复旦大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "张天翔",
       "王飒",
@@ -928,7 +1082,9 @@
     "id": "78",
     "name": "暴力出奇迹",
     "organization": "吉林大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "姜超",
       "杨珉",
@@ -940,7 +1096,9 @@
     "id": "79",
     "name": "大吉大利 晚上吃鸡",
     "organization": "浙江中医药大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "陈健",
       "蒋益波",
@@ -952,7 +1110,9 @@
     "id": "80",
     "name": "战狼",
     "organization": "北方工业大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "赵哲昊",
       "周宇航",
@@ -964,7 +1124,9 @@
     "id": "81",
     "name": "你们的代码都不队",
     "organization": "华中科技大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "尹榛菲",
       "蔡淳昊",
@@ -976,7 +1138,9 @@
     "id": "82",
     "name": "前方高能所",
     "organization": "中国科学院大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "韩雨",
       "李建徽",
@@ -988,7 +1152,9 @@
     "id": "83",
     "name": "为什么不问问海绵宝宝",
     "organization": "苏州大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "赵刘豪",
       "盛俭",
@@ -1000,7 +1166,9 @@
     "id": "84",
     "name": "绯色月下",
     "organization": "东北师范大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "陈敏锐",
       "王长虎",
@@ -1012,7 +1180,9 @@
     "id": "85",
     "name": "奇点",
     "organization": "大连理工大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "周君豪",
       "聂小楠",
@@ -1024,7 +1194,9 @@
     "id": "86",
     "name": "幸运星",
     "organization": "华中农业大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "李杰",
       "孙浩天",
@@ -1036,7 +1208,9 @@
     "id": "87",
     "name": "听取WA声一片",
     "organization": "华东师范大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "张羽戈",
       "黄承扬",
@@ -1048,7 +1222,9 @@
     "id": "88",
     "name": "魔典",
     "organization": "上海交通大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "金之涵",
       "张凯羿",
@@ -1060,7 +1236,9 @@
     "id": "89",
     "name": "三脸懵逼",
     "organization": "中国人民解放军信息工程大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "曾成",
       "陈石",
@@ -1072,7 +1250,9 @@
     "id": "90",
     "name": "洛伦兹",
     "organization": "北京师范大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "吕青松",
       "兰晓翰",
@@ -1084,7 +1264,9 @@
     "id": "91",
     "name": "迷路的指针",
     "organization": "福建工程学院",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "兰家旺",
       "迟进涛",
@@ -1096,7 +1278,9 @@
     "id": "92",
     "name": "23333333",
     "organization": "东华大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "隋新元",
       "胡继强",
@@ -1108,7 +1292,9 @@
     "id": "93",
     "name": "为什么您这么强",
     "organization": "哈尔滨工业大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "孙慧东",
       "马玉坤",
@@ -1120,7 +1306,9 @@
     "id": "94",
     "name": "我，青玉德，吃鸡！",
     "organization": "南京大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "陈继劲",
       "傅子奇",
@@ -1132,7 +1320,9 @@
     "id": "95",
     "name": "麻辣烫烫烫",
     "organization": "哈尔滨工业大学(威海)",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "陈永强",
       "王交彤",
@@ -1144,7 +1334,9 @@
     "id": "96",
     "name": "90后老男人",
     "organization": "天津工业大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "陈成",
       "王威博",
@@ -1156,7 +1348,9 @@
     "id": "97",
     "name": "摩卡队",
     "organization": "山东大学（威海）",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "连理",
       "张江瑜",
@@ -1168,7 +1362,9 @@
     "id": "98",
     "name": "极限火花",
     "organization": "华南农业大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "佃锐彬",
       "肖文洋",
@@ -1180,7 +1376,9 @@
     "id": "99",
     "name": "一起A",
     "organization": "黑龙江大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "徐绅宝",
       "郑胜",
@@ -1192,7 +1390,9 @@
     "id": "100",
     "name": "SYSU_打印机缺纸",
     "organization": "中山大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "项正熙",
       "傅畅",
@@ -1204,7 +1404,9 @@
     "id": "101",
     "name": "来包辣条压压惊",
     "organization": "浙江理工大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "潘灵伟",
       "胡震元",
@@ -1216,7 +1418,9 @@
     "id": "102",
     "name": "巴洛克",
     "organization": "复旦大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "陈楷予",
       "郑卓睿",
@@ -1228,7 +1432,9 @@
     "id": "103",
     "name": "0.99的450次方",
     "organization": "吉首大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "何顺平",
       "雷永辉",
@@ -1240,7 +1446,9 @@
     "id": "104",
     "name": "喵喵喵喵喵",
     "organization": "西安电子科技大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "傅后榆",
       "代玉泉",
@@ -1252,7 +1460,9 @@
     "id": "105",
     "name": "胖达斯",
     "organization": "河北金融学院",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "肖成",
       "张松",
@@ -1264,7 +1474,9 @@
     "id": "106",
     "name": "CFC全家桶",
     "organization": "国防科技大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "陈艾",
       "付明哲",
@@ -1276,7 +1488,9 @@
     "id": "107",
     "name": "连理对",
     "organization": "山东大学（威海）",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "王金晖",
       "周弘邺",
@@ -1288,7 +1502,9 @@
     "id": "108",
     "name": "耀变星",
     "organization": "上海交通大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "陈伟哲",
       "杨培铭",
@@ -1300,7 +1516,9 @@
     "id": "109",
     "name": "燕山一脉  渤海之怀",
     "organization": "南阳理工学院",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "刘玉强",
       "陈顺波",
@@ -1312,7 +1530,9 @@
     "id": "110",
     "name": "队名被学长嫌弃了",
     "organization": "郑州大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "金芝光",
       "王鼎",
@@ -1324,7 +1544,9 @@
     "id": "111",
     "name": "苟·德川家康·薛定谔",
     "organization": "华南理工大学软件学院",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "卢健杰",
       "朱世靖",
@@ -1336,7 +1558,9 @@
     "id": "112",
     "name": "动次打次普利咕噜卜多毕陆翁",
     "organization": "清华大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "谢兴宇",
       "孙文厚",
@@ -1348,7 +1572,9 @@
     "id": "113",
     "name": "这不太好吧",
     "organization": "哈尔滨工业大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "郑晨光",
       "杨金然",
@@ -1360,7 +1586,9 @@
     "id": "114",
     "name": "痛苦的鸭嘴笔",
     "organization": "哈尔滨工业大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "王安杰",
       "任瀚祥",
@@ -1372,7 +1600,9 @@
     "id": "115",
     "name": "钢琴湖划水",
     "organization": "中国传媒大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "李炳帅",
       "邱锐",
@@ -1384,7 +1614,9 @@
     "id": "116",
     "name": "It_is_true",
     "organization": "武汉科技大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "彭文虎",
       "李文轼",
@@ -1396,7 +1628,9 @@
     "id": "117",
     "name": "就是不微笑",
     "organization": "东北林业大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "刘哲",
       "田宇航",
@@ -1408,7 +1642,9 @@
     "id": "118",
     "name": "防脱偏方交流",
     "organization": "东北大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "张格皓",
       "刘小泽",
@@ -1420,7 +1656,9 @@
     "id": "119",
     "name": "无畏号",
     "organization": "山东科技大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "郑源",
       "尹贯宇",
@@ -1432,7 +1670,9 @@
     "id": "120",
     "name": "野牛蛙",
     "organization": "广东工业大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "陈震东",
       "黄忠粤",
@@ -1444,7 +1684,9 @@
     "id": "121",
     "name": "欲言又止",
     "organization": "青岛大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "郑尚哲",
       "谭昊",
@@ -1456,7 +1698,9 @@
     "id": "122",
     "name": "充满愉悦的为朕粉碎吧",
     "organization": "河南理工大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "王迎港",
       "张永雷",
@@ -1468,7 +1712,9 @@
     "id": "123",
     "name": "赴京赶考",
     "organization": "中国科学院大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "梁爽",
       "卢云帆",
@@ -1480,7 +1726,9 @@
     "id": "124",
     "name": "大吉大利晚上吃鸡",
     "organization": "东南大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "谈正",
       "陈永锐",
@@ -1492,7 +1740,9 @@
     "id": "125",
     "name": "FE1",
     "organization": "山东财经大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "张晨昊",
       "曹熙庭",
@@ -1504,7 +1754,9 @@
     "id": "126",
     "name": "输入输出流",
     "organization": "山东大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "俞旭铮",
       "熊理达",
@@ -1516,7 +1768,9 @@
     "id": "127",
     "name": "天天活在梦里",
     "organization": "华北电力大学科技学院",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "阚一为",
       "张智泉",
@@ -1528,7 +1782,9 @@
     "id": "128",
     "name": "编码之心",
     "organization": "湖南科技大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "徐赛博",
       "刘题勇",
@@ -1540,7 +1796,9 @@
     "id": "129",
     "name": "UESTC_姚姚乐",
     "organization": "电子科技大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "李晓彤",
       "姚佩成",
@@ -1552,7 +1810,9 @@
     "id": "130",
     "name": "校长说拿牌就给装空调",
     "organization": "西安邮电大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "刘敏",
       "李思远",
@@ -1564,7 +1824,9 @@
     "id": "131",
     "name": "无题",
     "organization": "福州大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "李进",
       "林诗尧",
@@ -1576,7 +1838,9 @@
     "id": "132",
     "name": "先等我们下楼拿个外卖",
     "organization": "河南大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "赵一博",
       "杨乐",
@@ -1588,7 +1852,9 @@
     "id": "133",
     "name": "无桨小船",
     "organization": "南京大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "韩博",
       "郭逢源",
@@ -1600,7 +1866,9 @@
     "id": "134",
     "name": "两个小辫",
     "organization": "山东大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "崔晨",
       "霍瑜",
@@ -1612,7 +1880,9 @@
     "id": "135",
     "name": "我心飞扬",
     "organization": "中国人民武装警察部队学院",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "吴禹甫",
       "刘璇",
@@ -1624,7 +1894,9 @@
     "id": "136",
     "name": "以下各队",
     "organization": "厦门大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "吴生森",
       "吴穹",
@@ -1636,7 +1908,9 @@
     "id": "137",
     "name": "HDU-T011",
     "organization": "杭州电子科技大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "侯越",
       "李聪",
@@ -1648,7 +1922,9 @@
     "id": "138",
     "name": "近王者",
     "organization": "上海交通大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "黄文瀚",
       "刘天怡",
@@ -1660,7 +1936,9 @@
     "id": "139",
     "name": "原地爆炸",
     "organization": "中南林业科技大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "陈宇龙",
       "徐瑞准",
@@ -1672,7 +1950,9 @@
     "id": "140",
     "name": "绅士",
     "organization": "华南农业大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "黎明奔",
       "张宏海",
@@ -1684,7 +1964,9 @@
     "id": "141",
     "name": "FTD",
     "organization": "西安欧亚学院",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "马欢欢",
       "杨璐鹏",
@@ -1696,7 +1978,9 @@
     "id": "142",
     "name": "斯拜德曼队",
     "organization": "湖南大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "梁天翔",
       "胡超慧",
@@ -1708,7 +1992,9 @@
     "id": "143",
     "name": "理想666",
     "organization": "南京航空航天大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "李想",
       "雷涛",
@@ -1720,7 +2006,9 @@
     "id": "144",
     "name": "有过之而不及",
     "organization": "台州学院",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "徐志文",
       "梁紫怡",
@@ -1732,7 +2020,9 @@
     "id": "145",
     "name": "流星一条！",
     "organization": "北京林业大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "贾梓健",
       "孙涛",
@@ -1744,7 +2034,9 @@
     "id": "146",
     "name": "哈理工19队",
     "organization": "哈尔滨理工大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "李健",
       "黄楚伟",
@@ -1756,7 +2048,9 @@
     "id": "147",
     "name": "蛋黄煎饼",
     "organization": "东北农业大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "赵海林",
       "曾庆宇",
@@ -1768,7 +2062,9 @@
     "id": "148",
     "name": "原初之火",
     "organization": "广州大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "陈新",
       "余涵",
@@ -1780,7 +2076,9 @@
     "id": "149",
     "name": "我们队有女孩子",
     "organization": "山东理工大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "梁剑锋",
       "刘莹",
@@ -1792,7 +2090,9 @@
     "id": "150",
     "name": "狂交原谅色",
     "organization": "上海大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "顾伟峰",
       "邵伟",
@@ -1804,7 +2104,9 @@
     "id": "151",
     "name": "红A之队",
     "organization": "苏州大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "孙昌来",
       "沈天豪",
@@ -1816,7 +2118,9 @@
     "id": "152",
     "name": "HDU-Wcdw",
     "organization": "杭州电子科技大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "戴心怡",
       "钱越琪",
@@ -1828,7 +2132,9 @@
     "id": "153",
     "name": "内师大1队",
     "organization": "内蒙古师范大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "滑峰",
       "朱皓",
@@ -1840,7 +2146,9 @@
     "id": "154",
     "name": "疾风打铁队",
     "organization": "湖南工业大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "夏涛",
       "刘峰",
@@ -1852,7 +2160,9 @@
     "id": "155",
     "name": "河北工程勇士",
     "organization": "河北工程大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "河北打铁王",
       "王旗波",
@@ -1864,7 +2174,9 @@
     "id": "156",
     "name": "关键时刻",
     "organization": "北京师范大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "曹书林",
       "李敏婕",
@@ -1876,7 +2188,9 @@
     "id": "157",
     "name": "可爱多赛高",
     "organization": "厦门理工学院",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "叶文佳",
       "石佳豪",
@@ -1888,7 +2202,9 @@
     "id": "158",
     "name": "UESTC_刘大爷说的队",
     "organization": "电子科技大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "袁海韵",
       "张逸伟",
@@ -1900,7 +2216,9 @@
     "id": "159",
     "name": "蕾远",
     "organization": "中国科学技术大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "赵宏祝",
       "游翎璟",
@@ -1912,7 +2230,9 @@
     "id": "160",
     "name": "咸鱼王",
     "organization": "南京大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "吴一楠",
       "凌弘毅",
@@ -1924,7 +2244,9 @@
     "id": "161",
     "name": "Free Loop",
     "organization": "南京理工大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "沈思远",
       "马云天",
@@ -1936,7 +2258,9 @@
     "id": "162",
     "name": "幻影坦克",
     "organization": "长春工业大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "任义",
       "姜丁源",
@@ -1948,7 +2272,9 @@
     "id": "163",
     "name": "新新月光",
     "organization": "浙江财经大学东方学院",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "张海栋",
       "王豪",
@@ -1960,7 +2286,9 @@
     "id": "164",
     "name": "梦之翼",
     "organization": "衡水学院",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "娄琨",
       "刘大旺",
@@ -1972,7 +2300,9 @@
     "id": "165",
     "name": "JXUFE_求你马老公抱",
     "organization": "江西财经大学（信息管理学院）",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "赖长权",
       "钟裕",
@@ -1984,7 +2314,9 @@
     "id": "166",
     "name": "11说的话都队",
     "organization": "清华大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "李诗懿",
       "罗崚骁",
@@ -1996,7 +2328,9 @@
     "id": "167",
     "name": "上课摸鱼",
     "organization": "宁波大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "潘凌超",
       "沈鸿",
@@ -2008,7 +2342,9 @@
     "id": "168",
     "name": "sdau_qhd",
     "organization": "山东农业大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "郭加鹏",
       "卢志远",
@@ -2020,7 +2356,9 @@
     "id": "169",
     "name": "大吉大利",
     "organization": "福州大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "管宇",
       "付逸豪",
@@ -2032,7 +2370,9 @@
     "id": "170",
     "name": "维他奶",
     "organization": "复旦大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "李京泽",
       "杨永祎",
@@ -2044,7 +2384,9 @@
     "id": "171",
     "name": "Novocaine",
     "organization": "西南交通大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "吕元庶",
       "俞心愉",
@@ -2056,7 +2398,9 @@
     "id": "172",
     "name": "三条咸鱼",
     "organization": "北华大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "关则迎",
       "林倩",
@@ -2068,7 +2412,9 @@
     "id": "173",
     "name": "三骑",
     "organization": "浙江大学城市学院",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "陈董锴",
       "陆凯晨",
@@ -2080,7 +2426,9 @@
     "id": "174",
     "name": "我为暨大续一秒",
     "organization": "暨南大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "林越",
       "徐锶浩",
@@ -2092,7 +2440,9 @@
     "id": "175",
     "name": "被水淹没",
     "organization": "同济大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "常竣勃",
       "陈潘钺",
@@ -2104,7 +2454,9 @@
     "id": "176",
     "name": "Chobi17",
     "organization": "成都信息工程大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "林湖龙",
       "陈彦君",
@@ -2116,7 +2468,9 @@
     "id": "177",
     "name": "评测机真的很严格",
     "organization": "北京邮电大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "曹博希",
       "顾溢杰",
@@ -2128,7 +2482,9 @@
     "id": "178",
     "name": "嘟噜",
     "organization": "中国矿业大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "蒋理文",
       "蒋宇",
@@ -2140,7 +2496,9 @@
     "id": "179",
     "name": "看起来敲好次==",
     "organization": "重庆大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "程小桂",
       "刘洋",
@@ -2152,7 +2510,9 @@
     "id": "180",
     "name": "试水船员",
     "organization": "青岛大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "马荣坤",
       "曾檄",
@@ -2164,7 +2524,9 @@
     "id": "181",
     "name": "光之冲风",
     "organization": "西南民族大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "安健侨",
       "王金宇",
@@ -2176,7 +2538,9 @@
     "id": "182",
     "name": "1977的回忆",
     "organization": "合肥工业大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "宋翎宇",
       "鲍嘉前",
@@ -2188,7 +2552,9 @@
     "id": "183",
     "name": "融合",
     "organization": "中国人民解放军陆军工程大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "杨森",
       "白韦华",
@@ -2200,7 +2566,9 @@
     "id": "184",
     "name": "三瓶养乐多",
     "organization": "重庆大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "朱培鑫",
       "王俊富",
@@ -2212,8 +2580,10 @@
     "id": "185",
     "name": "对对对",
     "organization": "北京化工大学",
-    "official": 1,
-    "girl": 1,
+    "group": [
+      "official",
+      "girl"
+    ],
     "members": [
       "张熠坤",
       "邓佩瑶",
@@ -2225,7 +2595,9 @@
     "id": "186",
     "name": "三只松鼠",
     "organization": "中国石油大学（华东）",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "周琪涵",
       "张威",
@@ -2237,7 +2609,9 @@
     "id": "187",
     "name": "南工软件",
     "organization": "南阳理工学院",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "李正举",
       "曾鸣",
@@ -2249,7 +2623,9 @@
     "id": "188",
     "name": "最强王者",
     "organization": "华南师范大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "李红婷",
       "曾令韬",
@@ -2261,7 +2637,9 @@
     "id": "189",
     "name": "华侨大学大师队",
     "organization": "华侨大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "张坤容",
       "谢楠",
@@ -2273,7 +2651,9 @@
     "id": "190",
     "name": "黑水舰队",
     "organization": "华东理工大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "李霄",
       "赵李洋",
@@ -2285,7 +2665,9 @@
     "id": "191",
     "name": "吃鸡大队",
     "organization": "中国科学技术大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "李子旸",
       "马凯",
@@ -2297,7 +2679,9 @@
     "id": "192",
     "name": "测试账号",
     "organization": "东北大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "武嘉鑫",
       "李柏雨",
@@ -2309,7 +2693,9 @@
     "id": "193",
     "name": "暗黑佟大为",
     "organization": "华中师范大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "孟永康",
       "官展鹏",
@@ -2321,7 +2707,9 @@
     "id": "194",
     "name": "禁绝边境线",
     "organization": "东北师范大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "李邦宁",
       "陈杰",
@@ -2333,7 +2721,9 @@
     "id": "195",
     "name": "看门狗",
     "organization": "安徽大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "罗鹏飞",
       "陈昱翔",
@@ -2345,7 +2735,9 @@
     "id": "196",
     "name": "崂山白花蛇草",
     "organization": "湖南师范大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "郭子源",
       "蒋致远",
@@ -2357,7 +2749,9 @@
     "id": "197",
     "name": "红太阳果太阳",
     "organization": "北京大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "段志健",
       "何颂华",
@@ -2369,7 +2763,9 @@
     "id": "198",
     "name": "院长说拿牌就给报销",
     "organization": "常州大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "蒋炜成",
       "蒋永杰",
@@ -2381,7 +2777,9 @@
     "id": "199",
     "name": "helloworld",
     "organization": "河北地质大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "任国珍",
       "李序",
@@ -2393,7 +2791,9 @@
     "id": "200",
     "name": "求求你们别学了，我跟不上了",
     "organization": "杭州师范大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "林亨泽",
       "王泽宇",
@@ -2405,7 +2805,9 @@
     "id": "201",
     "name": "正在登录",
     "organization": "北京理工大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "姜天洋",
       "蔡晓帆",
@@ -2417,7 +2819,9 @@
     "id": "202",
     "name": "傻帅基",
     "organization": "西安电子科技大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "简林圳",
       "汪浚逸",
@@ -2429,7 +2833,9 @@
     "id": "203",
     "name": "航天361",
     "organization": "南昌理工学院",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "李联帆",
       "张洪超",
@@ -2441,7 +2847,9 @@
     "id": "204",
     "name": "JXUFE_小姐姐与我.avi",
     "organization": "江西财经大学（信息管理学院）",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "应新苗",
       "王睿",
@@ -2453,7 +2861,9 @@
     "id": "205",
     "name": "偷煤人",
     "organization": "南京航空航天大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "高景胜",
       "高天佑",
@@ -2465,7 +2875,9 @@
     "id": "206",
     "name": "三只小学生",
     "organization": "江南大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "李春晖",
       "孙瑞鑫",
@@ -2477,7 +2889,9 @@
     "id": "207",
     "name": "大花猫奔跑",
     "organization": "河北师范大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "张笑萌",
       "王莹莹",
@@ -2489,7 +2903,9 @@
     "id": "208",
     "name": "哈理工05队",
     "organization": "哈尔滨理工大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "刘明辉",
       "刘铭轩",
@@ -2501,7 +2917,9 @@
     "id": "209",
     "name": "很惭愧",
     "organization": "华北电力大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "周鹏威",
       "黄翊峰",
@@ -2513,7 +2931,9 @@
     "id": "210",
     "name": "在这炸丸子正宗",
     "organization": "河海大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "郑涌",
       "王文",
@@ -2525,7 +2945,9 @@
     "id": "211",
     "name": "菖蒲",
     "organization": "天津大学仁爱学院",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "郭凯强",
       "李天麟",
@@ -2537,7 +2959,9 @@
     "id": "212",
     "name": "Foolfish@USC",
     "organization": "南华大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "孙宸",
       "林渊淋",
@@ -2549,7 +2973,9 @@
     "id": "213",
     "name": "头文件",
     "organization": "北京航空航天大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "周环宇",
       "何铭睿",
@@ -2561,7 +2987,9 @@
     "id": "214",
     "name": "HDU-SisterCon",
     "organization": "杭州电子科技大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "高建平",
       "潘奕铭",
@@ -2573,7 +3001,9 @@
     "id": "215",
     "name": "罚吹流下了悔恨的泪水",
     "organization": "中国石油大学（北京）",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "李昊元",
       "吕博枫",
@@ -2585,7 +3015,9 @@
     "id": "216",
     "name": "牛吃草",
     "organization": "浙江理工大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "刘宇峰",
       "包海",
@@ -2597,7 +3029,9 @@
     "id": "217",
     "name": "Tju_kakikukeko",
     "organization": "天津大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "陈献钊",
       "吴琛",
@@ -2609,7 +3043,9 @@
     "id": "218",
     "name": "争取废鱼变咸鱼",
     "organization": "南京航空航天大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "尼博琳",
       "吴腾",
@@ -2621,7 +3057,9 @@
     "id": "219",
     "name": "Ncu#1",
     "organization": "南昌大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "张皓然",
       "李超",
@@ -2633,7 +3071,9 @@
     "id": "220",
     "name": "人民兵工第一笑",
     "organization": "中北大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "孙涛",
       "王永胜",
@@ -2645,7 +3085,9 @@
     "id": "221",
     "name": "我是为了你的熊",
     "organization": "哈尔滨工程大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "王心亮",
       "冯德帆",
@@ -2657,7 +3099,9 @@
     "id": "222",
     "name": "萌新",
     "organization": "重庆师范大学涉外商贸学院",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "江玲新",
       "江新玲",
@@ -2669,7 +3113,9 @@
     "id": "223",
     "name": "不仅仅是打铁",
     "organization": "广东财经大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "钟永发",
       "佘耿东",
@@ -2681,7 +3127,9 @@
     "id": "224",
     "name": "SSPU-冰封王座",
     "organization": "上海第二工业大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "施健一",
       "童晓婷",
@@ -2693,7 +3141,9 @@
     "id": "225",
     "name": "我有8倍镜有98k吗",
     "organization": "长春理工大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "陈俊超",
       "付志强",
@@ -2705,7 +3155,9 @@
     "id": "226",
     "name": "万一A了呢",
     "organization": "西南科技大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "许承旭",
       "朱志平",
@@ -2717,7 +3169,9 @@
     "id": "227",
     "name": "稷下湖的大水怪",
     "organization": "山东理工大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "陶鑫灿",
       "史顺晓",
@@ -2729,7 +3183,9 @@
     "id": "228",
     "name": "你说A我就A",
     "organization": "吉林师范大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "王阳",
       "秦跃",
@@ -2741,7 +3197,9 @@
     "id": "229",
     "name": "主旋律",
     "organization": "青岛大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "李国毅",
       "陈柏成",
@@ -2753,7 +3211,9 @@
     "id": "230",
     "name": "双击六六六",
     "organization": "西南石油大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "何涛",
       "胡英杰",
@@ -2765,7 +3225,9 @@
     "id": "231",
     "name": "威严号",
     "organization": "山东科技大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "翟启明",
       "王树河",
@@ -2777,7 +3239,9 @@
     "id": "232",
     "name": "烛阴",
     "organization": "河南工业大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "徐向阳",
       "徐光辉",
@@ -2789,7 +3253,9 @@
     "id": "233",
     "name": "魔极客",
     "organization": "武汉大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "甄牧放",
       "荣大中",
@@ -2801,7 +3267,9 @@
     "id": "234",
     "name": "哇！金色普通！",
     "organization": "中国地质大学（北京）",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "邹卓君",
       "李博",
@@ -2813,7 +3281,9 @@
     "id": "235",
     "name": "积极向上",
     "organization": "西安理工大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "朱文星",
       "赵鹏",
@@ -2825,7 +3295,9 @@
     "id": "236",
     "name": "SYSU_三个胖子",
     "organization": "中山大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "蒋子潇",
       "梁济凡",
@@ -2837,7 +3309,9 @@
     "id": "237",
     "name": "常山赵子龙",
     "organization": "北京化工大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "资霄",
       "左飞龙",
@@ -2849,7 +3323,9 @@
     "id": "238",
     "name": "北理六队",
     "organization": "北京理工大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "迟泽闻",
       "张黎",
@@ -2861,7 +3337,9 @@
     "id": "239",
     "name": "罗子豪队",
     "organization": "石家庄学院",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "罗子豪",
       "王文静",
@@ -2873,7 +3351,9 @@
     "id": "240",
     "name": "进击的菜魁强",
     "organization": "青岛理工大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "蔡全庆",
       "刘嘉强",
@@ -2885,7 +3365,9 @@
     "id": "241",
     "name": "我永远喜欢阿尔托莉雅-潘德拉贡",
     "organization": "哈尔滨工程大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "蒋润宇",
       "吴雪含",
@@ -2897,7 +3379,9 @@
     "id": "242",
     "name": "错错错",
     "organization": "成都东软学院",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "蒋翼龙",
       "李伟",
@@ -2909,7 +3393,9 @@
     "id": "243",
     "name": "旗开得胜",
     "organization": "中国石油大学（华东）",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "刘乔风",
       "赵奕辰",
@@ -2921,7 +3407,9 @@
     "id": "244",
     "name": "踩一踩楼下",
     "organization": "湘潭大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "陈军",
       "杨舒文",
@@ -2933,7 +3421,9 @@
     "id": "245",
     "name": "福州小学一年级",
     "organization": "福建师范大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "柳阳",
       "陈晓东",
@@ -2945,7 +3435,9 @@
     "id": "246",
     "name": "随便啦",
     "organization": "华东师范大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "曹智杰",
       "陈伟文",
@@ -2957,7 +3449,9 @@
     "id": "247",
     "name": "光明刀",
     "organization": "华中科技大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "刘聪雨",
       "龙昊旻",
@@ -2969,7 +3463,9 @@
     "id": "248",
     "name": "猜歌群",
     "organization": "北京交通大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "何卫锋",
       "郑黎明",
@@ -2981,7 +3477,9 @@
     "id": "249",
     "name": "野草",
     "organization": "四川大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "孙典圣",
       "夏雨杰",
@@ -2993,7 +3491,9 @@
     "id": "250",
     "name": "胜利属于兄弟会",
     "organization": "南京理工大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "刘烨鸣",
       "韩小豪",
@@ -3005,7 +3505,9 @@
     "id": "251",
     "name": "鹏",
     "organization": "南开大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "陈国梁",
       "董和鑫",
@@ -3017,7 +3519,9 @@
     "id": "252",
     "name": "浙江工商大学",
     "organization": "浙江工商大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "徐思晨",
       "水元",
@@ -3029,7 +3533,9 @@
     "id": "253",
     "name": "套路",
     "organization": "长沙理工大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "members": [
       "廖彦翔",
       "刘腾",
