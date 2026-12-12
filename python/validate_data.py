@@ -42,7 +42,6 @@ TARGETS: dict[str, Model] = {
 ALLOWED_EXTRA_FIELDS: dict[type[BaseModel], frozenset[str]] = {
     Contest: frozenset(
         {
-            "problem_quantity",  # superseded by problems/problem_id, still present in old configs
             "link",  # legacy metadata, not consumed by the board
         }
     ),
