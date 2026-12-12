@@ -62,5 +62,8 @@
   "options": {
     "submission_timestamp_unit": "millisecond",
     "enable_organization": true
+  },
+  "team": {
+    "url": "../zhengzhou/team.json"
   }
 }

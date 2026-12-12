@@ -60,7 +60,10 @@
     "enable_organization": true,
     "submission_timestamp_unit": "millisecond"
   },
+  "team": {
+    "url": "../northeastern/team.json"
+  },
   "organizations": {
-    "url": "organizations.json"
+    "url": "../northeastern/organizations.json"
   }
 }

@@ -65,10 +65,13 @@
       "mime": "image/png"
     }
   },
+  "team": {
+    "url": "../liaoning/team.json"
+  },
   "organizations": {
-    "url": "organizations.json"
+    "url": "../liaoning/organizations.json"
   },
   "seat_map": {
-    "url": "seat_map.json"
+    "url": "../liaoning/seat_map.json"
   }
 }

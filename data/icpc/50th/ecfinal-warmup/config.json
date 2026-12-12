@@ -71,11 +71,14 @@
       "mime": "image/png"
     }
   },
+  "team": {
+    "url": "../ecfinal/team.json"
+  },
   "organizations": {
-    "url": "organizations.json"
+    "url": "../ecfinal/organizations.json"
   },
   "seat_map": {
-    "url": "seat_map.json"
+    "url": "../ecfinal/seat_map.json"
   },
   "social_media": {
     "bilibili": "https://www.bilibili.com/video/BV1DaFwzuEyq"

@@ -52,5 +52,8 @@
   },
   "options": {
     "enable_organization": true
+  },
+  "team": {
+    "url": "../changchun/team.json"
   }
 }

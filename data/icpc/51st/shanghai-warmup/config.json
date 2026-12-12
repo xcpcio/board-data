@@ -77,10 +77,13 @@
       "url": "https://r2.xcpcio.com/images/icpc/51st/shanghai/organizations/${organization_id}.png"
     }
   },
+  "team": {
+    "url": "../shanghai/team.json"
+  },
   "organizations": {
-    "url": "organizations.json"
+    "url": "../shanghai/organizations.json"
   },
   "seat_map": {
-    "url": "seat_map.json"
+    "url": "../shanghai/seat_map.json"
   }
 }

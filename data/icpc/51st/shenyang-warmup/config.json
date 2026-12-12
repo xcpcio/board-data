@@ -65,9 +65,9 @@
     }
   },
   "organizations": {
-    "url": "organizations.json"
+    "url": "../shenyang/organizations.json"
   },
   "seat_map": {
-    "url": "seat_map.json"
+    "url": "../shenyang/seat_map.json"
   }
 }

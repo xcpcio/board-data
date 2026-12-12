@@ -44,5 +44,8 @@
   },
   "options": {
     "enable_organization": true
+  },
+  "team": {
+    "url": "../harbin/team.json"
   }
 }
