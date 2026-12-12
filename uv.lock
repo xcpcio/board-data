@@ -230,7 +230,7 @@ dev = [
 [package.metadata]
 requires-dist = [
     { name = "click", specifier = ">=8.3.1" },
-    { name = "xcpcio", specifier = ">=0.85.3" },
+    { name = "xcpcio", specifier = ">=0.105.0" },
 ]
 
 [package.metadata.requires-dev]
@@ -1312,7 +1312,7 @@ wheels = [
 
 [[package]]
 name = "xcpcio"
-version = "0.85.3"
+version = "0.105.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "aiofiles" },
@@ -1327,9 +1327,9 @@ dependencies = [
     { name = "uvicorn" },
     { name = "zstandard" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/9b/8c/4194363ef050547f7f6250ccdbf2606ab9eac888e2b0c8f844bccaae372b/xcpcio-0.85.3.tar.gz", hash = "sha256:64a0de12209babdd688449bc2b85bc2093018bde74fffcd50e9a94d7f20bf407", size = 117002, upload-time = "2026-06-20T14:59:07.131Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/d7/10/d857a14c1d4d396dcdba2cf569ddf469135449d3506cb4311ab230fa164b/xcpcio-0.105.0.tar.gz", hash = "sha256:4fe4c6ab64480a7202ccdb429847097031784c20de89e59127d7a7d075185e48", size = 120766, upload-time = "2026-12-12T02:10:47.918Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/42/c9/abcf6bea58deec10b0ff3e854bb86b82cc7bb00627526baf3a44754c2747/xcpcio-0.85.3-py3-none-any.whl", hash = "sha256:66aae7502ae5a043d4c83e88606a422959d5f1dabe4183cd29543f24e1e78f16", size = 44764, upload-time = "2026-06-20T14:59:06.033Z" },
+    { url = "https://files.pythonhosted.org/packages/43/55/1726bfdcb096e9e6214e310fa0e2bea910762b0532fb48c56a82c0b391e1/xcpcio-0.105.0-py3-none-any.whl", hash = "sha256:4f993ac7a518637909b39650b7086b0cc1af3dff0220999971b045c5c006b090", size = 47728, upload-time = "2026-12-12T02:10:46.964Z" },
 ]
 
 [[package]]
