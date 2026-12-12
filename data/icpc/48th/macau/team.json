@@ -1,6 +1,6 @@
 [
   {
-    "team_id": "199",
+    "id": "199",
     "name": "Kowloon Town MMW",
     "organization": "City University of Hong Kong",
     "official": true,
@@ -9,7 +9,7 @@
     "icpc_id": "916509"
   },
   {
-    "team_id": "200",
+    "id": "200",
     "name": "GenCow, activate!",
     "organization": "City University of Hong Kong",
     "official": true,
@@ -18,7 +18,7 @@
     "icpc_id": "916362"
   },
   {
-    "team_id": "201",
+    "id": "201",
     "name": "Schale",
     "organization": "City University of Macau",
     "official": true,
@@ -27,7 +27,7 @@
     "icpc_id": "917796"
   },
   {
-    "team_id": "202",
+    "id": "202",
     "name": "Perfect Jam",
     "organization": "City University of Macau",
     "official": true,
@@ -36,7 +36,7 @@
     "icpc_id": "904777"
   },
   {
-    "team_id": "203",
+    "id": "203",
     "name": "HKBU",
     "organization": "Hong Kong Baptist University",
     "official": true,
@@ -45,7 +45,7 @@
     "icpc_id": "921528"
   },
   {
-    "team_id": "204",
+    "id": "204",
     "name": "Ichikawa Tobacco",
     "organization": "Hong Kong Polytechnic University",
     "official": true,
@@ -54,7 +54,7 @@
     "icpc_id": "924348"
   },
   {
-    "team_id": "205",
+    "id": "205",
     "name": "HKUST1",
     "organization": "Hong Kong University of Science and Technology",
     "official": true,
@@ -63,7 +63,7 @@
     "icpc_id": "916598"
   },
   {
-    "team_id": "206",
+    "id": "206",
     "name": "HKUST2",
     "organization": "Hong Kong University of Science and Technology",
     "official": true,
@@ -72,7 +72,7 @@
     "icpc_id": "916599"
   },
   {
-    "team_id": "207",
+    "id": "207",
     "name": "HKOI 0",
     "organization": "The Chinese University of Hong Kong",
     "official": true,
@@ -81,7 +81,7 @@
     "icpc_id": "925190"
   },
   {
-    "team_id": "208",
+    "id": "208",
     "name": "Android Package",
     "organization": "The Chinese University of Hong Kong",
     "official": true,
@@ -90,7 +90,7 @@
     "icpc_id": "923795"
   },
   {
-    "team_id": "209",
+    "id": "209",
     "name": "Better rua turtle",
     "organization": "University of Hong Kong",
     "official": true,
@@ -99,7 +99,7 @@
     "icpc_id": "922530"
   },
   {
-    "team_id": "210",
+    "id": "210",
     "name": "huawei 15 pro max",
     "organization": "University of Hong Kong",
     "official": true,
@@ -108,7 +108,7 @@
     "icpc_id": "922529"
   },
   {
-    "team_id": "211",
+    "id": "211",
     "name": "1 submission 1 accepted",
     "organization": "University of Macau",
     "official": true,
@@ -117,7 +117,7 @@
     "icpc_id": "922928"
   },
   {
-    "team_id": "212",
+    "id": "212",
     "name": "Dinosaur_with_icyflame",
     "organization": "University of Macau",
     "official": true,
@@ -126,7 +126,7 @@
     "icpc_id": "922865"
   },
   {
-    "team_id": "213",
+    "id": "213",
     "name": "op brings me confidence",
     "organization": "University of Macau",
     "official": true,
@@ -135,7 +135,7 @@
     "icpc_id": "931834"
   },
   {
-    "team_id": "214",
+    "id": "214",
     "name": "Cute Red, Meow",
     "organization": "Beihang University",
     "official": true,
@@ -144,7 +144,7 @@
     "icpc_id": "917464"
   },
   {
-    "team_id": "215",
+    "id": "215",
     "name": "It's Now or Never",
     "organization": "Beihang University",
     "official": true,
@@ -153,7 +153,7 @@
     "icpc_id": "919692"
   },
   {
-    "team_id": "216",
+    "id": "216",
     "name": "Dawn",
     "organization": "Beijing Institute of Technology, Zhuhai",
     "official": true,
@@ -162,7 +162,7 @@
     "icpc_id": "916025"
   },
   {
-    "team_id": "217",
+    "id": "217",
     "name": "uic.icu",
     "organization": "Beijing Normal University - Hong Kong Baptist University United International College",
     "official": true,
@@ -171,7 +171,7 @@
     "icpc_id": "918035"
   },
   {
-    "team_id": "218",
+    "id": "218",
     "name": "nepenthe",
     "organization": "Beijing University of Posts and Telecommunications",
     "official": true,
@@ -180,7 +180,7 @@
     "icpc_id": "918046"
   },
   {
-    "team_id": "219",
+    "id": "219",
     "name": "water drop",
     "organization": "Changsha University of Science and Technology",
     "official": true,
@@ -189,7 +189,7 @@
     "icpc_id": "918041"
   },
   {
-    "team_id": "220",
+    "id": "220",
     "name": "CCZ",
     "organization": "Changshu Institute of Technology",
     "official": true,
@@ -198,7 +198,7 @@
     "icpc_id": "914714"
   },
   {
-    "team_id": "221",
+    "id": "221",
     "name": "Are you OK?",
     "organization": "Dongguan University of Technology",
     "official": true,
@@ -207,7 +207,7 @@
     "icpc_id": "911280"
   },
   {
-    "team_id": "222",
+    "id": "222",
     "name": "Remake",
     "organization": "Foshan University",
     "official": true,
@@ -216,7 +216,7 @@
     "icpc_id": "916686"
   },
   {
-    "team_id": "223",
+    "id": "223",
     "name": "SWDP",
     "organization": "Fuzhou University",
     "official": true,
@@ -225,7 +225,7 @@
     "icpc_id": "908999"
   },
   {
-    "team_id": "224",
+    "id": "224",
     "name": "CodeCrushers",
     "organization": "Guangdong Medical University",
     "official": true,
@@ -234,7 +234,7 @@
     "icpc_id": "902435"
   },
   {
-    "team_id": "225",
+    "id": "225",
     "name": "GPNU-1",
     "organization": "GuangDong Polytechnic Normal University",
     "official": true,
@@ -243,7 +243,7 @@
     "icpc_id": "915759"
   },
   {
-    "team_id": "226",
+    "id": "226",
     "name": "GDUT_Sleeping is the most comfortable",
     "organization": "Guangdong University of Technology",
     "official": true,
@@ -252,7 +252,7 @@
     "icpc_id": "913772"
   },
   {
-    "team_id": "227",
+    "id": "227",
     "name": "None",
     "organization": "Guilin University of Electronic Technology",
     "official": true,
@@ -261,7 +261,7 @@
     "icpc_id": "918965"
   },
   {
-    "team_id": "228",
+    "id": "228",
     "name": "Iron Law of Original Porridge",
     "organization": "Hangzhou Dianzi University",
     "official": true,
@@ -270,7 +270,7 @@
     "icpc_id": "899060"
   },
   {
-    "team_id": "229",
+    "id": "229",
     "name": "Nanami gets 0721 penalty due to Genshin",
     "organization": "Harbin Engineering University",
     "official": true,
@@ -279,7 +279,7 @@
     "icpc_id": "918044"
   },
   {
-    "team_id": "230",
+    "id": "230",
     "name": "Boatman no dream mechanical design",
     "organization": "Harbin Engineering University",
     "official": true,
@@ -288,7 +288,7 @@
     "icpc_id": "922449"
   },
   {
-    "team_id": "231",
+    "id": "231",
     "name": "Dolls in Pseudo Paradise",
     "organization": "Harbin Institute of Technology",
     "official": true,
@@ -297,7 +297,7 @@
     "icpc_id": "914931"
   },
   {
-    "team_id": "232",
+    "id": "232",
     "name": "Elderly Travel Agency",
     "organization": "Harbin Institute of Technology at Shenzhen",
     "official": true,
@@ -306,7 +306,7 @@
     "icpc_id": "926723"
   },
   {
-    "team_id": "233",
+    "id": "233",
     "name": "Epilogue of Winter",
     "organization": "Harbin Institute of Technology at Weihai",
     "official": true,
@@ -315,7 +315,7 @@
     "icpc_id": "917664"
   },
   {
-    "team_id": "234",
+    "id": "234",
     "name": "fufu Fans",
     "organization": "Harbin Institute of Technology at Weihai",
     "official": true,
@@ -324,7 +324,7 @@
     "icpc_id": "925319"
   },
   {
-    "team_id": "235",
+    "id": "235",
     "name": "penguin",
     "organization": "Harbin University of Science and Technology at Rongcheng",
     "official": true,
@@ -333,7 +333,7 @@
     "icpc_id": "915200"
   },
   {
-    "team_id": "236",
+    "id": "236",
     "name": "CATS",
     "organization": "Huazhong University of Science and Technology",
     "official": true,
@@ -342,7 +342,7 @@
     "icpc_id": "915995"
   },
   {
-    "team_id": "237",
+    "id": "237",
     "name": "The ACMer I Push",
     "organization": "Huazhong University of Science and Technology",
     "official": true,
@@ -351,7 +351,7 @@
     "icpc_id": "921467"
   },
   {
-    "team_id": "238",
+    "id": "238",
     "name": "The nest of the goldfinch",
     "organization": "Huizhou University",
     "official": true,
@@ -360,7 +360,7 @@
     "icpc_id": "906657"
   },
   {
-    "team_id": "239",
+    "id": "239",
     "name": "Loading...",
     "organization": "Jiangsu University of Technology",
     "official": true,
@@ -369,7 +369,7 @@
     "icpc_id": "909626"
   },
   {
-    "team_id": "240",
+    "id": "240",
     "name": "Fury",
     "organization": "NANFANG College at Guangzhou",
     "official": true,
@@ -378,7 +378,7 @@
     "icpc_id": "897540"
   },
   {
-    "team_id": "241",
+    "id": "241",
     "name": "We can get AU, but can't get NPY",
     "organization": "Nanjing University of Aeronautics and Astronautics",
     "official": true,
@@ -387,7 +387,7 @@
     "icpc_id": "913859"
   },
   {
-    "team_id": "242",
+    "id": "242",
     "name": "NUM-TCHT",
     "organization": "National University of Mongolia",
     "official": true,
@@ -396,7 +396,7 @@
     "icpc_id": "887286"
   },
   {
-    "team_id": "243",
+    "id": "243",
     "name": "Coloring the snow",
     "organization": "Neusoft Institute Guangdong",
     "official": true,
@@ -405,7 +405,7 @@
     "icpc_id": "918803"
   },
   {
-    "team_id": "244",
+    "id": "244",
     "name": "let's go ,icpc!",
     "organization": "Northeastern University at Qinhuangdao",
     "official": true,
@@ -414,7 +414,7 @@
     "icpc_id": "917451"
   },
   {
-    "team_id": "245",
+    "id": "245",
     "name": "Wangshengtang",
     "organization": "Northwestern Polytechnical University",
     "official": true,
@@ -423,7 +423,7 @@
     "icpc_id": "919579"
   },
   {
-    "team_id": "246",
+    "id": "246",
     "name": "How to write tui in tuixueshenqing?",
     "organization": "Peking University",
     "official": true,
@@ -432,7 +432,7 @@
     "icpc_id": "921503"
   },
   {
-    "team_id": "247",
+    "id": "247",
     "name": "Fu DanDongliang",
     "organization": "Renmin University of China",
     "official": true,
@@ -441,7 +441,7 @@
     "icpc_id": "915960"
   },
   {
-    "team_id": "248",
+    "id": "248",
     "name": "Ten years single exchange of a place",
     "organization": "Shandong Institute of Petroleum and Chemical Technology",
     "official": true,
@@ -450,7 +450,7 @@
     "icpc_id": "913999"
   },
   {
-    "team_id": "249",
+    "id": "249",
     "name": "lit. posing for a rotten team",
     "organization": "Shandong University",
     "official": true,
@@ -459,7 +459,7 @@
     "icpc_id": "917730"
   },
   {
-    "team_id": "250",
+    "id": "250",
     "name": "Arknights Traversing",
     "organization": "Shandong University, Weihai",
     "official": true,
@@ -468,7 +468,7 @@
     "icpc_id": "918338"
   },
   {
-    "team_id": "251",
+    "id": "251",
     "name": "Haruhi Kage",
     "organization": "Shanghai Jiao Tong University",
     "official": true,
@@ -477,7 +477,7 @@
     "icpc_id": "915493"
   },
   {
-    "team_id": "252",
+    "id": "252",
     "name": "TS10D FT7D",
     "organization": "Shanghai University",
     "official": true,
@@ -486,7 +486,7 @@
     "icpc_id": "912202"
   },
   {
-    "team_id": "253",
+    "id": "253",
     "name": "DropletSky",
     "organization": "Shanxi University",
     "official": true,
@@ -495,7 +495,7 @@
     "icpc_id": "908472"
   },
   {
-    "team_id": "254",
+    "id": "254",
     "name": "SZTU_Ataglance",
     "organization": "Shenzhen Technology University",
     "official": true,
@@ -504,7 +504,7 @@
     "icpc_id": "932111"
   },
   {
-    "team_id": "255",
+    "id": "255",
     "name": "SZU_NicklausWirth",
     "organization": "Shenzhen University",
     "official": true,
@@ -513,7 +513,7 @@
     "icpc_id": "915776"
   },
   {
-    "team_id": "256",
+    "id": "256",
     "name": "SILENT BLUE",
     "organization": "Sichuan University",
     "official": true,
@@ -522,7 +522,7 @@
     "icpc_id": "918437"
   },
   {
-    "team_id": "257",
+    "id": "257",
     "name": "O.o",
     "organization": "Software Engineering Institute of Guangzhou",
     "official": true,
@@ -531,7 +531,7 @@
     "icpc_id": "917126"
   },
   {
-    "team_id": "258",
+    "id": "258",
     "name": "SCAU_3",
     "organization": "South China Agricultural University",
     "official": true,
@@ -540,7 +540,7 @@
     "icpc_id": "916807"
   },
   {
-    "team_id": "259",
+    "id": "259",
     "name": "SAC",
     "organization": "South China Normal University",
     "official": true,
@@ -549,7 +549,7 @@
     "icpc_id": "910880"
   },
   {
-    "team_id": "260",
+    "id": "260",
     "name": "wide pointer",
     "organization": "South China Normal University",
     "official": true,
@@ -558,7 +558,7 @@
     "icpc_id": "937811"
   },
   {
-    "team_id": "261",
+    "id": "261",
     "name": "bb84",
     "organization": "South China University of Technology",
     "official": true,
@@ -567,7 +567,7 @@
     "icpc_id": "911750"
   },
   {
-    "team_id": "262",
+    "id": "262",
     "name": "Invincible zero warrior",
     "organization": "Southeast University, China",
     "official": true,
@@ -576,7 +576,7 @@
     "icpc_id": "918373"
   },
   {
-    "team_id": "263",
+    "id": "263",
     "name": "SUSTech-Tampere",
     "organization": "Southern University of Science and Technology",
     "official": true,
@@ -585,7 +585,7 @@
     "icpc_id": "895243"
   },
   {
-    "team_id": "264",
+    "id": "264",
     "name": "Making Money Happily",
     "organization": "Southwest Jiaotong University",
     "official": true,
@@ -594,7 +594,7 @@
     "icpc_id": "925236"
   },
   {
-    "team_id": "265",
+    "id": "265",
     "name": "Magic iron",
     "organization": "Southwest University of Science and Technology",
     "official": true,
@@ -603,7 +603,7 @@
     "icpc_id": "917797"
   },
   {
-    "team_id": "266",
+    "id": "266",
     "name": "CUHK-SZ (TBD)",
     "organization": "The Chinese University of Hong Kong, Shenzhen",
     "official": true,
@@ -612,7 +612,7 @@
     "icpc_id": "917778"
   },
   {
-    "team_id": "267",
+    "id": "267",
     "name": "dimension^3",
     "organization": "The Chinese University of Hong Kong, Shenzhen",
     "official": true,
@@ -621,7 +621,7 @@
     "icpc_id": "921922"
   },
   {
-    "team_id": "268",
+    "id": "268",
     "name": "pat angry bag",
     "organization": "Tongji University",
     "official": true,
@@ -630,7 +630,7 @@
     "icpc_id": "917662"
   },
   {
-    "team_id": "269",
+    "id": "269",
     "name": "UESTC_Broforce",
     "organization": "University of Electronic Science and Technology of China",
     "official": true,
@@ -639,7 +639,7 @@
     "icpc_id": "906722"
   },
   {
-    "team_id": "270",
+    "id": "270",
     "name": "good good code, debug everyday",
     "organization": "University of Science and Technology of China",
     "official": true,
@@ -648,7 +648,7 @@
     "icpc_id": "916467"
   },
   {
-    "team_id": "271",
+    "id": "271",
     "name": "LooksLikeGirlTeam",
     "organization": "University of Science and Technology of China",
     "official": true,
@@ -657,7 +657,7 @@
     "icpc_id": "922282"
   },
   {
-    "team_id": "272",
+    "id": "272",
     "name": "My old dream GO!!!",
     "organization": "Wuhan University",
     "official": true,
@@ -666,7 +666,7 @@
     "icpc_id": "915801"
   },
   {
-    "team_id": "273",
+    "id": "273",
     "name": "I can code by myself",
     "organization": "Wuhan University",
     "official": true,
@@ -675,7 +675,7 @@
     "icpc_id": "919569"
   },
   {
-    "team_id": "274",
+    "id": "274",
     "name": "Team Spirit",
     "organization": "Wuhan University of Technology",
     "official": true,
@@ -684,7 +684,7 @@
     "icpc_id": "915257"
   },
   {
-    "team_id": "275",
+    "id": "275",
     "name": " Love Cut List Cut Love",
     "organization": "Xiamen University",
     "official": true,
@@ -693,7 +693,7 @@
     "icpc_id": "917622"
   },
   {
-    "team_id": "276",
+    "id": "276",
     "name": "The Heart of Sirius",
     "organization": "Xi'an Jiaotong University",
     "official": true,
@@ -702,7 +702,7 @@
     "icpc_id": "917597"
   },
   {
-    "team_id": "277",
+    "id": "277",
     "name": "Idear",
     "organization": "Xinjiang University",
     "official": true,
@@ -711,7 +711,7 @@
     "icpc_id": "918088"
   },
   {
-    "team_id": "278",
+    "id": "278",
     "name": "Town's Acceptance Team",
     "organization": "Zhejiang Gongshang University",
     "official": true,
@@ -720,7 +720,7 @@
     "icpc_id": "917669"
   },
   {
-    "team_id": "279",
+    "id": "279",
     "name": "Prismatic Encore",
     "organization": "Zhejiang University",
     "official": true,
@@ -729,7 +729,7 @@
     "icpc_id": "916089"
   },
   {
-    "team_id": "280",
+    "id": "280",
     "name": "SYSU_trailblazer",
     "organization": "Zhongshan (Sun Yat-sen) University",
     "official": true,
@@ -738,7 +738,7 @@
     "icpc_id": "913361"
   },
   {
-    "team_id": "281",
+    "id": "281",
     "name": "LMM Fan Club",
     "organization": "City University of Hong Kong",
     "official": false,
@@ -746,7 +746,7 @@
     "girl": false
   },
   {
-    "team_id": "282",
+    "id": "282",
     "name": "Brain Byte Blasters",
     "organization": "University of Macau",
     "official": false,
@@ -754,7 +754,7 @@
     "girl": false
   },
   {
-    "team_id": "283",
+    "id": "283",
     "name": "climbing",
     "organization": "HOU KONG MIDDLE SCHOOL",
     "official": false,
@@ -762,7 +762,7 @@
     "girl": false
   },
   {
-    "team_id": "284",
+    "id": "284",
     "name": "KEEP GOING",
     "organization": "HOU KONG MIDDLE SCHOOL",
     "official": false,
@@ -770,7 +770,7 @@
     "girl": false
   },
   {
-    "team_id": "285",
+    "id": "285",
     "name": "LH001",
     "organization": "Lou Hau High School",
     "official": false,
@@ -778,7 +778,7 @@
     "girl": false
   },
   {
-    "team_id": "286",
+    "id": "286",
     "name": "PCMS01",
     "organization": "PUICHING MIDDLE SCHOOL, MACAU",
     "official": false,
@@ -786,7 +786,7 @@
     "girl": false
   },
   {
-    "team_id": "287",
+    "id": "287",
     "name": "PCMS02",
     "organization": "PUICHING MIDDLE SCHOOL, MACAU",
     "official": false,
@@ -794,7 +794,7 @@
     "girl": false
   },
   {
-    "team_id": "288",
+    "id": "288",
     "name": "HKOI 1",
     "organization": "HKOI",
     "official": false,
@@ -802,7 +802,7 @@
     "girl": false
   },
   {
-    "team_id": "289",
+    "id": "289",
     "name": "HKOI 2",
     "organization": "HKOI",
     "official": false,
@@ -810,7 +810,7 @@
     "girl": false
   },
   {
-    "team_id": "290",
+    "id": "290",
     "name": "HKOI 3",
     "organization": "HKOI",
     "official": false,

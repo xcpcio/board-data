@@ -1,6 +1,6 @@
 [
   {
-    "team_id": "A01Y",
+    "id": "A01Y",
     "name": "美少女战士",
     "organization": "郑州升达经贸管理学院",
     "members": [
@@ -13,7 +13,7 @@
     "location": "A"
   },
   {
-    "team_id": "A02Y",
+    "id": "A02Y",
     "name": "辛逝纪芙音战士",
     "organization": "商丘师范学院",
     "members": [
@@ -26,7 +26,7 @@
     "location": "A"
   },
   {
-    "team_id": "A03N",
+    "id": "A03N",
     "name": "四级？启动！",
     "organization": "北京理工大学珠海学院",
     "members": [
@@ -39,7 +39,7 @@
     "location": "A"
   },
   {
-    "team_id": "A04Y",
+    "id": "A04Y",
     "name": "东苑二队",
     "organization": "河南大学",
     "members": [
@@ -52,7 +52,7 @@
     "location": "A"
   },
   {
-    "team_id": "A05N",
+    "id": "A05N",
     "name": "嘉然今天吃汉堡",
     "organization": "北京邮电大学",
     "members": [
@@ -65,7 +65,7 @@
     "location": "A"
   },
   {
-    "team_id": "A06N",
+    "id": "A06N",
     "name": "都市狂少",
     "organization": "成都大学",
     "members": [
@@ -78,7 +78,7 @@
     "location": "A"
   },
   {
-    "team_id": "A07Y",
+    "id": "A07Y",
     "name": "南苑五队",
     "organization": "河南工程学院",
     "members": [
@@ -91,7 +91,7 @@
     "location": "A"
   },
   {
-    "team_id": "A08N",
+    "id": "A08N",
     "name": "我是大神婶",
     "organization": "成都锦城学院",
     "members": [
@@ -104,7 +104,7 @@
     "location": "A"
   },
   {
-    "team_id": "A09Y",
+    "id": "A09Y",
     "name": "不是，哥们，这题能WA？",
     "organization": "河南工业大学",
     "members": [
@@ -117,7 +117,7 @@
     "location": "A"
   },
   {
-    "team_id": "A10N",
+    "id": "A10N",
     "name": "SOLO邀请赛",
     "organization": "福建理工大学",
     "members": [
@@ -130,7 +130,7 @@
     "location": "A"
   },
   {
-    "team_id": "A11Y",
+    "id": "A11Y",
     "name": "样例都能过，为什么不submit",
     "organization": "河南科技大学",
     "members": [
@@ -143,7 +143,7 @@
     "location": "A"
   },
   {
-    "team_id": "A12Y",
+    "id": "A12Y",
     "name": "玛丽苏婶婶的爱之小分队",
     "organization": "河南科技学院",
     "members": [
@@ -156,7 +156,7 @@
     "location": "A"
   },
   {
-    "team_id": "A13N",
+    "id": "A13N",
     "name": "AC发电机",
     "organization": "广东工业大学",
     "members": [
@@ -169,7 +169,7 @@
     "location": "A"
   },
   {
-    "team_id": "A14N",
+    "id": "A14N",
     "name": "玫瑰常开警告常在",
     "organization": "韩山师范学院",
     "members": [
@@ -182,7 +182,7 @@
     "location": "A"
   },
   {
-    "team_id": "A15Y",
+    "id": "A15Y",
     "name": "三个灰名合成红名",
     "organization": "河南理工大学",
     "members": [
@@ -195,7 +195,7 @@
     "location": "A"
   },
   {
-    "team_id": "A16Y",
+    "id": "A16Y",
     "name": "只因算法太美",
     "organization": "河南牧业经济学院",
     "members": [
@@ -208,7 +208,7 @@
     "location": "A"
   },
   {
-    "team_id": "A17Y",
+    "id": "A17Y",
     "name": "打完就毕业啦",
     "organization": "河南师范大学",
     "members": [
@@ -221,7 +221,7 @@
     "location": "A"
   },
   {
-    "team_id": "A18Y",
+    "id": "A18Y",
     "name": "张仲景转世敲代码",
     "organization": "河南中医药大学",
     "members": [
@@ -234,7 +234,7 @@
     "location": "A"
   },
   {
-    "team_id": "A19Y",
+    "id": "A19Y",
     "name": "敲个13键盘这么暴躁队",
     "organization": "华北水利水电大学",
     "members": [
@@ -247,7 +247,7 @@
     "location": "A"
   },
   {
-    "team_id": "A20N",
+    "id": "A20N",
     "name": "天线宝宝",
     "organization": "合肥大学",
     "members": [
@@ -260,7 +260,7 @@
     "location": "A"
   },
   {
-    "team_id": "A21N",
+    "id": "A21N",
     "name": "罚时大王",
     "organization": "井冈山大学",
     "members": [
@@ -273,7 +273,7 @@
     "location": "A"
   },
   {
-    "team_id": "A22N",
+    "id": "A22N",
     "name": "没爱了对不队",
     "organization": "湖南第一师范学院",
     "members": [
@@ -286,7 +286,7 @@
     "location": "A"
   },
   {
-    "team_id": "A23N",
+    "id": "A23N",
     "name": "师大之箵",
     "organization": "湖南师范大学",
     "members": [
@@ -299,7 +299,7 @@
     "location": "A"
   },
   {
-    "team_id": "A24Y",
+    "id": "A24Y",
     "name": "新旬拔队",
     "organization": "战略支援部队信息工程大学",
     "members": [
@@ -312,7 +312,7 @@
     "location": "A"
   },
   {
-    "team_id": "A25Y",
+    "id": "A25Y",
     "name": "WA别缠着我了，我根本不爱你",
     "organization": "郑州工商学院",
     "members": [
@@ -325,7 +325,7 @@
     "location": "A"
   },
   {
-    "team_id": "A26Y",
+    "id": "A26Y",
     "name": "鼠鼠的命也是命",
     "organization": "郑州师范学院",
     "members": [
@@ -338,7 +338,7 @@
     "location": "A"
   },
   {
-    "team_id": "A27N",
+    "id": "A27N",
     "name": "nudt2",
     "organization": "国防科技大学",
     "members": [
@@ -351,7 +351,7 @@
     "location": "A"
   },
   {
-    "team_id": "A28Y",
+    "id": "A28Y",
     "name": "拿铁戒网瘾",
     "organization": "黄淮学院",
     "members": [
@@ -364,7 +364,7 @@
     "location": "A"
   },
   {
-    "team_id": "A29Y",
+    "id": "A29Y",
     "name": "以下队伍成绩无效",
     "organization": "南阳师范学院",
     "members": [
@@ -377,7 +377,7 @@
     "location": "A"
   },
   {
-    "team_id": "A30Y",
+    "id": "A30Y",
     "name": "焚膏继晷，兀兀穷年",
     "organization": "洛阳师范学院",
     "members": [
@@ -390,7 +390,7 @@
     "location": "A"
   },
   {
-    "team_id": "A31N",
+    "id": "A31N",
     "name": "没有什么不可能",
     "organization": "闽南师范大学",
     "members": [
@@ -403,7 +403,7 @@
     "location": "A"
   },
   {
-    "team_id": "A32Y",
+    "id": "A32Y",
     "name": "单身十年拿金",
     "organization": "南阳理工学院",
     "members": [
@@ -416,7 +416,7 @@
     "location": "A"
   },
   {
-    "team_id": "A33Y",
+    "id": "A33Y",
     "name": "让我拿个奖吧 不然报销不了",
     "organization": "平顶山学院",
     "members": [
@@ -429,7 +429,7 @@
     "location": "A"
   },
   {
-    "team_id": "A34Y",
+    "id": "A34Y",
     "name": "三人成众",
     "organization": "郑州经贸学院",
     "members": [
@@ -442,7 +442,7 @@
     "location": "A"
   },
   {
-    "team_id": "A35Y",
+    "id": "A35Y",
     "name": "春天来了",
     "organization": "郑州升达经贸管理学院",
     "members": [
@@ -455,7 +455,7 @@
     "location": "A"
   },
   {
-    "team_id": "A36N",
+    "id": "A36N",
     "name": "积极向上到处睡觉",
     "organization": "安徽工业大学",
     "members": [
@@ -468,7 +468,7 @@
     "location": "A"
   },
   {
-    "team_id": "A37Y",
+    "id": "A37Y",
     "name": "一杯冰蓝Mojito",
     "organization": "安阳师范学院",
     "members": [
@@ -481,7 +481,7 @@
     "location": "A"
   },
   {
-    "team_id": "A38Y",
+    "id": "A38Y",
     "name": "一到都不ac队",
     "organization": "商丘学院应用科技学院",
     "members": [
@@ -494,7 +494,7 @@
     "location": "A"
   },
   {
-    "team_id": "A39Y",
+    "id": "A39Y",
     "name": "对对队",
     "organization": "许昌学院",
     "members": [
@@ -507,7 +507,7 @@
     "location": "A"
   },
   {
-    "team_id": "A40Y",
+    "id": "A40Y",
     "name": "想起个好队名，却没有想到好名字",
     "organization": "郑州商学院",
     "members": [
@@ -520,7 +520,7 @@
     "location": "A"
   },
   {
-    "team_id": "A41N",
+    "id": "A41N",
     "name": "别急",
     "organization": "台州学院",
     "members": [
@@ -533,7 +533,7 @@
     "location": "A"
   },
   {
-    "team_id": "A42N",
+    "id": "A42N",
     "name": "珊瑚宫心海",
     "organization": "武汉工程大学",
     "members": [
@@ -546,7 +546,7 @@
     "location": "A"
   },
   {
-    "team_id": "A43N",
+    "id": "A43N",
     "name": "你好",
     "organization": "西华大学",
     "members": [
@@ -559,7 +559,7 @@
     "location": "A"
   },
   {
-    "team_id": "A44N",
+    "id": "A44N",
     "name": "考研409但是div4 3题",
     "organization": "西南石油大学",
     "members": [
@@ -572,7 +572,7 @@
     "location": "A"
   },
   {
-    "team_id": "A45Y",
+    "id": "A45Y",
     "name": "李逸菲永远快乐",
     "organization": "信阳师范学院",
     "members": [
@@ -585,7 +585,7 @@
     "location": "A"
   },
   {
-    "team_id": "A46N",
+    "id": "A46N",
     "name": "夏日青空",
     "organization": "浙大城市学院",
     "members": [
@@ -598,7 +598,7 @@
     "location": "A"
   },
   {
-    "team_id": "A47N",
+    "id": "A47N",
     "name": "ZJUT2",
     "organization": "浙江工业大学",
     "members": [
@@ -611,7 +611,7 @@
     "location": "A"
   },
   {
-    "team_id": "A48Y",
+    "id": "A48Y",
     "name": "玩原神带来的自信",
     "organization": "郑州科技学院",
     "members": [
@@ -624,7 +624,7 @@
     "location": "A"
   },
   {
-    "team_id": "B01Y",
+    "id": "B01Y",
     "name": "河狸诸葛亮",
     "organization": "河南理工大学",
     "members": [
@@ -637,7 +637,7 @@
     "location": "B"
   },
   {
-    "team_id": "B02Y",
+    "id": "B02Y",
     "name": "签到题也能WA?",
     "organization": "安阳师范学院",
     "members": [
@@ -650,7 +650,7 @@
     "location": "B"
   },
   {
-    "team_id": "B03N",
+    "id": "B03N",
     "name": "峰辉路转，还好有沅神",
     "organization": "北京理工大学珠海学院",
     "members": [
@@ -663,7 +663,7 @@
     "location": "B"
   },
   {
-    "team_id": "B04Y",
+    "id": "B04Y",
     "name": "再念一遍吧，滚榜的大哥哥",
     "organization": "河南大学",
     "members": [
@@ -676,7 +676,7 @@
     "location": "B"
   },
   {
-    "team_id": "B05Y",
+    "id": "B05Y",
     "name": "嗨嗨嗨",
     "organization": "河南财经政法大学",
     "members": [
@@ -689,7 +689,7 @@
     "location": "B"
   },
   {
-    "team_id": "B06N",
+    "id": "B06N",
     "name": "爱你老妈，明天见",
     "organization": "成都大学",
     "members": [
@@ -702,7 +702,7 @@
     "location": "B"
   },
   {
-    "team_id": "B07Y",
+    "id": "B07Y",
     "name": "要上吗?我演奏春日影?会金的!诶?真的假的!",
     "organization": "河南工程学院",
     "members": [
@@ -715,7 +715,7 @@
     "location": "B"
   },
   {
-    "team_id": "B08N",
+    "id": "B08N",
     "name": "可惜我始终不懂你的冰冷",
     "organization": "成都信息工程大学",
     "members": [
@@ -728,7 +728,7 @@
     "location": "B"
   },
   {
-    "team_id": "B09Y",
+    "id": "B09Y",
     "name": "啊对对对",
     "organization": "河南工业大学",
     "members": [
@@ -741,7 +741,7 @@
     "location": "B"
   },
   {
-    "team_id": "B10N",
+    "id": "B10N",
     "name": "最有希望的一集",
     "organization": "福建师范大学",
     "members": [
@@ -754,7 +754,7 @@
     "location": "B"
   },
   {
-    "team_id": "B11N",
+    "id": "B11N",
     "name": "都错了都错了呜呜呜",
     "organization": "东华理工大学",
     "members": [
@@ -767,7 +767,7 @@
     "location": "B"
   },
   {
-    "team_id": "B12Y",
+    "id": "B12Y",
     "name": "看队友打代码",
     "organization": "河南科技学院",
     "members": [
@@ -780,7 +780,7 @@
     "location": "B"
   },
   {
-    "team_id": "B13Y",
+    "id": "B13Y",
     "name": "暗影庭院",
     "organization": "河南农业大学",
     "members": [
@@ -793,7 +793,7 @@
     "location": "B"
   },
   {
-    "team_id": "B14N",
+    "id": "B14N",
     "name": "永远别忘记玩原神",
     "organization": "安徽工业大学",
     "members": [
@@ -806,7 +806,7 @@
     "location": "B"
   },
   {
-    "team_id": "B15Y",
+    "id": "B15Y",
     "name": "布吉岛",
     "organization": "河南理工大学",
     "members": [
@@ -819,7 +819,7 @@
     "location": "B"
   },
   {
-    "team_id": "B16Y",
+    "id": "B16Y",
     "name": "再多a一道就会爆炸",
     "organization": "河南牧业经济学院",
     "members": [
@@ -832,7 +832,7 @@
     "location": "B"
   },
   {
-    "team_id": "B17Y",
+    "id": "B17Y",
     "name": "格局打开",
     "organization": "河南师范大学",
     "members": [
@@ -845,7 +845,7 @@
     "location": "B"
   },
   {
-    "team_id": "B18Y",
+    "id": "B18Y",
     "name": "酱油加醋",
     "organization": "河南中医药大学",
     "members": [
@@ -858,7 +858,7 @@
     "location": "B"
   },
   {
-    "team_id": "B19Y",
+    "id": "B19Y",
     "name": "代号:冷云 编码:sml259 暗号:小杨小杨",
     "organization": "华北水利水电大学",
     "members": [
@@ -871,7 +871,7 @@
     "location": "B"
   },
   {
-    "team_id": "B20N",
+    "id": "B20N",
     "name": "hfutxc",
     "organization": "合肥工业大学宣城校区",
     "members": [
@@ -884,7 +884,7 @@
     "location": "B"
   },
   {
-    "team_id": "B21N",
+    "id": "B21N",
     "name": "提瓦特第一AC王",
     "organization": "黑龙江大学",
     "members": [
@@ -897,7 +897,7 @@
     "location": "B"
   },
   {
-    "team_id": "B22N",
+    "id": "B22N",
     "name": "史王驾到队",
     "organization": "湖南第一师范学院",
     "members": [
@@ -910,7 +910,7 @@
     "location": "B"
   },
   {
-    "team_id": "B23N",
+    "id": "B23N",
     "name": "师大之煋",
     "organization": "湖南师范大学",
     "members": [
@@ -923,7 +923,7 @@
     "location": "B"
   },
   {
-    "team_id": "B24Y",
+    "id": "B24Y",
     "name": "生如夏花",
     "organization": "战略支援部队信息工程大学",
     "members": [
@@ -936,7 +936,7 @@
     "location": "B"
   },
   {
-    "team_id": "B25Y",
+    "id": "B25Y",
     "name": "我都WA了就让我AC吧",
     "organization": "郑州工商学院",
     "members": [
@@ -949,7 +949,7 @@
     "location": "B"
   },
   {
-    "team_id": "B26Y",
+    "id": "B26Y",
     "name": "超级无敌肉蛋奶",
     "organization": "郑州师范学院",
     "members": [
@@ -962,7 +962,7 @@
     "location": "B"
   },
   {
-    "team_id": "B27N",
+    "id": "B27N",
     "name": "NUDT1",
     "organization": "国防科技大学",
     "members": [
@@ -975,7 +975,7 @@
     "location": "B"
   },
   {
-    "team_id": "B28Y",
+    "id": "B28Y",
     "name": "黄淮一队",
     "organization": "黄淮学院",
     "members": [
@@ -988,7 +988,7 @@
     "location": "B"
   },
   {
-    "team_id": "B29Y",
+    "id": "B29Y",
     "name": "以上队伍成绩无效",
     "organization": "南阳师范学院",
     "members": [
@@ -1001,7 +1001,7 @@
     "location": "B"
   },
   {
-    "team_id": "B30Y",
+    "id": "B30Y",
     "name": "老中青三代",
     "organization": "洛阳师范学院",
     "members": [
@@ -1014,7 +1014,7 @@
     "location": "B"
   },
   {
-    "team_id": "B31N",
+    "id": "B31N",
     "name": "我爱编程~",
     "organization": "闽南师范大学",
     "members": [
@@ -1027,7 +1027,7 @@
     "location": "B"
   },
   {
-    "team_id": "B32Y",
+    "id": "B32Y",
     "name": "WA了？那就再来一发！",
     "organization": "南阳理工学院",
     "members": [
@@ -1040,7 +1040,7 @@
     "location": "B"
   },
   {
-    "team_id": "B33Y",
+    "id": "B33Y",
     "name": "所以爱会消失对不队",
     "organization": "平顶山学院",
     "members": [
@@ -1053,7 +1053,7 @@
     "location": "B"
   },
   {
-    "team_id": "B34Y",
+    "id": "B34Y",
     "name": "Run Hit AK",
     "organization": "郑州经贸学院",
     "members": [
@@ -1066,7 +1066,7 @@
     "location": "B"
   },
   {
-    "team_id": "B35Y",
+    "id": "B35Y",
     "name": "我也在AC啊，谁不在AC啊",
     "organization": "郑州升达经贸管理学院",
     "members": [
@@ -1079,7 +1079,7 @@
     "location": "B"
   },
   {
-    "team_id": "B36N",
+    "id": "B36N",
     "name": "吉星收菜队",
     "organization": "山东财经大学",
     "members": [
@@ -1092,7 +1092,7 @@
     "location": "B"
   },
   {
-    "team_id": "B37Y",
+    "id": "B37Y",
     "name": "样例虐我千百遍，我待样例如初恋",
     "organization": "商丘师范学院",
     "members": [
@@ -1105,7 +1105,7 @@
     "location": "B"
   },
   {
-    "team_id": "B38N",
+    "id": "B38N",
     "name": "二原组",
     "organization": "山东师范大学",
     "members": [
@@ -1118,7 +1118,7 @@
     "location": "B"
   },
   {
-    "team_id": "B39Y",
+    "id": "B39Y",
     "name": "来不及今天的div4了",
     "organization": "许昌学院",
     "members": [
@@ -1131,7 +1131,7 @@
     "location": "B"
   },
   {
-    "team_id": "B40Y",
+    "id": "B40Y",
     "name": "出的全会，做的都对！",
     "organization": "郑州商学院",
     "members": [
@@ -1144,7 +1144,7 @@
     "location": "B"
   },
   {
-    "team_id": "B41N",
+    "id": "B41N",
     "name": "6",
     "organization": "天津工业大学",
     "members": [
@@ -1157,7 +1157,7 @@
     "location": "B"
   },
   {
-    "team_id": "B42N",
+    "id": "B42N",
     "name": "长方形",
     "organization": "武汉科技大学",
     "members": [
@@ -1170,7 +1170,7 @@
     "location": "B"
   },
   {
-    "team_id": "B43N",
+    "id": "B43N",
     "name": "签完到就开睡",
     "organization": "西南财经大学",
     "members": [
@@ -1183,7 +1183,7 @@
     "location": "B"
   },
   {
-    "team_id": "B44N",
+    "id": "B44N",
     "name": "回家的诱惑",
     "organization": "香港科技大学（广州）",
     "members": [
@@ -1196,7 +1196,7 @@
     "location": "B"
   },
   {
-    "team_id": "B45Y",
+    "id": "B45Y",
     "name": "圣芙蕾雅",
     "organization": "信阳师范学院",
     "members": [
@@ -1209,7 +1209,7 @@
     "location": "B"
   },
   {
-    "team_id": "B46N",
+    "id": "B46N",
     "name": "春天里",
     "organization": "浙大宁波理工学院",
     "members": [
@@ -1222,7 +1222,7 @@
     "location": "B"
   },
   {
-    "team_id": "B47N",
+    "id": "B47N",
     "name": "生生不息",
     "organization": "浙江农林大学暨阳学院",
     "members": [
@@ -1235,7 +1235,7 @@
     "location": "B"
   },
   {
-    "team_id": "B48Y",
+    "id": "B48Y",
     "name": "真不知道叫什么队对",
     "organization": "郑州科技学院",
     "members": [
@@ -1248,7 +1248,7 @@
     "location": "B"
   },
   {
-    "team_id": "C01Y",
+    "id": "C01Y",
     "name": "To turn the tables",
     "organization": "郑州轻工业大学",
     "members": [
@@ -1261,7 +1261,7 @@
     "location": "C"
   },
   {
-    "team_id": "C02Y",
+    "id": "C02Y",
     "name": "偏爱",
     "organization": "安阳师范学院",
     "members": [
@@ -1274,7 +1274,7 @@
     "location": "C"
   },
   {
-    "team_id": "C03N",
+    "id": "C03N",
     "name": "Penalty一定是分数吧",
     "organization": "北京理工大学",
     "members": [
@@ -1287,7 +1287,7 @@
     "location": "C"
   },
   {
-    "team_id": "C04Y",
+    "id": "C04Y",
     "name": "AC人生",
     "organization": "河南大学",
     "members": [
@@ -1300,7 +1300,7 @@
     "location": "C"
   },
   {
-    "team_id": "C05Y",
+    "id": "C05Y",
     "name": "广告位招租",
     "organization": "河南财经政法大学",
     "members": [
@@ -1313,7 +1313,7 @@
     "location": "C"
   },
   {
-    "team_id": "C06N",
+    "id": "C06N",
     "name": "好的一天",
     "organization": "成都东软学院",
     "members": [
@@ -1326,7 +1326,7 @@
     "location": "C"
   },
   {
-    "team_id": "C07Y",
+    "id": "C07Y",
     "name": "没能拿下的CCPC,就像没能留住的她一样",
     "organization": "河南工程学院",
     "members": [
@@ -1339,7 +1339,7 @@
     "location": "C"
   },
   {
-    "team_id": "C08N",
+    "id": "C08N",
     "name": "帝企鹅",
     "organization": "成都信息工程大学",
     "members": [
@@ -1352,7 +1352,7 @@
     "location": "C"
   },
   {
-    "team_id": "C09Y",
+    "id": "C09Y",
     "name": "重生之拿下美羊羊",
     "organization": "河南工业大学",
     "members": [
@@ -1365,7 +1365,7 @@
     "location": "C"
   },
   {
-    "team_id": "C10N",
+    "id": "C10N",
     "name": "夜幕降临",
     "organization": "福建师范大学",
     "members": [
@@ -1378,7 +1378,7 @@
     "location": "C"
   },
   {
-    "team_id": "C11N",
+    "id": "C11N",
     "name": "DM经理的气定神闲",
     "organization": "南昌大学",
     "members": [
@@ -1391,7 +1391,7 @@
     "location": "C"
   },
   {
-    "team_id": "C12Y",
+    "id": "C12Y",
     "name": "啊对对对队",
     "organization": "河南科技学院",
     "members": [
@@ -1404,7 +1404,7 @@
     "location": "C"
   },
   {
-    "team_id": "C13Y",
+    "id": "C13Y",
     "name": "求求你给我个牌子",
     "organization": "河南农业大学",
     "members": [
@@ -1417,7 +1417,7 @@
     "location": "C"
   },
   {
-    "team_id": "C14Y",
+    "id": "C14Y",
     "name": "骗分过样例，暴力出奇迹",
     "organization": "河南理工大学",
     "members": [
@@ -1430,7 +1430,7 @@
     "location": "C"
   },
   {
-    "team_id": "C15N",
+    "id": "C15N",
     "name": "最后时刻",
     "organization": "广州城市理工学院",
     "members": [
@@ -1443,7 +1443,7 @@
     "location": "C"
   },
   {
-    "team_id": "C16N",
+    "id": "C16N",
     "name": "社会精英压力大",
     "organization": "桂林信息科技学院",
     "members": [
@@ -1456,7 +1456,7 @@
     "location": "C"
   },
   {
-    "team_id": "C17Y",
+    "id": "C17Y",
     "name": "师大摸鱼小队",
     "organization": "河南师范大学",
     "members": [
@@ -1469,7 +1469,7 @@
     "location": "C"
   },
   {
-    "team_id": "C18N",
+    "id": "C18N",
     "name": "2024杭电1队",
     "organization": "杭州电子科技大学",
     "members": [
@@ -1482,7 +1482,7 @@
     "location": "C"
   },
   {
-    "team_id": "C19Y",
+    "id": "C19Y",
     "name": "看看你的A",
     "organization": "华北水利水电大学",
     "members": [
@@ -1495,7 +1495,7 @@
     "location": "C"
   },
   {
-    "team_id": "C20Y",
+    "id": "C20Y",
     "name": "基因重组",
     "organization": "河南工学院",
     "members": [
@@ -1508,7 +1508,7 @@
     "location": "C"
   },
   {
-    "team_id": "C21N",
+    "id": "C21N",
     "name": "我立于百万罚时之上",
     "organization": "黑龙江大学",
     "members": [
@@ -1521,7 +1521,7 @@
     "location": "C"
   },
   {
-    "team_id": "C22Y",
+    "id": "C22Y",
     "name": "零壹",
     "organization": "信阳农林学院",
     "members": [
@@ -1534,7 +1534,7 @@
     "location": "C"
   },
   {
-    "team_id": "C23Y",
+    "id": "C23Y",
     "name": "一道杠的青春",
     "organization": "战略支援部队信息工程大学",
     "members": [
@@ -1547,7 +1547,7 @@
     "location": "C"
   },
   {
-    "team_id": "C24N",
+    "id": "C24N",
     "name": "出关的小白",
     "organization": "惠州学院",
     "members": [
@@ -1560,7 +1560,7 @@
     "location": "C"
   },
   {
-    "team_id": "C25N",
+    "id": "C25N",
     "name": "南湖小霸王",
     "organization": "华中农业大学",
     "members": [
@@ -1573,7 +1573,7 @@
     "location": "C"
   },
   {
-    "team_id": "C26Y",
+    "id": "C26Y",
     "name": "最后知道答案的我眼泪掉下来",
     "organization": "郑州师范学院",
     "members": [
@@ -1586,7 +1586,7 @@
     "location": "C"
   },
   {
-    "team_id": "C27N",
+    "id": "C27N",
     "name": "nudt3",
     "organization": "国防科技大学",
     "members": [
@@ -1599,7 +1599,7 @@
     "location": "C"
   },
   {
-    "team_id": "C28Y",
+    "id": "C28Y",
     "name": "黄淮二队",
     "organization": "黄淮学院",
     "members": [
@@ -1612,7 +1612,7 @@
     "location": "C"
   },
   {
-    "team_id": "C29N",
+    "id": "C29N",
     "name": "玩黎明杀机不玩王者荣耀",
     "organization": "江西农业大学",
     "members": [
@@ -1625,7 +1625,7 @@
     "location": "C"
   },
   {
-    "team_id": "C30Y",
+    "id": "C30Y",
     "name": "见微知著，守正待时",
     "organization": "洛阳师范学院",
     "members": [
@@ -1638,7 +1638,7 @@
     "location": "C"
   },
   {
-    "team_id": "C31N",
+    "id": "C31N",
     "name": "0123456789",
     "organization": "泉州师范学院",
     "members": [
@@ -1651,7 +1651,7 @@
     "location": "C"
   },
   {
-    "team_id": "C32Y",
+    "id": "C32Y",
     "name": "感觉你俩是为了追我才打ACM的",
     "organization": "南阳理工学院",
     "members": [
@@ -1664,7 +1664,7 @@
     "location": "C"
   },
   {
-    "team_id": "C33Y",
+    "id": "C33Y",
     "name": "碱基互补配队",
     "organization": "平顶山学院",
     "members": [
@@ -1677,7 +1677,7 @@
     "location": "C"
   },
   {
-    "team_id": "C34N",
+    "id": "C34N",
     "name": "兄弟香草泥",
     "organization": "厦门大学嘉庚学院",
     "members": [
@@ -1690,7 +1690,7 @@
     "location": "C"
   },
   {
-    "team_id": "C35Y",
+    "id": "C35Y",
     "name": "一交就队",
     "organization": "郑州升达经贸管理学院",
     "members": [
@@ -1703,7 +1703,7 @@
     "location": "C"
   },
   {
-    "team_id": "C36N",
+    "id": "C36N",
     "name": "电话微波炉（暂定）",
     "organization": "山东大学",
     "members": [
@@ -1716,7 +1716,7 @@
     "location": "C"
   },
   {
-    "team_id": "C37Y",
+    "id": "C37Y",
     "name": "豫东师范大学",
     "organization": "商丘师范学院",
     "members": [
@@ -1729,7 +1729,7 @@
     "location": "C"
   },
   {
-    "team_id": "C38N",
+    "id": "C38N",
     "name": "说了多少遍，工作的时候称职务",
     "organization": "山东师范大学",
     "members": [
@@ -1742,7 +1742,7 @@
     "location": "C"
   },
   {
-    "team_id": "C39Y",
+    "id": "C39Y",
     "name": "我在5:20睡觉13:14准时AK",
     "organization": "许昌学院",
     "members": [
@@ -1755,7 +1755,7 @@
     "location": "C"
   },
   {
-    "team_id": "C40Y",
+    "id": "C40Y",
     "name": "志存高远",
     "organization": "郑州商学院",
     "members": [
@@ -1768,7 +1768,7 @@
     "location": "C"
   },
   {
-    "team_id": "C41N",
+    "id": "C41N",
     "name": "你有什么头猪吗?",
     "organization": "天津工业大学",
     "members": [
@@ -1781,7 +1781,7 @@
     "location": "C"
   },
   {
-    "team_id": "C42N",
+    "id": "C42N",
     "name": "佳明带飞学长学姐",
     "organization": "中南民族大学",
     "members": [
@@ -1794,7 +1794,7 @@
     "location": "C"
   },
   {
-    "team_id": "C43N",
+    "id": "C43N",
     "name": "凭阑西望，潇潇雨歇",
     "organization": "西南科技大学",
     "members": [
@@ -1807,7 +1807,7 @@
     "location": "C"
   },
   {
-    "team_id": "C44N",
+    "id": "C44N",
     "name": "求求哩别红啦",
     "organization": "香港科技大学（广州）",
     "members": [
@@ -1820,7 +1820,7 @@
     "location": "C"
   },
   {
-    "team_id": "C45Y",
+    "id": "C45Y",
     "name": "切分",
     "organization": "信阳师范学院",
     "members": [
@@ -1833,7 +1833,7 @@
     "location": "C"
   },
   {
-    "team_id": "C46Y",
+    "id": "C46Y",
     "name": "我将~点燃大海",
     "organization": "郑轻校友团",
     "members": [
@@ -1846,7 +1846,7 @@
     "location": "C"
   },
   {
-    "team_id": "C47N",
+    "id": "C47N",
     "name": "AAA金华蜜雪冰城代购",
     "organization": "浙江师范大学",
     "members": [
@@ -1859,7 +1859,7 @@
     "location": "C"
   },
   {
-    "team_id": "C48Y",
+    "id": "C48Y",
     "name": "薪炎永燃",
     "organization": "中原工学院",
     "members": [
@@ -1872,7 +1872,7 @@
     "location": "C"
   },
   {
-    "team_id": "C49N",
+    "id": "C49N",
     "name": "三只小白杨",
     "organization": "中国传媒大学",
     "members": [
@@ -1885,7 +1885,7 @@
     "location": "C"
   },
   {
-    "team_id": "C50N",
+    "id": "C50N",
     "name": "游戏人生之休比与丁真探险提瓦特大陆",
     "organization": "重庆科技大学",
     "members": [
@@ -1898,7 +1898,7 @@
     "location": "C"
   },
   {
-    "team_id": "C51Y",
+    "id": "C51Y",
     "name": "error",
     "organization": "周口师范学院",
     "members": [
@@ -1911,7 +1911,7 @@
     "location": "C"
   },
   {
-    "team_id": "C52Y",
+    "id": "C52Y",
     "name": "让我AC好不好",
     "organization": "安阳工学院",
     "members": [
@@ -1924,7 +1924,7 @@
     "location": "C"
   },
   {
-    "team_id": "C53N",
+    "id": "C53N",
     "name": "太有食力啦队",
     "organization": "江门市第一实验学校",
     "members": [
@@ -1937,7 +1937,7 @@
     "location": "C"
   },
   {
-    "team_id": "C54Y",
+    "id": "C54Y",
     "name": "求求给个实习吧，我们什么都能做的",
     "organization": "郑州轻工业大学",
     "members": [
@@ -1950,7 +1950,7 @@
     "location": "C"
   },
   {
-    "team_id": "C55Y",
+    "id": "C55Y",
     "name": "和谐",
     "organization": "周口师范学院",
     "members": [
@@ -1963,7 +1963,7 @@
     "location": "C"
   },
   {
-    "team_id": "C56N",
+    "id": "C56N",
     "name": "压缩毛巾",
     "organization": "浙江财经大学",
     "members": [
@@ -1976,7 +1976,7 @@
     "location": "C"
   },
   {
-    "team_id": "D01N",
+    "id": "D01N",
     "name": "小学生勇闯郑州队",
     "organization": "江门市第一实验学校",
     "members": [
@@ -1989,7 +1989,7 @@
     "location": "D"
   },
   {
-    "team_id": "D02Y",
+    "id": "D02Y",
     "name": "最近公共祖先",
     "organization": "郑州轻工业大学",
     "members": [
@@ -2002,7 +2002,7 @@
     "location": "D"
   },
   {
-    "team_id": "D03N",
+    "id": "D03N",
     "name": "快进到五小时后",
     "organization": "北京理工大学",
     "members": [
@@ -2015,7 +2015,7 @@
     "location": "D"
   },
   {
-    "team_id": "D04Y",
+    "id": "D04Y",
     "name": "全部队",
     "organization": "河南大学",
     "members": [
@@ -2028,7 +2028,7 @@
     "location": "D"
   },
   {
-    "team_id": "D05Y",
+    "id": "D05Y",
     "name": "听说现在的你成了大锦鲤",
     "organization": "河南财经政法大学",
     "members": [
@@ -2041,7 +2041,7 @@
     "location": "D"
   },
   {
-    "team_id": "D06N",
+    "id": "D06N",
     "name": "来只唐龙",
     "organization": "成都东软学院",
     "members": [
@@ -2054,7 +2054,7 @@
     "location": "D"
   },
   {
-    "team_id": "D07Y",
+    "id": "D07Y",
     "name": "南苑四队",
     "organization": "河南工程学院",
     "members": [
@@ -2067,7 +2067,7 @@
     "location": "D"
   },
   {
-    "team_id": "D08Y",
+    "id": "D08Y",
     "name": "拿奖后再想队名",
     "organization": "河南城建学院",
     "members": [
@@ -2080,7 +2080,7 @@
     "location": "D"
   },
   {
-    "team_id": "D09Y",
+    "id": "D09Y",
     "name": "签到题也不队",
     "organization": "河南工业大学",
     "members": [
@@ -2093,7 +2093,7 @@
     "location": "D"
   },
   {
-    "team_id": "D10N",
+    "id": "D10N",
     "name": "杰尼龟快使用十万伏特",
     "organization": "福建师范大学",
     "members": [
@@ -2106,7 +2106,7 @@
     "location": "D"
   },
   {
-    "team_id": "D11Y",
+    "id": "D11Y",
     "name": "重生之我在赛场突获异次元力量",
     "organization": "河南科技学院",
     "members": [
@@ -2119,7 +2119,7 @@
     "location": "D"
   },
   {
-    "team_id": "D12N",
+    "id": "D12N",
     "name": "看我做的对不队",
     "organization": "广东东软学院",
     "members": [
@@ -2132,7 +2132,7 @@
     "location": "D"
   },
   {
-    "team_id": "D13Y",
+    "id": "D13Y",
     "name": "不搞抽象",
     "organization": "河南农业大学",
     "members": [
@@ -2145,7 +2145,7 @@
     "location": "D"
   },
   {
-    "team_id": "D14Y",
+    "id": "D14Y",
     "name": "炸梦这我去",
     "organization": "河南理工大学",
     "members": [
@@ -2158,7 +2158,7 @@
     "location": "D"
   },
   {
-    "team_id": "D15N",
+    "id": "D15N",
     "name": "行至尽头",
     "organization": "广州城市理工学院",
     "members": [
@@ -2171,7 +2171,7 @@
     "location": "D"
   },
   {
-    "team_id": "D16N",
+    "id": "D16N",
     "name": "看着队友A题",
     "organization": "广西科技大学",
     "members": [
@@ -2184,7 +2184,7 @@
     "location": "D"
   },
   {
-    "team_id": "D17Y",
+    "id": "D17Y",
     "name": "在线求锦鲤队",
     "organization": "河南师范大学",
     "members": [
@@ -2197,7 +2197,7 @@
     "location": "D"
   },
   {
-    "team_id": "D18N",
+    "id": "D18N",
     "name": "2024杭电2队",
     "organization": "杭州电子科技大学",
     "members": [
@@ -2210,7 +2210,7 @@
     "location": "D"
   },
   {
-    "team_id": "D19Y",
+    "id": "D19Y",
     "name": "开了吗？我指的是显示屏",
     "organization": "华北水利水电大学",
     "members": [
@@ -2223,7 +2223,7 @@
     "location": "D"
   },
   {
-    "team_id": "D20Y",
+    "id": "D20Y",
     "name": "电光刺猬",
     "organization": "河南工学院",
     "members": [
@@ -2236,7 +2236,7 @@
     "location": "D"
   },
   {
-    "team_id": "D21Y",
+    "id": "D21Y",
     "name": "兄弟你不香了",
     "organization": "郑州大学",
     "members": [
@@ -2249,7 +2249,7 @@
     "location": "D"
   },
   {
-    "team_id": "D22Y",
+    "id": "D22Y",
     "name": "再睡一会队",
     "organization": "信阳农林学院",
     "members": [
@@ -2262,7 +2262,7 @@
     "location": "D"
   },
   {
-    "team_id": "D23Y",
+    "id": "D23Y",
     "name": "你们都不",
     "organization": "战略支援部队信息工程大学",
     "members": [
@@ -2275,7 +2275,7 @@
     "location": "D"
   },
   {
-    "team_id": "D24N",
+    "id": "D24N",
     "name": "错的都会对",
     "organization": "惠州学院",
     "members": [
@@ -2288,7 +2288,7 @@
     "location": "D"
   },
   {
-    "team_id": "D25N",
+    "id": "D25N",
     "name": "两蛋一星",
     "organization": "华中农业大学",
     "members": [
@@ -2301,7 +2301,7 @@
     "location": "D"
   },
   {
-    "team_id": "D26Y",
+    "id": "D26Y",
     "name": "What can I say",
     "organization": "郑州师范学院",
     "members": [
@@ -2314,7 +2314,7 @@
     "location": "D"
   },
   {
-    "team_id": "D27Y",
+    "id": "D27Y",
     "name": "举神风",
     "organization": "黄河科技学院",
     "members": [
@@ -2327,7 +2327,7 @@
     "location": "D"
   },
   {
-    "team_id": "D28Y",
+    "id": "D28Y",
     "name": "黄淮女队",
     "organization": "黄淮学院",
     "members": [
@@ -2340,7 +2340,7 @@
     "location": "D"
   },
   {
-    "team_id": "D29N",
+    "id": "D29N",
     "name": "如果早知道那天是我们最后一面",
     "organization": "江西农业大学",
     "members": [
@@ -2353,7 +2353,7 @@
     "location": "D"
   },
   {
-    "team_id": "D30Y",
+    "id": "D30Y",
     "name": "放码过来",
     "organization": "洛阳师范学院",
     "members": [
@@ -2366,7 +2366,7 @@
     "location": "D"
   },
   {
-    "team_id": "D31Y",
+    "id": "D31Y",
     "name": "无敌噼里啪啦",
     "organization": "南阳理工学院",
     "members": [
@@ -2379,7 +2379,7 @@
     "location": "D"
   },
   {
-    "team_id": "D32N",
+    "id": "D32N",
     "name": "ID Smile",
     "organization": "兰州大学",
     "members": [
@@ -2392,7 +2392,7 @@
     "location": "D"
   },
   {
-    "team_id": "D33Y",
+    "id": "D33Y",
     "name": "爷儿是儿糕儿手儿",
     "organization": "平顶山学院",
     "members": [
@@ -2405,7 +2405,7 @@
     "location": "D"
   },
   {
-    "team_id": "D34N",
+    "id": "D34N",
     "name": "十行代码九行报错还有一行被警告",
     "organization": "厦门大学嘉庚学院",
     "members": [
@@ -2418,7 +2418,7 @@
     "location": "D"
   },
   {
-    "team_id": "D35Y",
+    "id": "D35Y",
     "name": "心如铁，补天裂",
     "organization": "郑州升达经贸管理学院",
     "members": [
@@ -2431,7 +2431,7 @@
     "location": "D"
   },
   {
-    "team_id": "D36N",
+    "id": "D36N",
     "name": "acm，启动！",
     "organization": "山东大学",
     "members": [
@@ -2444,7 +2444,7 @@
     "location": "D"
   },
   {
-    "team_id": "D37Y",
+    "id": "D37Y",
     "name": "下饭队",
     "organization": "商丘师范学院",
     "members": [
@@ -2457,7 +2457,7 @@
     "location": "D"
   },
   {
-    "team_id": "D38N",
+    "id": "D38N",
     "name": "BX是你的谎言",
     "organization": "青岛农业大学",
     "members": [
@@ -2470,7 +2470,7 @@
     "location": "D"
   },
   {
-    "team_id": "D39Y",
+    "id": "D39Y",
     "name": "不行就叫啊对对队算了",
     "organization": "许昌学院",
     "members": [
@@ -2483,7 +2483,7 @@
     "location": "D"
   },
   {
-    "team_id": "D40Y",
+    "id": "D40Y",
     "name": "想要185小奶狗队",
     "organization": "郑州商学院",
     "members": [
@@ -2496,7 +2496,7 @@
     "location": "D"
   },
   {
-    "team_id": "D41N",
+    "id": "D41N",
     "name": "为什么天工不报销",
     "organization": "天津工业大学",
     "members": [
@@ -2509,7 +2509,7 @@
     "location": "D"
   },
   {
-    "team_id": "D42N",
+    "id": "D42N",
     "name": "醉里挑灯看键",
     "organization": "西安电子科技大学",
     "members": [
@@ -2522,7 +2522,7 @@
     "location": "D"
   },
   {
-    "team_id": "D43N",
+    "id": "D43N",
     "name": "这一次我要拿回属于我的一切",
     "organization": "西南科技大学",
     "members": [
@@ -2535,7 +2535,7 @@
     "location": "D"
   },
   {
-    "team_id": "D44N",
+    "id": "D44N",
     "name": "HKUSTGZ-LXZ",
     "organization": "香港科技大学（广州）",
     "members": [
@@ -2548,7 +2548,7 @@
     "location": "D"
   },
   {
-    "team_id": "D45N",
+    "id": "D45N",
     "name": "狂热",
     "organization": "长江大学",
     "members": [
@@ -2561,7 +2561,7 @@
     "location": "D"
   },
   {
-    "team_id": "D46N",
+    "id": "D46N",
     "name": "幻想家在幻想时间幻想ac",
     "organization": "浙江财经大学",
     "members": [
@@ -2574,7 +2574,7 @@
     "location": "D"
   },
   {
-    "team_id": "D47N",
+    "id": "D47N",
     "name": "羊村王中王",
     "organization": "浙江师范大学",
     "members": [
@@ -2587,7 +2587,7 @@
     "location": "D"
   },
   {
-    "team_id": "D48Y",
+    "id": "D48Y",
     "name": "粉红猪小妹",
     "organization": "中原工学院",
     "members": [
@@ -2600,7 +2600,7 @@
     "location": "D"
   },
   {
-    "team_id": "D49N",
+    "id": "D49N",
     "name": "从零开始的acmer生活",
     "organization": "中国传媒大学",
     "members": [
@@ -2613,7 +2613,7 @@
     "location": "D"
   },
   {
-    "team_id": "D50N",
+    "id": "D50N",
     "name": "我现在就想要吃热辣香骨鸡",
     "organization": "重庆移通学院",
     "members": [
@@ -2626,7 +2626,7 @@
     "location": "D"
   },
   {
-    "team_id": "D51Y",
+    "id": "D51Y",
     "name": "来周师跟着道德天尊学修仙",
     "organization": "周口师范学院",
     "members": [
@@ -2639,7 +2639,7 @@
     "location": "D"
   },
   {
-    "team_id": "D52N",
+    "id": "D52N",
     "name": "鱼鱼鱼鱼鱼鱼伯天队",
     "organization": "江门市第一实验学校",
     "members": [
@@ -2652,7 +2652,7 @@
     "location": "D"
   },
   {
-    "team_id": "D53Y",
+    "id": "D53Y",
     "name": "努力A题",
     "organization": "安阳工学院",
     "members": [
@@ -2665,7 +2665,7 @@
     "location": "D"
   },
   {
-    "team_id": "D54Y",
+    "id": "D54Y",
     "name": "月满西山",
     "organization": "安阳师范学院",
     "members": [
@@ -2678,7 +2678,7 @@
     "location": "D"
   },
   {
-    "team_id": "D55Y",
+    "id": "D55Y",
     "name": "王者归来",
     "organization": "郑州轻工业大学",
     "members": [
@@ -2691,7 +2691,7 @@
     "location": "D"
   },
   {
-    "team_id": "D56Y",
+    "id": "D56Y",
     "name": "define Au Fe",
     "organization": "郑轻校友团",
     "members": [
@@ -2704,7 +2704,7 @@
     "location": "D"
   },
   {
-    "team_id": "E01Y",
+    "id": "E01Y",
     "name": "TS ★★ 10队",
     "organization": "河南工业大学",
     "members": [
@@ -2717,7 +2717,7 @@
     "location": "E"
   },
   {
-    "team_id": "E02Y",
+    "id": "E02Y",
     "name": "神里绫华",
     "organization": "周口师范学院",
     "members": [
@@ -2730,7 +2730,7 @@
     "location": "E"
   },
   {
-    "team_id": "E03N",
+    "id": "E03N",
     "name": "小学生勇闯郑州2队",
     "organization": "江门市第一实验学校",
     "members": [
@@ -2743,7 +2743,7 @@
     "location": "E"
   },
   {
-    "team_id": "E04Y",
+    "id": "E04Y",
     "name": "不懂抽象",
     "organization": "郑州轻工业大学",
     "members": [
@@ -2756,7 +2756,7 @@
     "location": "E"
   },
   {
-    "team_id": "E05Y",
+    "id": "E05Y",
     "name": "美女与野兽",
     "organization": "河南财经政法大学",
     "members": [
@@ -2769,7 +2769,7 @@
     "location": "E"
   },
   {
-    "team_id": "E06N",
+    "id": "E06N",
     "name": "不要奖励我了，主人",
     "organization": "成都东软学院",
     "members": [
@@ -2782,7 +2782,7 @@
     "location": "E"
   },
   {
-    "team_id": "E07N",
+    "id": "E07N",
     "name": "下北泽沼气队",
     "organization": "成都锦城学院",
     "members": [
@@ -2795,7 +2795,7 @@
     "location": "E"
   },
   {
-    "team_id": "E08Y",
+    "id": "E08Y",
     "name": "行动改变现状",
     "organization": "安阳工学院",
     "members": [
@@ -2808,7 +2808,7 @@
     "location": "E"
   },
   {
-    "team_id": "E09Y",
+    "id": "E09Y",
     "name": "蒟蒻大佬分割线",
     "organization": "河南工业大学",
     "members": [
@@ -2821,7 +2821,7 @@
     "location": "E"
   },
   {
-    "team_id": "E10Y",
+    "id": "E10Y",
     "name": "游戏玩家",
     "organization": "河南科技大学",
     "members": [
@@ -2834,7 +2834,7 @@
     "location": "E"
   },
   {
-    "team_id": "E11Y",
+    "id": "E11Y",
     "name": "真ikun才能Ac",
     "organization": "河南科技学院",
     "members": [
@@ -2847,7 +2847,7 @@
     "location": "E"
   },
   {
-    "team_id": "E12N",
+    "id": "E12N",
     "name": "为白雪染色",
     "organization": "广东东软学院",
     "members": [
@@ -2860,7 +2860,7 @@
     "location": "E"
   },
   {
-    "team_id": "E13Y",
+    "id": "E13Y",
     "name": "唯独你不懂",
     "organization": "河南农业大学",
     "members": [
@@ -2873,7 +2873,7 @@
     "location": "E"
   },
   {
-    "team_id": "E14Y",
+    "id": "E14Y",
     "name": "beyond the time",
     "organization": "河南理工大学",
     "members": [
@@ -2886,7 +2886,7 @@
     "location": "E"
   },
   {
-    "team_id": "E15Y",
+    "id": "E15Y",
     "name": "俺寻思这牌子也没人要这不是俺偷嘞是俺拾嘞",
     "organization": "河南牧业经济学院",
     "members": [
@@ -2899,7 +2899,7 @@
     "location": "E"
   },
   {
-    "team_id": "E16Y",
+    "id": "E16Y",
     "name": "Amoxilin",
     "organization": "河南师范大学",
     "members": [
@@ -2912,7 +2912,7 @@
     "location": "E"
   },
   {
-    "team_id": "E17Y",
+    "id": "E17Y",
     "name": "无five天",
     "organization": "河南中医药大学",
     "members": [
@@ -2925,7 +2925,7 @@
     "location": "E"
   },
   {
-    "team_id": "E18N",
+    "id": "E18N",
     "name": "漫天飞羽",
     "organization": "杭州师范大学",
     "members": [
@@ -2938,7 +2938,7 @@
     "location": "E"
   },
   {
-    "team_id": "E19Y",
+    "id": "E19Y",
     "name": "黄铜和金分不清",
     "organization": "华北水利水电大学",
     "members": [
@@ -2951,7 +2951,7 @@
     "location": "E"
   },
   {
-    "team_id": "E20Y",
+    "id": "E20Y",
     "name": "打完这把回家养猪",
     "organization": "河南工学院",
     "members": [
@@ -2964,7 +2964,7 @@
     "location": "E"
   },
   {
-    "team_id": "E21Y",
+    "id": "E21Y",
     "name": "不如开摆",
     "organization": "郑州大学",
     "members": [
@@ -2977,7 +2977,7 @@
     "location": "E"
   },
   {
-    "team_id": "E22N",
+    "id": "E22N",
     "name": "WA，你很有希望！",
     "organization": "湖南理工学院",
     "members": [
@@ -2990,7 +2990,7 @@
     "location": "E"
   },
   {
-    "team_id": "E23Y",
+    "id": "E23Y",
     "name": "仲夏夜之梦",
     "organization": "战略支援部队信息工程大学",
     "members": [
@@ -3003,7 +3003,7 @@
     "location": "E"
   },
   {
-    "team_id": "E24N",
+    "id": "E24N",
     "name": "最后的网瘾",
     "organization": "华南农业大学",
     "members": [
@@ -3016,7 +3016,7 @@
     "location": "E"
   },
   {
-    "team_id": "E25N",
+    "id": "E25N",
     "name": "小时不识月",
     "organization": "华中师范大学",
     "members": [
@@ -3029,7 +3029,7 @@
     "location": "E"
   },
   {
-    "team_id": "E26Y",
+    "id": "E26Y",
     "name": "啊~你说的都对~",
     "organization": "郑州师范学院",
     "members": [
@@ -3042,7 +3042,7 @@
     "location": "E"
   },
   {
-    "team_id": "E27Y",
+    "id": "E27Y",
     "name": "黄科雄鹰队",
     "organization": "黄河科技学院",
     "members": [
@@ -3055,7 +3055,7 @@
     "location": "E"
   },
   {
-    "team_id": "E28Y",
+    "id": "E28Y",
     "name": "心里的眼泪 模糊了视线",
     "organization": "南阳师范学院",
     "members": [
@@ -3068,7 +3068,7 @@
     "location": "E"
   },
   {
-    "team_id": "E29N",
+    "id": "E29N",
     "name": "蒟蒻也想要ak",
     "organization": "江西农业大学",
     "members": [
@@ -3081,7 +3081,7 @@
     "location": "E"
   },
   {
-    "team_id": "E30Y",
+    "id": "E30Y",
     "name": "不啻微芒，造焗成阳",
     "organization": "洛阳师范学院",
     "members": [
@@ -3094,7 +3094,7 @@
     "location": "E"
   },
   {
-    "team_id": "E31Y",
+    "id": "E31Y",
     "name": "给队友端茶倒水",
     "organization": "南阳理工学院",
     "members": [
@@ -3107,7 +3107,7 @@
     "location": "E"
   },
   {
-    "team_id": "E32N",
+    "id": "E32N",
     "name": "随机游走",
     "organization": "兰州大学",
     "members": [
@@ -3120,7 +3120,7 @@
     "location": "E"
   },
   {
-    "team_id": "E33N",
+    "id": "E33N",
     "name": "Man,What can I say",
     "organization": "齐鲁工业大学",
     "members": [
@@ -3133,7 +3133,7 @@
     "location": "E"
   },
   {
-    "team_id": "E34N",
+    "id": "E34N",
     "name": "最爱的涂",
     "organization": "厦门大学嘉庚学院",
     "members": [
@@ -3146,7 +3146,7 @@
     "location": "E"
   },
   {
-    "team_id": "E35Y",
+    "id": "E35Y",
     "name": "我们思路都不队",
     "organization": "郑州升达经贸管理学院",
     "members": [
@@ -3159,7 +3159,7 @@
     "location": "E"
   },
   {
-    "team_id": "E36Y",
+    "id": "E36Y",
     "name": "我能打亚洲major？",
     "organization": "商丘师范学院",
     "members": [
@@ -3172,7 +3172,7 @@
     "location": "E"
   },
   {
-    "team_id": "E37N",
+    "id": "E37N",
     "name": "我有铁牌",
     "organization": "山东理工大学",
     "members": [
@@ -3185,7 +3185,7 @@
     "location": "E"
   },
   {
-    "team_id": "E38N",
+    "id": "E38N",
     "name": "狂灌胡辣汤",
     "organization": "青岛农业大学",
     "members": [
@@ -3198,7 +3198,7 @@
     "location": "E"
   },
   {
-    "team_id": "E39N",
+    "id": "E39N",
     "name": "扫地机器人",
     "organization": "深圳北理莫斯科大学",
     "members": [
@@ -3211,7 +3211,7 @@
     "location": "E"
   },
   {
-    "team_id": "E40N",
+    "id": "E40N",
     "name": "随便10086",
     "organization": "沈阳航空航天大学",
     "members": [
@@ -3224,7 +3224,7 @@
     "location": "E"
   },
   {
-    "team_id": "E41N",
+    "id": "E41N",
     "name": "WA自动机",
     "organization": "同济大学",
     "members": [
@@ -3237,7 +3237,7 @@
     "location": "E"
   },
   {
-    "team_id": "E42N",
+    "id": "E42N",
     "name": "不是，哥们，第一次打CCPC，下手轻点",
     "organization": "西安电子科技大学",
     "members": [
@@ -3250,7 +3250,7 @@
     "location": "E"
   },
   {
-    "team_id": "E43N",
+    "id": "E43N",
     "name": "轻言轻语",
     "organization": "西南科技大学",
     "members": [
@@ -3263,7 +3263,7 @@
     "location": "E"
   },
   {
-    "team_id": "E44N",
+    "id": "E44N",
     "name": "大漠孤烟直，长河落日圆",
     "organization": "新疆大学",
     "members": [
@@ -3276,7 +3276,7 @@
     "location": "E"
   },
   {
-    "team_id": "E45N",
+    "id": "E45N",
     "name": "流萤",
     "organization": "长沙理工大学",
     "members": [
@@ -3289,7 +3289,7 @@
     "location": "E"
   },
   {
-    "team_id": "E46N",
+    "id": "E46N",
     "name": "月球猫猫",
     "organization": "浙江工业大学",
     "members": [
@@ -3302,7 +3302,7 @@
     "location": "E"
   },
   {
-    "team_id": "E47Y",
+    "id": "E47Y",
     "name": "不要小看二次元的羁绊啊",
     "organization": "郑州科技学院",
     "members": [
@@ -3315,7 +3315,7 @@
     "location": "E"
   },
   {
-    "team_id": "E48Y",
+    "id": "E48Y",
     "name": "You are more than what you have become",
     "organization": "中原工学院",
     "members": [
@@ -3328,7 +3328,7 @@
     "location": "E"
   },
   {
-    "team_id": "E49N",
+    "id": "E49N",
     "name": "签到wa了11次",
     "organization": "重庆大学",
     "members": [
@@ -3341,7 +3341,7 @@
     "location": "E"
   },
   {
-    "team_id": "E50Y",
+    "id": "E50Y",
     "name": "菜鸟驿站",
     "organization": "安阳师范学院",
     "members": [
@@ -3354,7 +3354,7 @@
     "location": "E"
   },
   {
-    "team_id": "E51Y",
+    "id": "E51Y",
     "name": "WA的一声就哭了",
     "organization": "周口师范学院",
     "members": [
@@ -3367,7 +3367,7 @@
     "location": "E"
   },
   {
-    "team_id": "E52N",
+    "id": "E52N",
     "name": "九块九说得都队",
     "organization": "江门市第一实验学校",
     "members": [
@@ -3380,7 +3380,7 @@
     "location": "E"
   },
   {
-    "team_id": "E53N",
+    "id": "E53N",
     "name": "过了样例也不队",
     "organization": "北京理工大学",
     "members": [
@@ -3393,7 +3393,7 @@
     "location": "E"
   },
   {
-    "team_id": "E54Y",
+    "id": "E54Y",
     "name": "老灯环游记",
     "organization": "河南大学",
     "members": [
@@ -3406,7 +3406,7 @@
     "location": "E"
   },
   {
-    "team_id": "E55Y",
+    "id": "E55Y",
     "name": "加一",
     "organization": "郑州轻工业大学",
     "members": [
@@ -3419,7 +3419,7 @@
     "location": "E"
   },
   {
-    "team_id": "E56N",
+    "id": "E56N",
     "name": "重铸退役选手荣光，我辈义不容辞",
     "organization": "广州大学",
     "members": [
@@ -3432,7 +3432,7 @@
     "location": "E"
   },
   {
-    "team_id": "F01Y",
+    "id": "F01Y",
     "name": "摸大鱼喵喵队",
     "organization": "华北水利水电大学",
     "members": [
@@ -3445,7 +3445,7 @@
     "location": "F"
   },
   {
-    "team_id": "F02N",
+    "id": "F02N",
     "name": "苯环别碰键盘",
     "organization": "北京信息科技大学",
     "members": [
@@ -3458,7 +3458,7 @@
     "location": "F"
   },
   {
-    "team_id": "F03N",
+    "id": "F03N",
     "name": "网瘾犯了求求你把牌子给我",
     "organization": "北京邮电大学",
     "members": [
@@ -3471,7 +3471,7 @@
     "location": "F"
   },
   {
-    "team_id": "F04Y",
+    "id": "F04Y",
     "name": "彩金",
     "organization": "河南财政金融学院",
     "members": [
@@ -3484,7 +3484,7 @@
     "location": "F"
   },
   {
-    "team_id": "F05Y",
+    "id": "F05Y",
     "name": "onetwothree",
     "organization": "周口师范学院",
     "members": [
@@ -3497,7 +3497,7 @@
     "location": "F"
   },
   {
-    "team_id": "F06Y",
+    "id": "F06Y",
     "name": "鸿鹄之志,不在林间",
     "organization": "郑州轻工业大学",
     "members": [
@@ -3510,7 +3510,7 @@
     "location": "F"
   },
   {
-    "team_id": "F07N",
+    "id": "F07N",
     "name": "洛杉矶烧烤城",
     "organization": "香港中文大学",
     "members": [
@@ -3523,7 +3523,7 @@
     "location": "F"
   },
   {
-    "team_id": "F08Y",
+    "id": "F08Y",
     "name": "ACM少年不会遇到敲代码学姐",
     "organization": "河南工业大学",
     "members": [
@@ -3536,7 +3536,7 @@
     "location": "F"
   },
   {
-    "team_id": "F09N",
+    "id": "F09N",
     "name": "越训越逊",
     "organization": "福建理工大学",
     "members": [
@@ -3549,7 +3549,7 @@
     "location": "F"
   },
   {
-    "team_id": "F10Y",
+    "id": "F10Y",
     "name": "Ex.真理元皮队",
     "organization": "河南科技大学",
     "members": [
@@ -3562,7 +3562,7 @@
     "location": "F"
   },
   {
-    "team_id": "F11Y",
+    "id": "F11Y",
     "name": "三个诸葛亮",
     "organization": "河南科技学院",
     "members": [
@@ -3575,7 +3575,7 @@
     "location": "F"
   },
   {
-    "team_id": "F12N",
+    "id": "F12N",
     "name": "睡觉最舒服了队",
     "organization": "广东工业大学",
     "members": [
@@ -3588,7 +3588,7 @@
     "location": "F"
   },
   {
-    "team_id": "F13Y",
+    "id": "F13Y",
     "name": "比奇堡先锋队",
     "organization": "河南农业大学",
     "members": [
@@ -3601,7 +3601,7 @@
     "location": "F"
   },
   {
-    "team_id": "F14Y",
+    "id": "F14Y",
     "name": "过了样例就是A",
     "organization": "河南理工大学",
     "members": [
@@ -3614,7 +3614,7 @@
     "location": "F"
   },
   {
-    "team_id": "F15Y",
+    "id": "F15Y",
     "name": "勇闯天下 超级飞侠",
     "organization": "河南牧业经济学院",
     "members": [
@@ -3627,7 +3627,7 @@
     "location": "F"
   },
   {
-    "team_id": "F16Y",
+    "id": "F16Y",
     "name": "宝宝有小情绪了",
     "organization": "河南师范大学",
     "members": [
@@ -3640,7 +3640,7 @@
     "location": "F"
   },
   {
-    "team_id": "F17Y",
+    "id": "F17Y",
     "name": "菜鸟互啄组",
     "organization": "河南中医药大学",
     "members": [
@@ -3653,7 +3653,7 @@
     "location": "F"
   },
   {
-    "team_id": "F18Y",
+    "id": "F18Y",
     "name": "国民村花队",
     "organization": "安阳工学院",
     "members": [
@@ -3666,7 +3666,7 @@
     "location": "F"
   },
   {
-    "team_id": "F19Y",
+    "id": "F19Y",
     "name": "对WA使用无懈可击",
     "organization": "华北水利水电大学",
     "members": [
@@ -3679,7 +3679,7 @@
     "location": "F"
   },
   {
-    "team_id": "F20Y",
+    "id": "F20Y",
     "name": "吴彦组",
     "organization": "河南工学院",
     "members": [
@@ -3692,7 +3692,7 @@
     "location": "F"
   },
   {
-    "team_id": "F21Y",
+    "id": "F21Y",
     "name": "加强哪位来客",
     "organization": "郑州大学",
     "members": [
@@ -3705,7 +3705,7 @@
     "location": "F"
   },
   {
-    "team_id": "F22Y",
+    "id": "F22Y",
     "name": "师大之星",
     "organization": "湖南师范大学",
     "members": [
@@ -3718,7 +3718,7 @@
     "location": "F"
   },
   {
-    "team_id": "F23Y",
+    "id": "F23Y",
     "name": "花生可",
     "organization": "战略支援部队信息工程大学",
     "members": [
@@ -3731,7 +3731,7 @@
     "location": "F"
   },
   {
-    "team_id": "F24Y",
+    "id": "F24Y",
     "name": "不要再WA啦",
     "organization": "郑州工商学院",
     "members": [
@@ -3744,7 +3744,7 @@
     "location": "F"
   },
   {
-    "team_id": "F25Y",
+    "id": "F25Y",
     "name": "兄弟你好香啊",
     "organization": "郑州师范学院",
     "members": [
@@ -3757,7 +3757,7 @@
     "location": "F"
   },
   {
-    "team_id": "F26N",
+    "id": "F26N",
     "name": "喝拿铁不打铁",
     "organization": "怀化学院",
     "members": [
@@ -3770,7 +3770,7 @@
     "location": "F"
   },
   {
-    "team_id": "F27Y",
+    "id": "F27Y",
     "name": "黄科飞虎队",
     "organization": "黄河科技学院",
     "members": [
@@ -3783,7 +3783,7 @@
     "location": "F"
   },
   {
-    "team_id": "F28Y",
+    "id": "F28Y",
     "name": "队友单身十年换个牌",
     "organization": "南阳师范学院",
     "members": [
@@ -3796,7 +3796,7 @@
     "location": "F"
   },
   {
-    "team_id": "F29N",
+    "id": "F29N",
     "name": "比赛时在做什么?有没有思路?可以过样例吗?",
     "organization": "江汉大学",
     "members": [
@@ -3809,7 +3809,7 @@
     "location": "F"
   },
   {
-    "team_id": "F30Y",
+    "id": "F30Y",
     "name": "lynu女队",
     "organization": "洛阳师范学院",
     "members": [
@@ -3822,7 +3822,7 @@
     "location": "F"
   },
   {
-    "team_id": "F31Y",
+    "id": "F31Y",
     "name": "永远活在梦里",
     "organization": "南阳理工学院",
     "members": [
@@ -3835,7 +3835,7 @@
     "location": "F"
   },
   {
-    "team_id": "F32N",
+    "id": "F32N",
     "name": "Xiaoren==66",
     "organization": "兰州大学",
     "members": [
@@ -3848,7 +3848,7 @@
     "location": "F"
   },
   {
-    "team_id": "F33Y",
+    "id": "F33Y",
     "name": "蒲公英的约定",
     "organization": "郑州经贸学院",
     "members": [
@@ -3861,7 +3861,7 @@
     "location": "F"
   },
   {
-    "team_id": "F34N",
+    "id": "F34N",
     "name": "我将，点燃大海！",
     "organization": "厦门理工学院",
     "members": [
@@ -3874,7 +3874,7 @@
     "location": "F"
   },
   {
-    "team_id": "F35Y",
+    "id": "F35Y",
     "name": "捌玖拾",
     "organization": "郑州升达经贸管理学院",
     "members": [
@@ -3887,7 +3887,7 @@
     "location": "F"
   },
   {
-    "team_id": "F36Y",
+    "id": "F36Y",
     "name": "栓Q吃饭酷酷怼",
     "organization": "商丘师范学院",
     "members": [
@@ -3900,7 +3900,7 @@
     "location": "F"
   },
   {
-    "team_id": "F37N",
+    "id": "F37N",
     "name": "天地大爱一家盟",
     "organization": "山东农业大学",
     "members": [
@@ -3913,7 +3913,7 @@
     "location": "F"
   },
   {
-    "team_id": "F38N",
+    "id": "F38N",
     "name": "山西向阳信奥",
     "organization": "山西孝义市第六中学",
     "members": [
@@ -3926,7 +3926,7 @@
     "location": "F"
   },
   {
-    "team_id": "F39N",
+    "id": "F39N",
     "name": "人机合一队",
     "organization": "江门市第一实验学校",
     "members": [
@@ -3939,7 +3939,7 @@
     "location": "F"
   },
   {
-    "team_id": "F40N",
+    "id": "F40N",
     "name": "我队友是浙大研究生",
     "organization": "沈阳理工大学",
     "members": [
@@ -3952,7 +3952,7 @@
     "location": "F"
   },
   {
-    "team_id": "F41N",
+    "id": "F41N",
     "name": "忙着训练忘取队名了",
     "organization": "无锡学院",
     "members": [
@@ -3965,7 +3965,7 @@
     "location": "F"
   },
   {
-    "team_id": "F42N",
+    "id": "F42N",
     "name": "夕阳红",
     "organization": "西安电子科技大学",
     "members": [
@@ -3978,7 +3978,7 @@
     "location": "F"
   },
   {
-    "team_id": "F43N",
+    "id": "F43N",
     "name": "孩子们其实那天我根本没在机房",
     "organization": "西南石油大学",
     "members": [
@@ -3991,7 +3991,7 @@
     "location": "F"
   },
   {
-    "team_id": "F44N",
+    "id": "F44N",
     "name": "东方project",
     "organization": "新疆大学",
     "members": [
@@ -4004,7 +4004,7 @@
     "location": "F"
   },
   {
-    "team_id": "F45N",
+    "id": "F45N",
     "name": "名字好难取",
     "organization": "长沙学院",
     "members": [
@@ -4017,7 +4017,7 @@
     "location": "F"
   },
   {
-    "team_id": "F46N",
+    "id": "F46N",
     "name": "金神寄托",
     "organization": "浙江工业大学",
     "members": [
@@ -4030,7 +4030,7 @@
     "location": "F"
   },
   {
-    "team_id": "F47Y",
+    "id": "F47Y",
     "name": "快来帮帮胡桃",
     "organization": "郑州科技学院",
     "members": [
@@ -4043,7 +4043,7 @@
     "location": "F"
   },
   {
-    "team_id": "F48Y",
+    "id": "F48Y",
     "name": "char*TeamName=NULL",
     "organization": "中原工学院",
     "members": [
@@ -4056,7 +4056,7 @@
     "location": "F"
   },
   {
-    "team_id": "F49N",
+    "id": "F49N",
     "name": "楼上和楼下谈恋爱",
     "organization": "重庆科技大学",
     "members": [
@@ -4069,7 +4069,7 @@
     "location": "F"
   },
   {
-    "team_id": "F50N",
+    "id": "F50N",
     "name": "CCPC开组来CCPC毕业",
     "organization": "北京科技大学天津学院",
     "members": [
@@ -4082,7 +4082,7 @@
     "location": "F"
   },
   {
-    "team_id": "F51Y",
+    "id": "F51Y",
     "name": "群英汇",
     "organization": "周口师范学院",
     "members": [
@@ -4095,7 +4095,7 @@
     "location": "F"
   },
   {
-    "team_id": "F52Y",
+    "id": "F52Y",
     "name": "只要队名起的够长别人就能记住我们",
     "organization": "郑州商学院",
     "members": [
@@ -4108,7 +4108,7 @@
     "location": "F"
   },
   {
-    "team_id": "F53Y",
+    "id": "F53Y",
     "name": "二进制精灵",
     "organization": "许昌学院",
     "members": [
@@ -4121,7 +4121,7 @@
     "location": "F"
   },
   {
-    "team_id": "F54Y",
+    "id": "F54Y",
     "name": "南苑二队",
     "organization": "河南工程学院",
     "members": [
@@ -4134,7 +4134,7 @@
     "location": "F"
   },
   {
-    "team_id": "F55Y",
+    "id": "F55Y",
     "name": "星之希望队",
     "organization": "郑州轻工业大学",
     "members": [
@@ -4147,7 +4147,7 @@
     "location": "F"
   },
   {
-    "team_id": "F56N",
+    "id": "F56N",
     "name": "我要成为AC高手",
     "organization": "成都锦城学院",
     "members": [
@@ -4160,7 +4160,7 @@
     "location": "F"
   },
   {
-    "team_id": "G01Y",
+    "id": "G01Y",
     "name": "蒲公英的约定",
     "organization": "黄淮学院",
     "members": [
@@ -4173,7 +4173,7 @@
     "location": "G"
   },
   {
-    "team_id": "G02Y",
+    "id": "G02Y",
     "name": "爱喝AD钙的ACer",
     "organization": "郑州工业应用技术学院",
     "members": [
@@ -4186,7 +4186,7 @@
     "location": "G"
   },
   {
-    "team_id": "G03Y",
+    "id": "G03Y",
     "name": "梧桐",
     "organization": "河南大学",
     "members": [
@@ -4199,7 +4199,7 @@
     "location": "G"
   },
   {
-    "team_id": "G04Y",
+    "id": "G04Y",
     "name": "争取不打铁",
     "organization": "河南财政金融学院",
     "members": [
@@ -4212,7 +4212,7 @@
     "location": "G"
   },
   {
-    "team_id": "G05Y",
+    "id": "G05Y",
     "name": "继承摸鱼小队并且升级成为至臻闪光PLUS版",
     "organization": "河南工程学院",
     "members": [
@@ -4225,7 +4225,7 @@
     "location": "G"
   },
   {
-    "team_id": "G06Y",
+    "id": "G06Y",
     "name": "拿到牌子就找章若楠复合",
     "organization": "河南城建学院",
     "members": [
@@ -4238,7 +4238,7 @@
     "location": "G"
   },
   {
-    "team_id": "G07Y",
+    "id": "G07Y",
     "name": "将故事写成我们",
     "organization": "河南工业大学",
     "members": [
@@ -4251,7 +4251,7 @@
     "location": "G"
   },
   {
-    "team_id": "G08Y",
+    "id": "G08Y",
     "name": "样例过了就打Go",
     "organization": "河南科技大学",
     "members": [
@@ -4264,7 +4264,7 @@
     "location": "G"
   },
   {
-    "team_id": "G09Y",
+    "id": "G09Y",
     "name": "CFBOYS",
     "organization": "郑州航空工业管理学院",
     "members": [
@@ -4277,7 +4277,7 @@
     "location": "G"
   },
   {
-    "team_id": "G10N",
+    "id": "G10N",
     "name": "尼的带码像答辩",
     "organization": "广东金融学院",
     "members": [
@@ -4290,7 +4290,7 @@
     "location": "G"
   },
   {
-    "team_id": "G11N",
+    "id": "G11N",
     "name": "玩元梦之星，可以圆梦吗",
     "organization": "广州华立学院",
     "members": [
@@ -4303,7 +4303,7 @@
     "location": "G"
   },
   {
-    "team_id": "G12N",
+    "id": "G12N",
     "name": "燃烧你的梦",
     "organization": "国际关系学院",
     "members": [
@@ -4316,7 +4316,7 @@
     "location": "G"
   },
   {
-    "team_id": "G13Y",
+    "id": "G13Y",
     "name": "天马行空",
     "organization": "河南中医药大学",
     "members": [
@@ -4329,7 +4329,7 @@
     "location": "G"
   },
   {
-    "team_id": "G14N",
+    "id": "G14N",
     "name": "与移风易俗者同行",
     "organization": "合肥工业大学宣城校区",
     "members": [
@@ -4342,7 +4342,7 @@
     "location": "G"
   },
   {
-    "team_id": "G15N",
+    "id": "G15N",
     "name": "老年活动中心",
     "organization": "黑龙江大学",
     "members": [
@@ -4355,7 +4355,7 @@
     "location": "G"
   },
   {
-    "team_id": "G16Y",
+    "id": "G16Y",
     "name": "再来一个面包队",
     "organization": "黄淮学院",
     "members": [
@@ -4368,7 +4368,7 @@
     "location": "G"
   },
   {
-    "team_id": "G17N",
+    "id": "G17N",
     "name": "教练我想拿牌",
     "organization": "湖南理工学院",
     "members": [
@@ -4381,7 +4381,7 @@
     "location": "G"
   },
   {
-    "team_id": "G18N",
+    "id": "G18N",
     "name": "让老人和孩子先敲",
     "organization": "华北科技学院",
     "members": [
@@ -4394,7 +4394,7 @@
     "location": "G"
   },
   {
-    "team_id": "G19N",
+    "id": "G19N",
     "name": "逆转命运",
     "organization": "华北理工大学",
     "members": [
@@ -4407,7 +4407,7 @@
     "location": "G"
   },
   {
-    "team_id": "G20Y",
+    "id": "G20Y",
     "name": "再抱抱我吧，闹钟快响了",
     "organization": "郑州师范学院",
     "members": [
@@ -4420,7 +4420,7 @@
     "location": "G"
   },
   {
-    "team_id": "G21Y",
+    "id": "G21Y",
     "name": "三个菜鸟的出征之路",
     "organization": "安阳师范学院",
     "members": [
@@ -4433,7 +4433,7 @@
     "location": "G"
   },
   {
-    "team_id": "G22N",
+    "id": "G22N",
     "name": "蜂蜜柚子茶",
     "organization": "安徽大学",
     "members": [
@@ -4446,7 +4446,7 @@
     "location": "G"
   },
   {
-    "team_id": "G23Y",
+    "id": "G23Y",
     "name": "AC不红温小子",
     "organization": "黄淮学院",
     "members": [
@@ -4459,7 +4459,7 @@
     "location": "G"
   },
   {
-    "team_id": "G24N",
+    "id": "G24N",
     "name": "彩虹海",
     "organization": "江西财经大学",
     "members": [
@@ -4472,7 +4472,7 @@
     "location": "G"
   },
   {
-    "team_id": "G25Y",
+    "id": "G25Y",
     "name": "我寄人间雪满头",
     "organization": "洛阳师范学院",
     "members": [
@@ -4485,7 +4485,7 @@
     "location": "G"
   },
   {
-    "team_id": "G26N",
+    "id": "G26N",
     "name": "疾旋鼬后援团",
     "organization": "山西大学",
     "members": [
@@ -4498,7 +4498,7 @@
     "location": "G"
   },
   {
-    "team_id": "G27Y",
+    "id": "G27Y",
     "name": "我的XCPC铁牌物语果然出了问题",
     "organization": "郑州经贸学院",
     "members": [
@@ -4511,7 +4511,7 @@
     "location": "G"
   },
   {
-    "team_id": "G28N",
+    "id": "G28N",
     "name": "打完这场去干少儿编程",
     "organization": "山东财经大学",
     "members": [
@@ -4524,7 +4524,7 @@
     "location": "G"
   },
   {
-    "team_id": "G29Y",
+    "id": "G29Y",
     "name": "神秘代码队",
     "organization": "商丘学院应用科技学院",
     "members": [
@@ -4537,7 +4537,7 @@
     "location": "G"
   },
   {
-    "team_id": "G30N",
+    "id": "G30N",
     "name": "又有什么新奇的队名",
     "organization": "山东师范大学",
     "members": [
@@ -4550,7 +4550,7 @@
     "location": "G"
   },
   {
-    "team_id": "G31N",
+    "id": "G31N",
     "name": "寻找ll之旅",
     "organization": "韶关学院",
     "members": [
@@ -4563,7 +4563,7 @@
     "location": "G"
   },
   {
-    "team_id": "G32N",
+    "id": "G32N",
     "name": "穿梭在银河的火箭",
     "organization": "中南民族大学",
     "members": [
@@ -4576,7 +4576,7 @@
     "location": "G"
   },
   {
-    "team_id": "G33N",
+    "id": "G33N",
     "name": "灰烬孕育生灵，催生枝叶，濯净浑浊。",
     "organization": "西南民族大学",
     "members": [
@@ -4589,7 +4589,7 @@
     "location": "G"
   },
   {
-    "team_id": "G34N",
+    "id": "G34N",
     "name": "请你给个牌子，我什么都会做的",
     "organization": "新疆大学",
     "members": [
@@ -4602,7 +4602,7 @@
     "location": "G"
   },
   {
-    "team_id": "G35Y",
+    "id": "G35Y",
     "name": "这可是我最后一次机会了(bu shi",
     "organization": "安阳工学院",
     "members": [
@@ -4615,7 +4615,7 @@
     "location": "G"
   },
   {
-    "team_id": "G36Y",
+    "id": "G36Y",
     "name": "郑工梦想队",
     "organization": "郑州工业应用技术学院",
     "members": [
@@ -4628,7 +4628,7 @@
     "location": "G"
   },
   {
-    "team_id": "G37Y",
+    "id": "G37Y",
     "name": "今年不搞抽象",
     "organization": "郑州航空工业管理学院",
     "members": [
@@ -4641,7 +4641,7 @@
     "location": "G"
   },
   {
-    "team_id": "G38Y",
+    "id": "G38Y",
     "name": "什么都对",
     "organization": "中原工学院",
     "members": [
@@ -4654,7 +4654,7 @@
     "location": "G"
   },
   {
-    "team_id": "G39Y",
+    "id": "G39Y",
     "name": "可乐炸鸡",
     "organization": "安阳工学院",
     "members": [
@@ -4667,7 +4667,7 @@
     "location": "G"
   },
   {
-    "team_id": "G40Y",
+    "id": "G40Y",
     "name": "小狗怎么叫",
     "organization": "郑州轻工业大学",
     "members": [
@@ -4680,7 +4680,7 @@
     "location": "G"
   },
   {
-    "team_id": "H02Y",
+    "id": "H02Y",
     "name": "柚子厨不许参加算法竞赛",
     "organization": "郑州大学",
     "members": [
@@ -4693,7 +4693,7 @@
     "location": "H"
   },
   {
-    "team_id": "H03N",
+    "id": "H03N",
     "name": "对不住了评测姬，我有点红温了",
     "organization": "重庆大学",
     "members": [
@@ -4706,7 +4706,7 @@
     "location": "H"
   },
   {
-    "team_id": "H04N",
+    "id": "H04N",
     "name": "黑白松鼠猫",
     "organization": "吉林大学",
     "members": [
@@ -4719,7 +4719,7 @@
     "location": "H"
   },
   {
-    "team_id": "H05Y",
+    "id": "H05Y",
     "name": "可乐鸡翅炸薯条",
     "organization": "河南大学",
     "members": [
@@ -4732,7 +4732,7 @@
     "location": "H"
   },
   {
-    "team_id": "H06Y",
+    "id": "H06Y",
     "name": "闪电五连鞭",
     "organization": "河南财政金融学院",
     "members": [
@@ -4745,7 +4745,7 @@
     "location": "H"
   },
   {
-    "team_id": "H07Y",
+    "id": "H07Y",
     "name": "啊对对队",
     "organization": "河南城建学院",
     "members": [
@@ -4758,7 +4758,7 @@
     "location": "H"
   },
   {
-    "team_id": "H08N",
+    "id": "H08N",
     "name": "还差两个人打王者荣耀校赛",
     "organization": "大连大学",
     "members": [
@@ -4771,7 +4771,7 @@
     "location": "H"
   },
   {
-    "team_id": "H09Y",
+    "id": "H09Y",
     "name": "我喜欢你",
     "organization": "河南工业大学",
     "members": [
@@ -4784,7 +4784,7 @@
     "location": "H"
   },
   {
-    "team_id": "H10Y",
+    "id": "H10Y",
     "name": "样例过了就打瓦",
     "organization": "河南科技大学",
     "members": [
@@ -4797,7 +4797,7 @@
     "location": "H"
   },
   {
-    "team_id": "H11Y",
+    "id": "H11Y",
     "name": "菜鸟名单",
     "organization": "河南农业大学",
     "members": [
@@ -4810,7 +4810,7 @@
     "location": "H"
   },
   {
-    "team_id": "H12Y",
+    "id": "H12Y",
     "name": "承自往昔",
     "organization": "河南理工大学",
     "members": [
@@ -4823,7 +4823,7 @@
     "location": "H"
   },
   {
-    "team_id": "H13Y",
+    "id": "H13Y",
     "name": "Pal Team",
     "organization": "河南师范大学",
     "members": [
@@ -4836,7 +4836,7 @@
     "location": "H"
   },
   {
-    "team_id": "H14Y",
+    "id": "H14Y",
     "name": "不秃小队",
     "organization": "河南中医药大学",
     "members": [
@@ -4849,7 +4849,7 @@
     "location": "H"
   },
   {
-    "team_id": "H15N",
+    "id": "H15N",
     "name": "白裤裆寒冬一击",
     "organization": "合肥大学",
     "members": [
@@ -4862,7 +4862,7 @@
     "location": "H"
   },
   {
-    "team_id": "H16Y",
+    "id": "H16Y",
     "name": "超级无敌暴龙战士",
     "organization": "河南工学院",
     "members": [
@@ -4875,7 +4875,7 @@
     "location": "H"
   },
   {
-    "team_id": "H17Y",
+    "id": "H17Y",
     "name": "深度森林寻宝队",
     "organization": "郑州轻工业大学",
     "members": [
@@ -4888,7 +4888,7 @@
     "location": "H"
   },
   {
-    "team_id": "H18Y",
+    "id": "H18Y",
     "name": "无人之境",
     "organization": "郑州大学",
     "members": [
@@ -4901,7 +4901,7 @@
     "location": "H"
   },
   {
-    "team_id": "H19N",
+    "id": "H19N",
     "name": "简单一点点",
     "organization": "湖南理工学院",
     "members": [
@@ -4914,7 +4914,7 @@
     "location": "H"
   },
   {
-    "team_id": "H20N",
+    "id": "H20N",
     "name": "压力马斯内",
     "organization": "华北理工大学",
     "members": [
@@ -4927,7 +4927,7 @@
     "location": "H"
   },
   {
-    "team_id": "H21Y",
+    "id": "H21Y",
     "name": "两点十四分",
     "organization": "战略支援部队信息工程大学",
     "members": [
@@ -4940,7 +4940,7 @@
     "location": "H"
   },
   {
-    "team_id": "H22N",
+    "id": "H22N",
     "name": "GG Bond",
     "organization": "怀化学院",
     "members": [
@@ -4953,7 +4953,7 @@
     "location": "H"
   },
   {
-    "team_id": "H23N",
+    "id": "H23N",
     "name": "夏日重现",
     "organization": "集美大学",
     "members": [
@@ -4966,7 +4966,7 @@
     "location": "H"
   },
   {
-    "team_id": "H24Y",
+    "id": "H24Y",
     "name": "黄淮三队",
     "organization": "黄淮学院",
     "members": [
@@ -4979,7 +4979,7 @@
     "location": "H"
   },
   {
-    "team_id": "H25Y",
+    "id": "H25Y",
     "name": "悬笔一绝",
     "organization": "南阳师范学院",
     "members": [
@@ -4992,7 +4992,7 @@
     "location": "H"
   },
   {
-    "team_id": "H26N",
+    "id": "H26N",
     "name": "能不能不爆零",
     "organization": "江西财经大学",
     "members": [
@@ -5005,7 +5005,7 @@
     "location": "H"
   },
   {
-    "team_id": "H27Y",
+    "id": "H27Y",
     "name": "已经没有什么可以失去的了",
     "organization": "南阳理工学院",
     "members": [
@@ -5018,7 +5018,7 @@
     "location": "H"
   },
   {
-    "team_id": "H28N",
+    "id": "H28N",
     "name": "又到了难搞的时候",
     "organization": "阜阳师范大学",
     "members": [
@@ -5031,7 +5031,7 @@
     "location": "H"
   },
   {
-    "team_id": "H29Y",
+    "id": "H29Y",
     "name": "队名不抽象，但人抽象队",
     "organization": "郑州经贸学院",
     "members": [
@@ -5044,7 +5044,7 @@
     "location": "H"
   },
   {
-    "team_id": "H30N",
+    "id": "H30N",
     "name": "复方金银花颗粒",
     "organization": "山东大学",
     "members": [
@@ -5057,7 +5057,7 @@
     "location": "H"
   },
   {
-    "team_id": "H31Y",
+    "id": "H31Y",
     "name": "哇啦哇啦队",
     "organization": "商丘学院应用科技学院",
     "members": [
@@ -5070,7 +5070,7 @@
     "location": "H"
   },
   {
-    "team_id": "H32N",
+    "id": "H32N",
     "name": "黑犀铠甲",
     "organization": "青岛农业大学",
     "members": [
@@ -5083,7 +5083,7 @@
     "location": "H"
   },
   {
-    "team_id": "H33Y",
+    "id": "H33Y",
     "name": "想个队名",
     "organization": "郑州商学院",
     "members": [
@@ -5096,7 +5096,7 @@
     "location": "H"
   },
   {
-    "team_id": "H34N",
+    "id": "H34N",
     "name": "玛卡巴卡和它的秘密花园",
     "organization": "中南民族大学",
     "members": [
@@ -5109,7 +5109,7 @@
     "location": "H"
   },
   {
-    "team_id": "H35N",
+    "id": "H35N",
     "name": "拜托，我们只想要个铜牌",
     "organization": "西南石油大学",
     "members": [
@@ -5122,7 +5122,7 @@
     "location": "H"
   },
   {
-    "team_id": "H36N",
+    "id": "H36N",
     "name": "“可不可以胡局发我术特券啊！”",
     "organization": "长春理工大学",
     "members": [
@@ -5135,7 +5135,7 @@
     "location": "H"
   },
   {
-    "team_id": "H37Y",
+    "id": "H37Y",
     "name": "炸鱼队",
     "organization": "郑州工业应用技术学院",
     "members": [
@@ -5148,7 +5148,7 @@
     "location": "H"
   },
   {
-    "team_id": "H38N",
+    "id": "H38N",
     "name": "漫游者",
     "organization": "广东工业大学",
     "members": [
@@ -5161,7 +5161,7 @@
     "location": "H"
   },
   {
-    "team_id": "H39Y",
+    "id": "H39Y",
     "name": "美人鱼战士和企鹅男孩",
     "organization": "郑州航空工业管理学院",
     "members": [
@@ -5174,7 +5174,7 @@
     "location": "H"
   },
   {
-    "team_id": "H40Y",
+    "id": "H40Y",
     "name": "GraceWaveElmTeam",
     "organization": "中原工学院",
     "members": [
@@ -5187,7 +5187,7 @@
     "location": "H"
   },
   {
-    "team_id": "H41N",
+    "id": "H41N",
     "name": "爱你老妈明天见",
     "organization": "重庆交通大学",
     "members": [
@@ -5200,7 +5200,7 @@
     "location": "H"
   },
   {
-    "team_id": "H42Y",
+    "id": "H42Y",
     "name": "小猫怎么叫",
     "organization": "郑州轻工业大学",
     "members": [
@@ -5213,7 +5213,7 @@
     "location": "H"
   },
   {
-    "team_id": "I01Y",
+    "id": "I01Y",
     "name": "队友都不在队",
     "organization": "郑州轻工业大学",
     "members": [
@@ -5226,7 +5226,7 @@
     "location": "I"
   },
   {
-    "team_id": "I02Y",
+    "id": "I02Y",
     "name": "如何表白才队",
     "organization": "安阳工学院",
     "members": [
@@ -5239,7 +5239,7 @@
     "location": "I"
   },
   {
-    "team_id": "I03Y",
+    "id": "I03Y",
     "name": "深藏blue队",
     "organization": "安阳师范学院",
     "members": [
@@ -5252,7 +5252,7 @@
     "location": "I"
   },
   {
-    "team_id": "I04Y",
+    "id": "I04Y",
     "name": "wawa自动机",
     "organization": "河南财政金融学院",
     "members": [
@@ -5265,7 +5265,7 @@
     "location": "I"
   },
   {
-    "team_id": "I05Y",
+    "id": "I05Y",
     "name": "南苑一队",
     "organization": "河南工程学院",
     "members": [
@@ -5278,7 +5278,7 @@
     "location": "I"
   },
   {
-    "team_id": "I06Y",
+    "id": "I06Y",
     "name": "三个灰名",
     "organization": "河南城建学院",
     "members": [
@@ -5291,7 +5291,7 @@
     "location": "I"
   },
   {
-    "team_id": "I07N",
+    "id": "I07N",
     "name": "千练万WA",
     "organization": "大连海事大学",
     "members": [
@@ -5304,7 +5304,7 @@
     "location": "I"
   },
   {
-    "team_id": "I08Y",
+    "id": "I08Y",
     "name": "遇到困难睡大觉",
     "organization": "河南科技大学",
     "members": [
@@ -5317,7 +5317,7 @@
     "location": "I"
   },
   {
-    "team_id": "I09N",
+    "id": "I09N",
     "name": "二次原",
     "organization": "南昌大学",
     "members": [
@@ -5330,7 +5330,7 @@
     "location": "I"
   },
   {
-    "team_id": "I10Y",
+    "id": "I10Y",
     "name": "宝可梦大师",
     "organization": "河南农业大学",
     "members": [
@@ -5343,7 +5343,7 @@
     "location": "I"
   },
   {
-    "team_id": "I11Y",
+    "id": "I11Y",
     "name": "三个臭皮匠",
     "organization": "河南理工大学",
     "members": [
@@ -5356,7 +5356,7 @@
     "location": "I"
   },
   {
-    "team_id": "I12N",
+    "id": "I12N",
     "name": "夏雪冬花，麦秋亦春",
     "organization": "华东师范大学",
     "members": [
@@ -5369,7 +5369,7 @@
     "location": "I"
   },
   {
-    "team_id": "I13Y",
+    "id": "I13Y",
     "name": "翻斗花园程序设计小队",
     "organization": "河南中医药大学",
     "members": [
@@ -5382,7 +5382,7 @@
     "location": "I"
   },
   {
-    "team_id": "I14N",
+    "id": "I14N",
     "name": "好心态确定一生",
     "organization": "合肥大学",
     "members": [
@@ -5395,7 +5395,7 @@
     "location": "I"
   },
   {
-    "team_id": "I15N",
+    "id": "I15N",
     "name": "大国铁匠",
     "organization": "井冈山大学",
     "members": [
@@ -5408,7 +5408,7 @@
     "location": "I"
   },
   {
-    "team_id": "I16Y",
+    "id": "I16Y",
     "name": "愿此行终抵AC",
     "organization": "郑州大学",
     "members": [
@@ -5421,7 +5421,7 @@
     "location": "I"
   },
   {
-    "team_id": "I17N",
+    "id": "I17N",
     "name": "万万大宝贝",
     "organization": "湖南科技大学",
     "members": [
@@ -5434,7 +5434,7 @@
     "location": "I"
   },
   {
-    "team_id": "I18N",
+    "id": "I18N",
     "name": "以上ac无效",
     "organization": "湖南农业大学",
     "members": [
@@ -5447,7 +5447,7 @@
     "location": "I"
   },
   {
-    "team_id": "I19N",
+    "id": "I19N",
     "name": "谦虚勤奋好学",
     "organization": "华北理工大学",
     "members": [
@@ -5460,7 +5460,7 @@
     "location": "I"
   },
   {
-    "team_id": "I20N",
+    "id": "I20N",
     "name": "我要吃这个，你给我买这个 ！",
     "organization": "华中农业大学",
     "members": [
@@ -5473,7 +5473,7 @@
     "location": "I"
   },
   {
-    "team_id": "I21N",
+    "id": "I21N",
     "name": "红鲤鱼旅于绿里驴队",
     "organization": "怀化学院",
     "members": [
@@ -5486,7 +5486,7 @@
     "location": "I"
   },
   {
-    "team_id": "I22Y",
+    "id": "I22Y",
     "name": "历史为什么选择了黄前久美子",
     "organization": "郑州大学",
     "members": [
@@ -5499,7 +5499,7 @@
     "location": "I"
   },
   {
-    "team_id": "I23Y",
+    "id": "I23Y",
     "name": "饭醉团伙",
     "organization": "黄淮学院",
     "members": [
@@ -5512,7 +5512,7 @@
     "location": "I"
   },
   {
-    "team_id": "I24Y",
+    "id": "I24Y",
     "name": "因为太菜就把暴力循环点满了",
     "organization": "南阳师范学院",
     "members": [
@@ -5525,7 +5525,7 @@
     "location": "I"
   },
   {
-    "team_id": "I25N",
+    "id": "I25N",
     "name": "长生",
     "organization": "湖北工业大学",
     "members": [
@@ -5538,7 +5538,7 @@
     "location": "I"
   },
   {
-    "team_id": "I26N",
+    "id": "I26N",
     "name": "原始人，起洞！",
     "organization": "齐鲁工业大学",
     "members": [
@@ -5551,7 +5551,7 @@
     "location": "I"
   },
   {
-    "team_id": "I27Y",
+    "id": "I27Y",
     "name": "过样例就算对",
     "organization": "郑州经贸学院",
     "members": [
@@ -5564,7 +5564,7 @@
     "location": "I"
   },
   {
-    "team_id": "I28N",
+    "id": "I28N",
     "name": "参与奖掠夺者?",
     "organization": "山东财经大学",
     "members": [
@@ -5577,7 +5577,7 @@
     "location": "I"
   },
   {
-    "team_id": "I29Y",
+    "id": "I29Y",
     "name": "翻斗花园突破手队",
     "organization": "商丘师范学院",
     "members": [
@@ -5590,7 +5590,7 @@
     "location": "I"
   },
   {
-    "team_id": "I30Y",
+    "id": "I30Y",
     "name": "JYB",
     "organization": "商丘学院应用科技学院",
     "members": [
@@ -5603,7 +5603,7 @@
     "location": "I"
   },
   {
-    "team_id": "I31N",
+    "id": "I31N",
     "name": "SGU-T1",
     "organization": "韶关学院",
     "members": [
@@ -5616,7 +5616,7 @@
     "location": "I"
   },
   {
-    "team_id": "I32Y",
+    "id": "I32Y",
     "name": "无名队",
     "organization": "郑州商学院",
     "members": [
@@ -5629,7 +5629,7 @@
     "location": "I"
   },
   {
-    "team_id": "I33N",
+    "id": "I33N",
     "name": "珂朵莉树套线段树",
     "organization": "西安邮电大学",
     "members": [
@@ -5642,7 +5642,7 @@
     "location": "I"
   },
   {
-    "team_id": "I34N",
+    "id": "I34N",
     "name": "放松心情",
     "organization": "西南大学",
     "members": [
@@ -5655,7 +5655,7 @@
     "location": "I"
   },
   {
-    "team_id": "I35N",
+    "id": "I35N",
     "name": "二佬戏蒟",
     "organization": "长江大学",
     "members": [
@@ -5668,7 +5668,7 @@
     "location": "I"
   },
   {
-    "team_id": "I36Y",
+    "id": "I36Y",
     "name": "脑子一转全都队",
     "organization": "郑州工业应用技术学院",
     "members": [
@@ -5681,7 +5681,7 @@
     "location": "I"
   },
   {
-    "team_id": "I37Y",
+    "id": "I37Y",
     "name": "能一辈子陪我打算法吗？",
     "organization": "郑州航空工业管理学院",
     "members": [
@@ -5694,7 +5694,7 @@
     "location": "I"
   },
   {
-    "team_id": "I38Y",
+    "id": "I38Y",
     "name": "Forerunner",
     "organization": "中原工学院",
     "members": [
@@ -5707,7 +5707,7 @@
     "location": "I"
   },
   {
-    "team_id": "I39N",
+    "id": "I39N",
     "name": "铁匠铺",
     "organization": "中北大学",
     "members": [
@@ -5720,7 +5720,7 @@
     "location": "I"
   },
   {
-    "team_id": "I40N",
+    "id": "I40N",
     "name": "乱",
     "organization": "重庆理工大学",
     "members": [
@@ -5733,7 +5733,7 @@
     "location": "I"
   },
   {
-    "team_id": "I41Y",
+    "id": "I41Y",
     "name": "对对队",
     "organization": "郑州轻工业大学",
     "members": [

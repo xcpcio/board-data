@@ -1,6 +1,6 @@
 [
   {
-    "team_id": "3",
+    "id": "3",
     "name": "永不全力以赴",
     "organization": "滨州学院",
     "official": 1,
@@ -8,7 +8,7 @@
     "girl": false
   },
   {
-    "team_id": "4",
+    "id": "4",
     "name": "无限循环",
     "organization": "滨州学院",
     "official": 1,
@@ -16,7 +16,7 @@
     "girl": false
   },
   {
-    "team_id": "5",
+    "id": "5",
     "name": "球达不溜球",
     "organization": "哈尔滨工业大学（威海）",
     "official": 1,
@@ -24,7 +24,7 @@
     "girl": false
   },
   {
-    "team_id": "6",
+    "id": "6",
     "name": "这个比较抽象",
     "organization": "哈尔滨工业大学（威海）",
     "official": 1,
@@ -32,7 +32,7 @@
     "girl": false
   },
   {
-    "team_id": "7",
+    "id": "7",
     "name": "山东大学（威海）11队：黑化肥发灰会挥发谓为黑化灰，灰化肥挥发会发黑为谓灰化黑",
     "organization": "哈尔滨工业大学（威海）",
     "official": 1,
@@ -40,7 +40,7 @@
     "girl": false
   },
   {
-    "team_id": "8",
+    "id": "8",
     "name": "心跳签到队",
     "organization": "哈尔滨工业大学（威海）",
     "official": 1,
@@ -48,7 +48,7 @@
     "girl": false
   },
   {
-    "team_id": "9",
+    "id": "9",
     "name": "七仪鹿",
     "organization": "哈尔滨工业大学（威海）",
     "official": 1,
@@ -56,7 +56,7 @@
     "girl": false
   },
   {
-    "team_id": "10",
+    "id": "10",
     "name": "三羊开泰",
     "organization": "哈尔滨工业大学（威海）",
     "official": 1,
@@ -64,7 +64,7 @@
     "girl": false
   },
   {
-    "team_id": "11",
+    "id": "11",
     "name": "流光逝梦",
     "organization": "哈尔滨工业大学（威海）",
     "official": 1,
@@ -72,7 +72,7 @@
     "girl": false
   },
   {
-    "team_id": "12",
+    "id": "12",
     "name": "地心引力",
     "organization": "哈尔滨工业大学（威海）",
     "official": 1,
@@ -80,7 +80,7 @@
     "girl": false
   },
   {
-    "team_id": "13",
+    "id": "13",
     "name": "威我伍拾",
     "organization": "哈尔滨工业大学（威海）",
     "official": 1,
@@ -88,7 +88,7 @@
     "girl": false
   },
   {
-    "team_id": "14",
+    "id": "14",
     "name": "唐可可后援会",
     "organization": "哈尔滨工业大学（威海）",
     "official": 1,
@@ -96,7 +96,7 @@
     "girl": false
   },
   {
-    "team_id": "15",
+    "id": "15",
     "name": "长征6队",
     "organization": "哈尔滨理工大学（荣成）",
     "official": 1,
@@ -104,7 +104,7 @@
     "girl": false
   },
   {
-    "team_id": "16",
+    "id": "16",
     "name": "菏专铜牌矿工",
     "organization": "菏泽学院",
     "official": 1,
@@ -112,7 +112,7 @@
     "girl": false
   },
   {
-    "team_id": "18",
+    "id": "18",
     "name": "又WA又T又CE",
     "organization": "济南大学",
     "official": 1,
@@ -120,7 +120,7 @@
     "girl": false
   },
   {
-    "team_id": "19",
+    "id": "19",
     "name": "TLE仓鼠",
     "organization": "济南大学",
     "official": 1,
@@ -128,7 +128,7 @@
     "girl": false
   },
   {
-    "team_id": "22",
+    "id": "22",
     "name": "照日蕊红林",
     "organization": "济南大学",
     "official": 1,
@@ -136,7 +136,7 @@
     "girl": false
   },
   {
-    "team_id": "23",
+    "id": "23",
     "name": "暴力也能队",
     "organization": "济南大学",
     "official": 1,
@@ -144,7 +144,7 @@
     "girl": false
   },
   {
-    "team_id": "24",
+    "id": "24",
     "name": "桂花酒",
     "organization": "济南大学",
     "official": 1,
@@ -152,7 +152,7 @@
     "girl": false
   },
   {
-    "team_id": "25",
+    "id": "25",
     "name": "能力越小责任越小",
     "organization": "济南大学",
     "official": 1,
@@ -160,7 +160,7 @@
     "girl": false
   },
   {
-    "team_id": "26",
+    "id": "26",
     "name": "苦酒入喉",
     "organization": "济南大学",
     "official": 1,
@@ -168,7 +168,7 @@
     "girl": false
   },
   {
-    "team_id": "27",
+    "id": "27",
     "name": "6",
     "organization": "济南大学",
     "official": 1,
@@ -176,7 +176,7 @@
     "girl": false
   },
   {
-    "team_id": "28",
+    "id": "28",
     "name": "樱之重生",
     "organization": "济南大学",
     "official": 1,
@@ -184,7 +184,7 @@
     "girl": false
   },
   {
-    "team_id": "29",
+    "id": "29",
     "name": "啊对对队",
     "organization": "济南大学",
     "official": 1,
@@ -192,7 +192,7 @@
     "girl": false
   },
   {
-    "team_id": "30",
+    "id": "30",
     "name": "济医之队",
     "organization": "济宁医学院",
     "official": 1,
@@ -200,7 +200,7 @@
     "girl": false
   },
   {
-    "team_id": "31",
+    "id": "31",
     "name": "伊蕾娜和纳西妲的美妙后花园",
     "organization": "聊城大学",
     "official": 1,
@@ -208,7 +208,7 @@
     "girl": false
   },
   {
-    "team_id": "32",
+    "id": "32",
     "name": "泰酷辣",
     "organization": "聊城大学",
     "official": 1,
@@ -216,7 +216,7 @@
     "girl": false
   },
   {
-    "team_id": "34",
+    "id": "34",
     "name": "陈陈陈",
     "organization": "聊城大学",
     "official": 1,
@@ -224,7 +224,7 @@
     "girl": false
   },
   {
-    "team_id": "35",
+    "id": "35",
     "name": "幸运星",
     "organization": "聊城大学",
     "official": 1,
@@ -232,7 +232,7 @@
     "girl": false
   },
   {
-    "team_id": "36",
+    "id": "36",
     "name": "重生之我是op",
     "organization": "聊城大学",
     "official": 1,
@@ -240,7 +240,7 @@
     "girl": false
   },
   {
-    "team_id": "37",
+    "id": "37",
     "name": "未来算法研究所",
     "organization": "聊城大学",
     "official": 1,
@@ -248,7 +248,7 @@
     "girl": false
   },
   {
-    "team_id": "38",
+    "id": "38",
     "name": "队友什么档次和我一队",
     "organization": "聊城大学",
     "official": 1,
@@ -256,7 +256,7 @@
     "girl": false
   },
   {
-    "team_id": "39",
+    "id": "39",
     "name": "Null",
     "organization": "临沂大学",
     "official": 1,
@@ -264,7 +264,7 @@
     "girl": false
   },
   {
-    "team_id": "40",
+    "id": "40",
     "name": "我心态超好的好不好",
     "organization": "临沂大学",
     "official": 1,
@@ -272,7 +272,7 @@
     "girl": false
   },
   {
-    "team_id": "41",
+    "id": "41",
     "name": "开心就好",
     "organization": "临沂大学",
     "official": 1,
@@ -280,7 +280,7 @@
     "girl": false
   },
   {
-    "team_id": "42",
+    "id": "42",
     "name": "学习新思想，争做新青年！",
     "organization": "临沂大学",
     "official": 1,
@@ -288,7 +288,7 @@
     "girl": false
   },
   {
-    "team_id": "43",
+    "id": "43",
     "name": "叉吸劈吸铁匠铺",
     "organization": "临沂大学",
     "official": 1,
@@ -296,7 +296,7 @@
     "girl": false
   },
   {
-    "team_id": "44",
+    "id": "44",
     "name": "头文件",
     "organization": "临沂大学",
     "official": 1,
@@ -304,7 +304,7 @@
     "girl": false
   },
   {
-    "team_id": "46",
+    "id": "46",
     "name": "大慈善家",
     "organization": "鲁东大学",
     "official": 1,
@@ -312,7 +312,7 @@
     "girl": false
   },
   {
-    "team_id": "47",
+    "id": "47",
     "name": "别和我作队",
     "organization": "鲁东大学",
     "official": 1,
@@ -320,7 +320,7 @@
     "girl": false
   },
   {
-    "team_id": "48",
+    "id": "48",
     "name": "夏日少年梦",
     "organization": "鲁东大学",
     "official": 1,
@@ -328,7 +328,7 @@
     "girl": false
   },
   {
-    "team_id": "49",
+    "id": "49",
     "name": "来不及了先睡会吧",
     "organization": "鲁东大学",
     "official": 1,
@@ -336,7 +336,7 @@
     "girl": false
   },
   {
-    "team_id": "50",
+    "id": "50",
     "name": "她与银牌皆失",
     "organization": "鲁东大学",
     "official": 1,
@@ -344,7 +344,7 @@
     "girl": false
   },
   {
-    "team_id": "51",
+    "id": "51",
     "name": "她与七百皆失",
     "organization": "鲁东大学",
     "official": 1,
@@ -352,7 +352,7 @@
     "girl": false
   },
   {
-    "team_id": "52",
+    "id": "52",
     "name": "GPT代练",
     "organization": "鲁东大学",
     "official": 1,
@@ -360,7 +360,7 @@
     "girl": false
   },
   {
-    "team_id": "53",
+    "id": "53",
     "name": "熊出没之熊三来打acm",
     "organization": "鲁东大学",
     "official": 1,
@@ -368,7 +368,7 @@
     "girl": false
   },
   {
-    "team_id": "54",
+    "id": "54",
     "name": "蛋仔派对",
     "organization": "鲁东大学",
     "official": 1,
@@ -376,7 +376,7 @@
     "girl": false
   },
   {
-    "team_id": "55",
+    "id": "55",
     "name": "吾逃终出",
     "organization": "齐鲁工业大学",
     "official": 1,
@@ -384,7 +384,7 @@
     "girl": false
   },
   {
-    "team_id": "56",
+    "id": "56",
     "name": "语法专家团",
     "organization": "齐鲁工业大学",
     "official": 1,
@@ -392,7 +392,7 @@
     "girl": false
   },
   {
-    "team_id": "57",
+    "id": "57",
     "name": "汪汪",
     "organization": "齐鲁工业大学",
     "official": 1,
@@ -400,7 +400,7 @@
     "girl": false
   },
   {
-    "team_id": "58",
+    "id": "58",
     "name": "我是绫华小姐的狗队",
     "organization": "齐鲁工业大学",
     "official": 1,
@@ -408,7 +408,7 @@
     "girl": false
   },
   {
-    "team_id": "59",
+    "id": "59",
     "name": "逸一时，误一世！",
     "organization": "齐鲁工业大学",
     "official": 1,
@@ -416,7 +416,7 @@
     "girl": false
   },
   {
-    "team_id": "60",
+    "id": "60",
     "name": "QLU_3",
     "organization": "齐鲁工业大学",
     "official": 1,
@@ -424,7 +424,7 @@
     "girl": false
   },
   {
-    "team_id": "61",
+    "id": "61",
     "name": "苟到最后就是胜利",
     "organization": "齐鲁工业大学",
     "official": 1,
@@ -432,7 +432,7 @@
     "girl": false
   },
   {
-    "team_id": "62",
+    "id": "62",
     "name": "为ac冲锋的勇士s",
     "organization": "齐鲁工业大学",
     "official": 1,
@@ -440,7 +440,7 @@
     "girl": false
   },
   {
-    "team_id": "63",
+    "id": "63",
     "name": "罚时冠军",
     "organization": "齐鲁工业大学",
     "official": 1,
@@ -448,7 +448,7 @@
     "girl": false
   },
   {
-    "team_id": "64",
+    "id": "64",
     "name": "交了N次全WA",
     "organization": "齐鲁工业大学",
     "official": 1,
@@ -456,7 +456,7 @@
     "girl": false
   },
   {
-    "team_id": "66",
+    "id": "66",
     "name": "姜佬粉丝团",
     "organization": "青岛大学",
     "official": 1,
@@ -464,7 +464,7 @@
     "girl": false
   },
   {
-    "team_id": "67",
+    "id": "67",
     "name": "风浪越大题越队",
     "organization": "青岛大学",
     "official": 1,
@@ -472,7 +472,7 @@
     "girl": false
   },
   {
-    "team_id": "68",
+    "id": "68",
     "name": "老年文工团",
     "organization": "青岛大学",
     "official": 1,
@@ -480,7 +480,7 @@
     "girl": false
   },
   {
-    "team_id": "69",
+    "id": "69",
     "name": "16进制格斗家",
     "organization": "青岛大学",
     "official": 1,
@@ -488,7 +488,7 @@
     "girl": false
   },
   {
-    "team_id": "70",
+    "id": "70",
     "name": "坤蛋，鸭蛋，二坤蛋——今天穿背带裤了吗?",
     "organization": "青岛大学",
     "official": 1,
@@ -496,7 +496,7 @@
     "girl": false
   },
   {
-    "team_id": "74",
+    "id": "74",
     "name": "港式拿铁",
     "organization": "青岛大学",
     "official": 1,
@@ -504,7 +504,7 @@
     "girl": false
   },
   {
-    "team_id": "76",
+    "id": "76",
     "name": "三月七天下第一",
     "organization": "青岛大学",
     "official": 1,
@@ -512,7 +512,7 @@
     "girl": false
   },
   {
-    "team_id": "78",
+    "id": "78",
     "name": "齐鲁工业大学第一孙膑",
     "organization": "青岛大学",
     "official": 1,
@@ -520,7 +520,7 @@
     "girl": false
   },
   {
-    "team_id": "79",
+    "id": "79",
     "name": "小鱼捞粉丝团",
     "organization": "青岛大学",
     "official": 1,
@@ -528,7 +528,7 @@
     "girl": false
   },
   {
-    "team_id": "80",
+    "id": "80",
     "name": "动力老子",
     "organization": "青岛大学",
     "official": 1,
@@ -536,7 +536,7 @@
     "girl": false
   },
   {
-    "team_id": "82",
+    "id": "82",
     "name": "背水一战",
     "organization": "青岛工学院",
     "official": 1,
@@ -544,7 +544,7 @@
     "girl": false
   },
   {
-    "team_id": "83",
+    "id": "83",
     "name": "铜铸之人",
     "organization": "青岛工学院",
     "official": 1,
@@ -552,7 +552,7 @@
     "girl": false
   },
   {
-    "team_id": "84",
+    "id": "84",
     "name": "coolest泰酷辣",
     "organization": "青岛工学院",
     "official": 1,
@@ -560,7 +560,7 @@
     "girl": false
   },
   {
-    "team_id": "86",
+    "id": "86",
     "name": "斯卡布罗集市",
     "organization": "青岛科技大学",
     "official": 1,
@@ -568,7 +568,7 @@
     "girl": false
   },
   {
-    "team_id": "89",
+    "id": "89",
     "name": "面向样例的程序设计",
     "organization": "青岛科技大学",
     "official": 1,
@@ -576,7 +576,7 @@
     "girl": false
   },
   {
-    "team_id": "90",
+    "id": "90",
     "name": "京都不死鸟",
     "organization": "青岛科技大学",
     "official": 1,
@@ -584,7 +584,7 @@
     "girl": false
   },
   {
-    "team_id": "91",
+    "id": "91",
     "name": "星巴克",
     "organization": "青岛科技大学",
     "official": 1,
@@ -592,7 +592,7 @@
     "girl": false
   },
   {
-    "team_id": "92",
+    "id": "92",
     "name": "特鲁你看住小玉老爹先A道题",
     "organization": "青岛科技大学",
     "official": 1,
@@ -600,7 +600,7 @@
     "girl": false
   },
   {
-    "team_id": "93",
+    "id": "93",
     "name": "每天七点十三圈五公里",
     "organization": "青岛科技大学",
     "official": 1,
@@ -608,7 +608,7 @@
     "girl": false
   },
   {
-    "team_id": "94",
+    "id": "94",
     "name": "小白打月赛",
     "organization": "青岛科技大学",
     "official": 1,
@@ -616,7 +616,7 @@
     "girl": false
   },
   {
-    "team_id": "95",
+    "id": "95",
     "name": "又协书剑鹏北海",
     "organization": "青岛科技大学",
     "official": 1,
@@ -624,7 +624,7 @@
     "girl": false
   },
   {
-    "team_id": "96",
+    "id": "96",
     "name": "赛博猫猫不吃电子木鱼",
     "organization": "青岛科技大学",
     "official": 1,
@@ -632,7 +632,7 @@
     "girl": false
   },
   {
-    "team_id": "97",
+    "id": "97",
     "name": "冷雨夜",
     "organization": "青岛科技大学",
     "official": 1,
@@ -640,7 +640,7 @@
     "girl": false
   },
   {
-    "team_id": "98",
+    "id": "98",
     "name": "一执而已",
     "organization": "青岛理工大学",
     "official": 1,
@@ -648,7 +648,7 @@
     "girl": false
   },
   {
-    "team_id": "99",
+    "id": "99",
     "name": "R_N_C.风信子",
     "organization": "青岛农业大学",
     "official": 1,
@@ -656,7 +656,7 @@
     "girl": false
   },
   {
-    "team_id": "100",
+    "id": "100",
     "name": "样例过了就算队",
     "organization": "青岛农业大学",
     "official": 1,
@@ -664,7 +664,7 @@
     "girl": false
   },
   {
-    "team_id": "101",
+    "id": "101",
     "name": "憨色 和 A手",
     "organization": "青岛农业大学",
     "official": 1,
@@ -672,7 +672,7 @@
     "girl": false
   },
   {
-    "team_id": "102",
+    "id": "102",
     "name": "超越队",
     "organization": "青岛农业大学",
     "official": 1,
@@ -680,7 +680,7 @@
     "girl": false
   },
   {
-    "team_id": "103",
+    "id": "103",
     "name": "翻斗花园突破手",
     "organization": "青岛农业大学",
     "official": 1,
@@ -688,7 +688,7 @@
     "girl": false
   },
   {
-    "team_id": "104",
+    "id": "104",
     "name": "中二病也要打ACM",
     "organization": "青岛农业大学海都学院",
     "official": 1,
@@ -696,7 +696,7 @@
     "girl": false
   },
   {
-    "team_id": "106",
+    "id": "106",
     "name": "外星袋鼠",
     "organization": "曲阜师范大学",
     "official": 1,
@@ -704,7 +704,7 @@
     "girl": false
   },
   {
-    "team_id": "107",
+    "id": "107",
     "name": "求索",
     "organization": "曲阜师范大学",
     "official": 1,
@@ -712,7 +712,7 @@
     "girl": false
   },
   {
-    "team_id": "108",
+    "id": "108",
     "name": "失踪的天鹅之国家线没过",
     "organization": "曲阜师范大学",
     "official": 1,
@@ -720,7 +720,7 @@
     "girl": false
   },
   {
-    "team_id": "109",
+    "id": "109",
     "name": "阿站、阿卷和阿哲的最后一舞",
     "organization": "曲阜师范大学",
     "official": 1,
@@ -728,7 +728,7 @@
     "girl": false
   },
   {
-    "team_id": "110",
+    "id": "110",
     "name": "失踪的天鹅之考研怎么你了",
     "organization": "曲阜师范大学",
     "official": 1,
@@ -736,7 +736,7 @@
     "girl": false
   },
   {
-    "team_id": "112",
+    "id": "112",
     "name": "不要指望我们队",
     "organization": "曲阜师范大学",
     "official": 1,
@@ -744,7 +744,7 @@
     "girl": false
   },
   {
-    "team_id": "113",
+    "id": "113",
     "name": "噼里啪啦",
     "organization": "山东财经大学",
     "official": 1,
@@ -752,7 +752,7 @@
     "girl": false
   },
   {
-    "team_id": "116",
+    "id": "116",
     "name": "异世相遇，尽享AC",
     "organization": "山东财经大学",
     "official": 1,
@@ -760,7 +760,7 @@
     "girl": false
   },
   {
-    "team_id": "117",
+    "id": "117",
     "name": "最忠实的ACM选手和洛克王国的故事",
     "organization": "山东财经大学",
     "official": 1,
@@ -768,7 +768,7 @@
     "girl": false
   },
   {
-    "team_id": "120",
+    "id": "120",
     "name": "必然性",
     "organization": "山东财经大学",
     "official": 1,
@@ -776,7 +776,7 @@
     "girl": false
   },
   {
-    "team_id": "122",
+    "id": "122",
     "name": "放弃思考",
     "organization": "山东财经大学",
     "official": 1,
@@ -784,7 +784,7 @@
     "girl": false
   },
   {
-    "team_id": "124",
+    "id": "124",
     "name": "厄米算符",
     "organization": "山东财经大学",
     "official": 1,
@@ -792,7 +792,7 @@
     "girl": false
   },
   {
-    "team_id": "125",
+    "id": "125",
     "name": "再交一发说不定ac",
     "organization": "山东财经大学",
     "official": 1,
@@ -800,7 +800,7 @@
     "girl": false
   },
   {
-    "team_id": "126",
+    "id": "126",
     "name": "鸡蛋包子火腿肠",
     "organization": "山东财经大学",
     "official": 1,
@@ -808,7 +808,7 @@
     "girl": false
   },
   {
-    "team_id": "128",
+    "id": "128",
     "name": "时光之河能倒流回2017吗？",
     "organization": "山东财经大学",
     "official": 1,
@@ -816,7 +816,7 @@
     "girl": false
   },
   {
-    "team_id": "129",
+    "id": "129",
     "name": "CodeGPT",
     "organization": "山东财经大学",
     "official": 1,
@@ -824,7 +824,7 @@
     "girl": false
   },
   {
-    "team_id": "131",
+    "id": "131",
     "name": "家人们谁懂啊",
     "organization": "山东大学",
     "official": 1,
@@ -832,7 +832,7 @@
     "girl": false
   },
   {
-    "team_id": "132",
+    "id": "132",
     "name": "世伊鸾涧渊",
     "organization": "山东大学",
     "official": 1,
@@ -840,7 +840,7 @@
     "girl": false
   },
   {
-    "team_id": "133",
+    "id": "133",
     "name": "四小时下班",
     "organization": "山东大学",
     "official": 1,
@@ -848,7 +848,7 @@
     "girl": false
   },
   {
-    "team_id": "134",
+    "id": "134",
     "name": "给大哥端茶倒水的小弟",
     "organization": "山东大学",
     "official": 1,
@@ -856,7 +856,7 @@
     "girl": false
   },
   {
-    "team_id": "135",
+    "id": "135",
     "name": "芝士队名",
     "organization": "山东大学",
     "official": 1,
@@ -864,7 +864,7 @@
     "girl": false
   },
   {
-    "team_id": "136",
+    "id": "136",
     "name": "玩原神玩的",
     "organization": "山东大学",
     "official": 1,
@@ -872,7 +872,7 @@
     "girl": false
   },
   {
-    "team_id": "138",
+    "id": "138",
     "name": "花寄女子寮",
     "organization": "山东大学",
     "official": 1,
@@ -880,7 +880,7 @@
     "girl": false
   },
   {
-    "team_id": "141",
+    "id": "141",
     "name": "ACM铁匠铺",
     "organization": "山东大学",
     "official": 1,
@@ -888,7 +888,7 @@
     "girl": false
   },
   {
-    "team_id": "143",
+    "id": "143",
     "name": "追光者",
     "organization": "山东大学",
     "official": 1,
@@ -896,7 +896,7 @@
     "girl": false
   },
   {
-    "team_id": "144",
+    "id": "144",
     "name": "你说的对，但是...",
     "organization": "山东大学",
     "official": 1,
@@ -904,7 +904,7 @@
     "girl": false
   },
   {
-    "team_id": "145",
+    "id": "145",
     "name": "从想队名开始罚坐的acm生活",
     "organization": "山东大学（威海）",
     "official": 1,
@@ -912,7 +912,7 @@
     "girl": false
   },
   {
-    "team_id": "146",
+    "id": "146",
     "name": "中国队",
     "organization": "山东大学（威海）",
     "official": 1,
@@ -920,7 +920,7 @@
     "girl": false
   },
   {
-    "team_id": "147",
+    "id": "147",
     "name": "在此处填写你的队名",
     "organization": "山东大学（威海）",
     "official": 1,
@@ -928,7 +928,7 @@
     "girl": false
   },
   {
-    "team_id": "148",
+    "id": "148",
     "name": "我的代码乃工作是也",
     "organization": "山东大学（威海）",
     "official": 1,
@@ -936,7 +936,7 @@
     "girl": false
   },
   {
-    "team_id": "149",
+    "id": "149",
     "name": "不是文心一言我不用",
     "organization": "山东大学（威海）",
     "official": 1,
@@ -944,7 +944,7 @@
     "girl": false
   },
   {
-    "team_id": "150",
+    "id": "150",
     "name": "听我说，先别急",
     "organization": "山东大学（威海）",
     "official": 1,
@@ -952,7 +952,7 @@
     "girl": false
   },
   {
-    "team_id": "151",
+    "id": "151",
     "name": "以上队伍均未获奖",
     "organization": "山东大学（威海）",
     "official": 1,
@@ -960,7 +960,7 @@
     "girl": false
   },
   {
-    "team_id": "152",
+    "id": "152",
     "name": "玩原神玩的",
     "organization": "山东大学（威海）",
     "official": 1,
@@ -968,7 +968,7 @@
     "girl": false
   },
   {
-    "team_id": "153",
+    "id": "153",
     "name": "进厂时机微笑",
     "organization": "山东大学（威海）",
     "official": 1,
@@ -976,7 +976,7 @@
     "girl": false
   },
   {
-    "team_id": "154",
+    "id": "154",
     "name": "11",
     "organization": "山东大学（威海）",
     "official": 1,
@@ -984,7 +984,7 @@
     "girl": false
   },
   {
-    "team_id": "155",
+    "id": "155",
     "name": "进进出出",
     "organization": "山东工商学院",
     "official": 1,
@@ -992,7 +992,7 @@
     "girl": false
   },
   {
-    "team_id": "156",
+    "id": "156",
     "name": "CtrlCV",
     "organization": "山东工商学院",
     "official": 1,
@@ -1000,7 +1000,7 @@
     "girl": false
   },
   {
-    "team_id": "157",
+    "id": "157",
     "name": "AC不了一点",
     "organization": "山东工商学院",
     "official": 1,
@@ -1008,7 +1008,7 @@
     "girl": false
   },
   {
-    "team_id": "159",
+    "id": "159",
     "name": "样例对了就是对了",
     "organization": "山东工商学院",
     "official": 1,
@@ -1016,7 +1016,7 @@
     "girl": false
   },
   {
-    "team_id": "161",
+    "id": "161",
     "name": "一切尽在不言中",
     "organization": "山东工商学院",
     "official": 1,
@@ -1024,7 +1024,7 @@
     "girl": false
   },
   {
-    "team_id": "162",
+    "id": "162",
     "name": "码到成功",
     "organization": "山东工商学院",
     "official": 1,
@@ -1032,7 +1032,7 @@
     "girl": false
   },
   {
-    "team_id": "163",
+    "id": "163",
     "name": "全佳桶",
     "organization": "山东工商学院",
     "official": 1,
@@ -1040,7 +1040,7 @@
     "girl": false
   },
   {
-    "team_id": "164",
+    "id": "164",
     "name": "优雅",
     "organization": "山东工商学院",
     "official": 1,
@@ -1048,7 +1048,7 @@
     "girl": false
   },
   {
-    "team_id": "165",
+    "id": "165",
     "name": "拼搏百天上山管",
     "organization": "山东管理学院",
     "official": 1,
@@ -1056,7 +1056,7 @@
     "girl": false
   },
   {
-    "team_id": "166",
+    "id": "166",
     "name": "不是工会背景我不上",
     "organization": "山东管理学院",
     "official": 1,
@@ -1064,7 +1064,7 @@
     "girl": false
   },
   {
-    "team_id": "167",
+    "id": "167",
     "name": "我是分母队",
     "organization": "山东管理学院",
     "official": 1,
@@ -1072,7 +1072,7 @@
     "girl": false
   },
   {
-    "team_id": "168",
+    "id": "168",
     "name": "山管学院攀登队",
     "organization": "山东管理学院",
     "official": 1,
@@ -1080,7 +1080,7 @@
     "girl": false
   },
   {
-    "team_id": "169",
+    "id": "169",
     "name": "以上队伍成绩无效队",
     "organization": "山东管理学院",
     "official": 1,
@@ -1088,7 +1088,7 @@
     "girl": false
   },
   {
-    "team_id": "170",
+    "id": "170",
     "name": "按f取消对手成绩",
     "organization": "山东建筑大学",
     "official": 1,
@@ -1096,7 +1096,7 @@
     "girl": false
   },
   {
-    "team_id": "171",
+    "id": "171",
     "name": "小学数学",
     "organization": "山东建筑大学",
     "official": 1,
@@ -1104,7 +1104,7 @@
     "girl": false
   },
   {
-    "team_id": "172",
+    "id": "172",
     "name": "山建天下第一",
     "organization": "山东建筑大学",
     "official": 1,
@@ -1112,7 +1112,7 @@
     "girl": false
   },
   {
-    "team_id": "173",
+    "id": "173",
     "name": "脑容量有限",
     "organization": "山东建筑大学",
     "official": 1,
@@ -1120,7 +1120,7 @@
     "girl": false
   },
   {
-    "team_id": "174",
+    "id": "174",
     "name": "窗边明夜",
     "organization": "山东建筑大学",
     "official": 1,
@@ -1128,7 +1128,7 @@
     "girl": false
   },
   {
-    "team_id": "175",
+    "id": "175",
     "name": "打完去耍，一起不？",
     "organization": "山东建筑大学",
     "official": 1,
@@ -1136,7 +1136,7 @@
     "girl": false
   },
   {
-    "team_id": "176",
+    "id": "176",
     "name": "无畏号",
     "organization": "山东科技大学",
     "official": 1,
@@ -1144,7 +1144,7 @@
     "girl": false
   },
   {
-    "team_id": "177",
+    "id": "177",
     "name": "奋进号",
     "organization": "山东科技大学",
     "official": 1,
@@ -1152,7 +1152,7 @@
     "girl": false
   },
   {
-    "team_id": "178",
+    "id": "178",
     "name": "银河号",
     "organization": "山东科技大学",
     "official": 1,
@@ -1160,7 +1160,7 @@
     "girl": false
   },
   {
-    "team_id": "179",
+    "id": "179",
     "name": "奥德赛号",
     "organization": "山东科技大学",
     "official": 1,
@@ -1168,7 +1168,7 @@
     "girl": false
   },
   {
-    "team_id": "180",
+    "id": "180",
     "name": "亚特兰蒂斯号",
     "organization": "山东科技大学",
     "official": 1,
@@ -1176,7 +1176,7 @@
     "girl": false
   },
   {
-    "team_id": "181",
+    "id": "181",
     "name": "布拉顿号",
     "organization": "山东科技大学",
     "official": 1,
@@ -1184,7 +1184,7 @@
     "girl": false
   },
   {
-    "team_id": "183",
+    "id": "183",
     "name": "鹦鹉螺号",
     "organization": "山东科技大学",
     "official": 1,
@@ -1192,7 +1192,7 @@
     "girl": false
   },
   {
-    "team_id": "184",
+    "id": "184",
     "name": "埃克塞特号",
     "organization": "山东科技大学",
     "official": 1,
@@ -1200,7 +1200,7 @@
     "girl": false
   },
   {
-    "team_id": "185",
+    "id": "185",
     "name": "阿贾克斯号",
     "organization": "山东科技大学",
     "official": 1,
@@ -1208,7 +1208,7 @@
     "girl": false
   },
   {
-    "team_id": "186",
+    "id": "186",
     "name": "泉韵",
     "organization": "山东科技大学（济南校区）",
     "official": 1,
@@ -1216,7 +1216,7 @@
     "girl": false
   },
   {
-    "team_id": "187",
+    "id": "187",
     "name": "Sdust-Aff-猫猫们",
     "organization": "山东科技大学（泰安校区）",
     "official": 1,
@@ -1224,7 +1224,7 @@
     "girl": false
   },
   {
-    "team_id": "188",
+    "id": "188",
     "name": "Sdust-Aff-兔子们",
     "organization": "山东科技大学（泰安校区）",
     "official": 1,
@@ -1232,7 +1232,7 @@
     "girl": false
   },
   {
-    "team_id": "189",
+    "id": "189",
     "name": "Sdust-Aff-小鸡们",
     "organization": "山东科技大学（泰安校区）",
     "official": 1,
@@ -1240,7 +1240,7 @@
     "girl": false
   },
   {
-    "team_id": "190",
+    "id": "190",
     "name": "Sdust-Aff-鸭子们",
     "organization": "山东科技大学（泰安校区）",
     "official": 1,
@@ -1248,7 +1248,7 @@
     "girl": false
   },
   {
-    "team_id": "191",
+    "id": "191",
     "name": "山里四队(重生之我是幸运儿)",
     "organization": "山东理工大学",
     "official": 1,
@@ -1256,7 +1256,7 @@
     "girl": false
   },
   {
-    "team_id": "192",
+    "id": "192",
     "name": "山理五队(涡轮增鸭)",
     "organization": "山东理工大学",
     "official": 1,
@@ -1264,7 +1264,7 @@
     "girl": false
   },
   {
-    "team_id": "193",
+    "id": "193",
     "name": "山里七队(感觉就很队)",
     "organization": "山东理工大学",
     "official": 1,
@@ -1272,7 +1272,7 @@
     "girl": false
   },
   {
-    "team_id": "194",
+    "id": "194",
     "name": "山里三队(挖什么金矿)",
     "organization": "山东理工大学",
     "official": 1,
@@ -1280,7 +1280,7 @@
     "girl": false
   },
   {
-    "team_id": "195",
+    "id": "195",
     "name": "(山里2队)给队友找对象",
     "organization": "山东理工大学",
     "official": 1,
@@ -1288,7 +1288,7 @@
     "girl": false
   },
   {
-    "team_id": "198",
+    "id": "198",
     "name": "山里八队（嘿嘿嘿嘿嘿嘿嘿）",
     "organization": "山东理工大学",
     "official": 1,
@@ -1296,7 +1296,7 @@
     "girl": false
   },
   {
-    "team_id": "199",
+    "id": "199",
     "name": "山理6队（清纯白毛萝莉）",
     "organization": "山东理工大学",
     "official": 1,
@@ -1304,7 +1304,7 @@
     "girl": false
   },
   {
-    "team_id": "200",
+    "id": "200",
     "name": "山里九队(俺也一样)",
     "organization": "山东理工大学",
     "official": 1,
@@ -1312,7 +1312,7 @@
     "girl": false
   },
   {
-    "team_id": "201",
+    "id": "201",
     "name": "山里一队(队友打星穹铁道忘了取队名)",
     "organization": "山东理工大学",
     "official": 1,
@@ -1320,7 +1320,7 @@
     "girl": false
   },
   {
-    "team_id": "202",
+    "id": "202",
     "name": "山里十队（不能再WA了）",
     "organization": "山东理工大学",
     "official": 1,
@@ -1328,7 +1328,7 @@
     "girl": false
   },
   {
-    "team_id": "203",
+    "id": "203",
     "name": "羊村护卫队",
     "organization": "山东农业大学",
     "official": 1,
@@ -1336,7 +1336,7 @@
     "girl": false
   },
   {
-    "team_id": "204",
+    "id": "204",
     "name": "模拟只会猜题意，贪心只能过样例",
     "organization": "山东女子学院",
     "official": 1,
@@ -1344,7 +1344,7 @@
     "girl": false
   },
   {
-    "team_id": "205",
+    "id": "205",
     "name": "别人ac我们wa",
     "organization": "山东女子学院",
     "official": 1,
@@ -1352,7 +1352,7 @@
     "girl": false
   },
   {
-    "team_id": "206",
+    "id": "206",
     "name": "哆啦A梦的魔法口袋",
     "organization": "山东女子学院",
     "official": 1,
@@ -1360,7 +1360,7 @@
     "girl": false
   },
   {
-    "team_id": "207",
+    "id": "207",
     "name": "如果给我个全ac的机会",
     "organization": "山东女子学院",
     "official": 1,
@@ -1368,7 +1368,7 @@
     "girl": false
   },
   {
-    "team_id": "208",
+    "id": "208",
     "name": "一个人哭真爱无敌",
     "organization": "山东女子学院",
     "official": 1,
@@ -1376,7 +1376,7 @@
     "girl": false
   },
   {
-    "team_id": "209",
+    "id": "209",
     "name": "我永远喜欢爱莉希雅",
     "organization": "山东女子学院",
     "official": 1,
@@ -1384,7 +1384,7 @@
     "girl": false
   },
   {
-    "team_id": "210",
+    "id": "210",
     "name": "破晓",
     "organization": "山东女子学院",
     "official": 1,
@@ -1392,7 +1392,7 @@
     "girl": false
   },
   {
-    "team_id": "211",
+    "id": "211",
     "name": "代码通过",
     "organization": "山东青年政治学院",
     "official": 1,
@@ -1400,7 +1400,7 @@
     "girl": false
   },
   {
-    "team_id": "226",
+    "id": "226",
     "name": "你说什么就是什么",
     "organization": "山东师范大学",
     "official": 1,
@@ -1408,7 +1408,7 @@
     "girl": false
   },
   {
-    "team_id": "227",
+    "id": "227",
     "name": "二原组",
     "organization": "山东师范大学",
     "official": 1,
@@ -1416,7 +1416,7 @@
     "girl": false
   },
   {
-    "team_id": "228",
+    "id": "228",
     "name": "数组越界",
     "organization": "山东师范大学",
     "official": 1,
@@ -1424,7 +1424,7 @@
     "girl": false
   },
   {
-    "team_id": "229",
+    "id": "229",
     "name": "不对",
     "organization": "山东师范大学",
     "official": 1,
@@ -1432,7 +1432,7 @@
     "girl": false
   },
   {
-    "team_id": "230",
+    "id": "230",
     "name": "佘颖欣绯闻男友",
     "organization": "山东师范大学",
     "official": 1,
@@ -1440,7 +1440,7 @@
     "girl": false
   },
   {
-    "team_id": "231",
+    "id": "231",
     "name": "AC只因你泰酷辣",
     "organization": "山东师范大学",
     "official": 1,
@@ -1448,7 +1448,7 @@
     "girl": false
   },
   {
-    "team_id": "232",
+    "id": "232",
     "name": "重生之我是小镇做题家",
     "organization": "山东师范大学",
     "official": 1,
@@ -1456,7 +1456,7 @@
     "girl": false
   },
   {
-    "team_id": "233",
+    "id": "233",
     "name": "随便起个名字吧",
     "organization": "山东师范大学",
     "official": 1,
@@ -1464,7 +1464,7 @@
     "girl": false
   },
   {
-    "team_id": "237",
+    "id": "237",
     "name": "山中月水中石",
     "organization": "山东石油化工学院",
     "official": 1,
@@ -1472,7 +1472,7 @@
     "girl": false
   },
   {
-    "team_id": "238",
+    "id": "238",
     "name": "欲疑丁真，鉴定为悟",
     "organization": "山东石油化工学院",
     "official": 1,
@@ -1480,7 +1480,7 @@
     "girl": false
   },
   {
-    "team_id": "239",
+    "id": "239",
     "name": "火之意志继承者",
     "organization": "山东石油化工学院",
     "official": 1,
@@ -1488,7 +1488,7 @@
     "girl": false
   },
   {
-    "team_id": "240",
+    "id": "240",
     "name": "我不与植物抢空气",
     "organization": "山东石油化工学院",
     "official": 1,
@@ -1496,7 +1496,7 @@
     "girl": false
   },
   {
-    "team_id": "241",
+    "id": "241",
     "name": "开路者喵",
     "organization": "山东石油化工学院",
     "official": 1,
@@ -1504,7 +1504,7 @@
     "girl": false
   },
   {
-    "team_id": "243",
+    "id": "243",
     "name": "知名不具",
     "organization": "山东石油化工学院",
     "official": 1,
@@ -1512,7 +1512,7 @@
     "girl": false
   },
   {
-    "team_id": "244",
+    "id": "244",
     "name": "打完ACM回来陪陪我好吗",
     "organization": "山东协和学院",
     "official": 1,
@@ -1520,7 +1520,7 @@
     "girl": false
   },
   {
-    "team_id": "245",
+    "id": "245",
     "name": "ac树下ac果",
     "organization": "山东协和学院",
     "official": 1,
@@ -1528,7 +1528,7 @@
     "girl": false
   },
   {
-    "team_id": "246",
+    "id": "246",
     "name": "给你寄月亮",
     "organization": "山东中医药大学",
     "official": 1,
@@ -1536,7 +1536,7 @@
     "girl": false
   },
   {
-    "team_id": "247",
+    "id": "247",
     "name": "向上向上走",
     "organization": "山东中医药大学",
     "official": 1,
@@ -1544,7 +1544,7 @@
     "girl": false
   },
   {
-    "team_id": "248",
+    "id": "248",
     "name": "我们全队",
     "organization": "山东中医药大学",
     "official": 1,
@@ -1552,7 +1552,7 @@
     "girl": false
   },
   {
-    "team_id": "249",
+    "id": "249",
     "name": "三小只首战拿牌",
     "organization": "山东中医药大学",
     "official": 1,
@@ -1560,7 +1560,7 @@
     "girl": false
   },
   {
-    "team_id": "250",
+    "id": "250",
     "name": "鲲鹏",
     "organization": "山东中医药大学",
     "official": 1,
@@ -1568,7 +1568,7 @@
     "girl": false
   },
   {
-    "team_id": "251",
+    "id": "251",
     "name": "菜鸟驿站",
     "organization": "山东中医药大学国际医学科学中心校区",
     "official": 1,
@@ -1576,7 +1576,7 @@
     "girl": false
   },
   {
-    "team_id": "252",
+    "id": "252",
     "name": "来旅游的龙虎豹",
     "organization": "潍坊学院",
     "official": 1,
@@ -1584,7 +1584,7 @@
     "girl": false
   },
   {
-    "team_id": "253",
+    "id": "253",
     "name": "吃西瓜要吐西瓜皮队",
     "organization": "潍坊学院",
     "official": 1,
@@ -1592,7 +1592,7 @@
     "girl": false
   },
   {
-    "team_id": "254",
+    "id": "254",
     "name": "孙小川bot_1024号自动提交机器人",
     "organization": "潍坊学院",
     "official": 1,
@@ -1600,7 +1600,7 @@
     "girl": false
   },
   {
-    "team_id": "255",
+    "id": "255",
     "name": "星际战队",
     "organization": "潍坊学院",
     "official": 1,
@@ -1608,7 +1608,7 @@
     "girl": false
   },
   {
-    "team_id": "256",
+    "id": "256",
     "name": "逸一时误一世",
     "organization": "潍坊学院",
     "official": 1,
@@ -1616,7 +1616,7 @@
     "girl": false
   },
   {
-    "team_id": "257",
+    "id": "257",
     "name": "双倍罚时给楼下",
     "organization": "潍坊学院",
     "official": 1,
@@ -1624,7 +1624,7 @@
     "girl": false
   },
   {
-    "team_id": "258",
+    "id": "258",
     "name": "有人想去山理工",
     "organization": "潍坊学院",
     "official": 1,
@@ -1632,7 +1632,7 @@
     "girl": false
   },
   {
-    "team_id": "259",
+    "id": "259",
     "name": "在无何有之乡提瓦特分乡玩osu",
     "organization": "烟台大学",
     "official": 1,
@@ -1640,7 +1640,7 @@
     "girl": false
   },
   {
-    "team_id": "260",
+    "id": "260",
     "name": "嘉然我做的不对",
     "organization": "烟台大学",
     "official": 1,
@@ -1648,7 +1648,7 @@
     "girl": false
   },
   {
-    "team_id": "261",
+    "id": "261",
     "name": "启示录",
     "organization": "烟台大学",
     "official": 1,
@@ -1656,7 +1656,7 @@
     "girl": false
   },
   {
-    "team_id": "263",
+    "id": "263",
     "name": "春眠不觉晓",
     "organization": "烟台大学",
     "official": 1,
@@ -1664,7 +1664,7 @@
     "girl": false
   },
   {
-    "team_id": "264",
+    "id": "264",
     "name": "这个队名我不会念",
     "organization": "烟台大学",
     "official": 1,
@@ -1672,7 +1672,7 @@
     "girl": false
   },
   {
-    "team_id": "265",
+    "id": "265",
     "name": "啊对对队",
     "organization": "烟台大学",
     "official": 1,
@@ -1680,7 +1680,7 @@
     "girl": false
   },
   {
-    "team_id": "266",
+    "id": "266",
     "name": "你也不想ICPC连个铜都没有吧嘿嘿嘿",
     "organization": "烟台大学",
     "official": 1,
@@ -1688,7 +1688,7 @@
     "girl": false
   },
   {
-    "team_id": "267",
+    "id": "267",
     "name": "假如我一发就WA，阁下该如何应队",
     "organization": "烟台大学",
     "official": 1,
@@ -1696,7 +1696,7 @@
     "girl": false
   },
   {
-    "team_id": "268",
+    "id": "268",
     "name": "We Rock!",
     "organization": "烟台科技学院",
     "official": 1,
@@ -1704,7 +1704,7 @@
     "girl": false
   },
   {
-    "team_id": "269",
+    "id": "269",
     "name": "AChineseMan",
     "organization": "烟台理工学院",
     "official": 1,
@@ -1712,7 +1712,7 @@
     "girl": false
   },
   {
-    "team_id": "270",
+    "id": "270",
     "name": "BRW",
     "organization": "烟台理工学院",
     "official": 1,
@@ -1720,7 +1720,7 @@
     "girl": false
   },
   {
-    "team_id": "271",
+    "id": "271",
     "name": "暴搜队",
     "organization": "烟台南山学院",
     "official": 1,
@@ -1728,7 +1728,7 @@
     "girl": false
   },
   {
-    "team_id": "272",
+    "id": "272",
     "name": "我推的wa对",
     "organization": "中国海洋大学",
     "official": 1,
@@ -1736,7 +1736,7 @@
     "girl": false
   },
   {
-    "team_id": "273",
+    "id": "273",
     "name": "树上的鸟儿成双对",
     "organization": "中国海洋大学",
     "official": 1,
@@ -1744,7 +1744,7 @@
     "girl": false
   },
   {
-    "team_id": "274",
+    "id": "274",
     "name": "外卖骑手战鹰",
     "organization": "中国海洋大学",
     "official": 1,
@@ -1752,7 +1752,7 @@
     "girl": false
   },
   {
-    "team_id": "275",
+    "id": "275",
     "name": "超频点击者",
     "organization": "中国海洋大学",
     "official": 1,
@@ -1760,7 +1760,7 @@
     "girl": false
   },
   {
-    "team_id": "276",
+    "id": "276",
     "name": "黑夜犬人ProMaxPlusUltra",
     "organization": "中国海洋大学",
     "official": 1,
@@ -1768,7 +1768,7 @@
     "girl": false
   },
   {
-    "team_id": "277",
+    "id": "277",
     "name": "我们仍未知道那天WA的原因",
     "organization": "中国海洋大学",
     "official": 1,
@@ -1776,7 +1776,7 @@
     "girl": false
   },
   {
-    "team_id": "278",
+    "id": "278",
     "name": "爹带我省赛上大分",
     "organization": "中国海洋大学",
     "official": 1,
@@ -1784,7 +1784,7 @@
     "girl": false
   },
   {
-    "team_id": "17",
+    "id": "17",
     "name": "飞鸟不入故梦",
     "organization": "华侨大学",
     "official": false,
@@ -1792,7 +1792,7 @@
     "girl": false
   },
   {
-    "team_id": "20",
+    "id": "20",
     "name": "一轮明月笑嘻嘻",
     "organization": "济南大学",
     "official": false,
@@ -1800,7 +1800,7 @@
     "girl": false
   },
   {
-    "team_id": "21",
+    "id": "21",
     "name": "签到题在哪",
     "organization": "济南大学",
     "official": false,
@@ -1808,7 +1808,7 @@
     "girl": false
   },
   {
-    "team_id": "45",
+    "id": "45",
     "name": "星之希望",
     "organization": "临沂商城实验学校",
     "official": false,
@@ -1816,7 +1816,7 @@
     "girl": false
   },
   {
-    "team_id": "65",
+    "id": "65",
     "name": "你知道我想要说什么",
     "organization": "青岛大学",
     "official": false,
@@ -1824,7 +1824,7 @@
     "girl": false
   },
   {
-    "team_id": "72",
+    "id": "72",
     "name": "无敌三人组",
     "organization": "青岛大学",
     "official": false,
@@ -1832,7 +1832,7 @@
     "girl": false
   },
   {
-    "team_id": "73",
+    "id": "73",
     "name": "牛奶布丁队",
     "organization": "青岛大学",
     "official": false,
@@ -1840,7 +1840,7 @@
     "girl": false
   },
   {
-    "team_id": "75",
+    "id": "75",
     "name": "看看你的",
     "organization": "青岛大学",
     "official": false,
@@ -1848,7 +1848,7 @@
     "girl": false
   },
   {
-    "team_id": "77",
+    "id": "77",
     "name": "IPv7队",
     "organization": "青岛大学",
     "official": false,
@@ -1856,7 +1856,7 @@
     "girl": false
   },
   {
-    "team_id": "81",
+    "id": "81",
     "name": "阿克曼猫树",
     "organization": "青岛第三十九中学",
     "official": false,
@@ -1864,7 +1864,7 @@
     "girl": false
   },
   {
-    "team_id": "105",
+    "id": "105",
     "name": "AFOer",
     "organization": "青岛西海岸初级实验中学",
     "official": false,
@@ -1872,7 +1872,7 @@
     "girl": false
   },
   {
-    "team_id": "115",
+    "id": "115",
     "name": "暴力枚举队",
     "organization": "山东财经大学",
     "official": false,
@@ -1880,7 +1880,7 @@
     "girl": false
   },
   {
-    "team_id": "118",
+    "id": "118",
     "name": "鹏程万里",
     "organization": "山东财经大学",
     "official": false,
@@ -1888,7 +1888,7 @@
     "girl": false
   },
   {
-    "team_id": "121",
+    "id": "121",
     "name": "腻哥说得对",
     "organization": "山东财经大学",
     "official": false,
@@ -1896,7 +1896,7 @@
     "girl": false
   },
   {
-    "team_id": "127",
+    "id": "127",
     "name": "追逐当下队",
     "organization": "山东财经大学",
     "official": false,
@@ -1904,7 +1904,7 @@
     "girl": false
   },
   {
-    "team_id": "130",
+    "id": "130",
     "name": "我不是卷王吧",
     "organization": "山东财经大学",
     "official": false,
@@ -1912,7 +1912,7 @@
     "girl": false
   },
   {
-    "team_id": "139",
+    "id": "139",
     "name": "来打星凑热闹的蒟蒻队",
     "organization": "山东大学",
     "official": false,
@@ -1920,7 +1920,7 @@
     "girl": false
   },
   {
-    "team_id": "140",
+    "id": "140",
     "name": "超级飞侠",
     "organization": "山东大学",
     "official": false,
@@ -1928,7 +1928,7 @@
     "girl": false
   },
   {
-    "team_id": "142",
+    "id": "142",
     "name": "队名真是抽象啊",
     "organization": "山东大学",
     "official": false,
@@ -1936,7 +1936,7 @@
     "girl": false
   },
   {
-    "team_id": "197",
+    "id": "197",
     "name": "山里11队（草深无处不鸣蛙）",
     "organization": "山东理工大学",
     "official": false,
@@ -1944,7 +1944,7 @@
     "girl": false
   },
   {
-    "team_id": "212",
+    "id": "212",
     "name": "啊对对队",
     "organization": "山东省胶州市第一中学",
     "official": false,
@@ -1952,7 +1952,7 @@
     "girl": false
   },
   {
-    "team_id": "213",
+    "id": "213",
     "name": "你说对就队",
     "organization": "山东省胶州市第一中学",
     "official": false,
@@ -1960,7 +1960,7 @@
     "girl": false
   },
   {
-    "team_id": "214",
+    "id": "214",
     "name": "临沂四中代表队",
     "organization": "山东省临沂第四中学",
     "official": false,
@@ -1968,7 +1968,7 @@
     "girl": false
   },
   {
-    "team_id": "215",
+    "id": "215",
     "name": "WA之勇者成名录队",
     "organization": "山东省临沂第一中学",
     "official": false,
@@ -1976,7 +1976,7 @@
     "girl": false
   },
   {
-    "team_id": "216",
+    "id": "216",
     "name": "王者之梦",
     "organization": "山东省临沂第一中学",
     "official": false,
@@ -1984,7 +1984,7 @@
     "girl": false
   },
   {
-    "team_id": "217",
+    "id": "217",
     "name": "旗王之星",
     "organization": "山东省临沂第一中学",
     "official": false,
@@ -1992,7 +1992,7 @@
     "girl": false
   },
   {
-    "team_id": "218",
+    "id": "218",
     "name": "哼哼哼啊啊啊啊啊啊啊啊啊",
     "organization": "山东省平邑第一中学",
     "official": false,
@@ -2000,7 +2000,7 @@
     "girl": false
   },
   {
-    "team_id": "219",
+    "id": "219",
     "name": "无内鬼，来点气球",
     "organization": "山东省平邑第一中学",
     "official": false,
@@ -2008,7 +2008,7 @@
     "girl": false
   },
   {
-    "team_id": "220",
+    "id": "220",
     "name": "钻石剑",
     "organization": "山东省平邑第一中学",
     "official": false,
@@ -2016,7 +2016,7 @@
     "girl": false
   },
   {
-    "team_id": "221",
+    "id": "221",
     "name": "进击的雪豹",
     "organization": "山东省平邑第一中学",
     "official": false,
@@ -2024,7 +2024,7 @@
     "girl": false
   },
   {
-    "team_id": "222",
+    "id": "222",
     "name": "暴力、骗分与乱打",
     "organization": "山东省青岛第二中学",
     "official": false,
@@ -2032,7 +2032,7 @@
     "girl": false
   },
   {
-    "team_id": "223",
+    "id": "223",
     "name": "MLE超级婚戒",
     "organization": "山东省青岛第二中学",
     "official": false,
@@ -2040,7 +2040,7 @@
     "girl": false
   },
   {
-    "team_id": "224",
+    "id": "224",
     "name": "算法竞赛退役指南",
     "organization": "山东省实验中学",
     "official": false,
@@ -2048,7 +2048,7 @@
     "girl": false
   },
   {
-    "team_id": "225",
+    "id": "225",
     "name": "坏耶",
     "organization": "山东省烟台第二中学",
     "official": false,
@@ -2056,7 +2056,7 @@
     "girl": false
   },
   {
-    "team_id": "234",
+    "id": "234",
     "name": "前兔无量",
     "organization": "山东师范大学第二附属中学",
     "official": false,
@@ -2064,7 +2064,7 @@
     "girl": false
   },
   {
-    "team_id": "235",
+    "id": "235",
     "name": "大伊万",
     "organization": "山东师范大学附属中学",
     "official": false,
@@ -2072,7 +2072,7 @@
     "girl": false
   },
   {
-    "team_id": "279",
+    "id": "279",
     "name": "淄博烧烤",
     "organization": "淄川区实验小学",
     "official": false,
@@ -2080,7 +2080,7 @@
     "girl": false
   },
   {
-    "team_id": "33",
+    "id": "33",
     "name": "气泡",
     "organization": "聊城大学",
     "official": 1,
@@ -2088,7 +2088,7 @@
     "girl": 1
   },
   {
-    "team_id": "71",
+    "id": "71",
     "name": "C语言苦修会",
     "organization": "青岛大学",
     "official": 1,
@@ -2096,7 +2096,7 @@
     "girl": 1
   },
   {
-    "team_id": "85",
+    "id": "85",
     "name": "我为西瓜扛大旗",
     "organization": "青岛科技大学",
     "official": 1,
@@ -2104,7 +2104,7 @@
     "girl": 1
   },
   {
-    "team_id": "87",
+    "id": "87",
     "name": "转生成为一米八的山东大汉只吃青食饼干",
     "organization": "青岛科技大学",
     "official": 1,
@@ -2112,7 +2112,7 @@
     "girl": 1
   },
   {
-    "team_id": "88",
+    "id": "88",
     "name": "一顿八瓶",
     "organization": "青岛科技大学",
     "official": 1,
@@ -2120,7 +2120,7 @@
     "girl": 1
   },
   {
-    "team_id": "111",
+    "id": "111",
     "name": "地球没有猫猫就转不了",
     "organization": "曲阜师范大学",
     "official": 1,
@@ -2128,7 +2128,7 @@
     "girl": 1
   },
   {
-    "team_id": "114",
+    "id": "114",
     "name": "啊对对队",
     "organization": "山东财经大学",
     "official": 1,
@@ -2136,7 +2136,7 @@
     "girl": 1
   },
   {
-    "team_id": "119",
+    "id": "119",
     "name": "狗不理包子",
     "organization": "山东财经大学",
     "official": 1,
@@ -2144,7 +2144,7 @@
     "girl": 1
   },
   {
-    "team_id": "123",
+    "id": "123",
     "name": "从零到一对",
     "organization": "山东财经大学",
     "official": 1,
@@ -2152,7 +2152,7 @@
     "girl": 1
   },
   {
-    "team_id": "137",
+    "id": "137",
     "name": "能不能让我全队",
     "organization": "山东大学",
     "official": 1,
@@ -2160,7 +2160,7 @@
     "girl": 1
   },
   {
-    "team_id": "158",
+    "id": "158",
     "name": "土豆的丝儿和块儿",
     "organization": "山东工商学院",
     "official": 1,
@@ -2168,7 +2168,7 @@
     "girl": 1
   },
   {
-    "team_id": "160",
+    "id": "160",
     "name": "明天就去看live",
     "organization": "山东工商学院",
     "official": 1,
@@ -2176,7 +2176,7 @@
     "girl": 1
   },
   {
-    "team_id": "182",
+    "id": "182",
     "name": "冲绳号",
     "organization": "山东科技大学",
     "official": 1,
@@ -2184,7 +2184,7 @@
     "girl": 1
   },
   {
-    "team_id": "196",
+    "id": "196",
     "name": "山里女队(五亿个小铃铛)",
     "organization": "山东理工大学",
     "official": 1,
@@ -2192,7 +2192,7 @@
     "girl": 1
   },
   {
-    "team_id": "236",
+    "id": "236",
     "name": "301的半壁江山",
     "organization": "山东石油化工学院",
     "official": 1,
@@ -2200,7 +2200,7 @@
     "girl": 1
   },
   {
-    "team_id": "242",
+    "id": "242",
     "name": "少年先疯队",
     "organization": "山东石油化工学院",
     "official": 1,
@@ -2208,7 +2208,7 @@
     "girl": 1
   },
   {
-    "team_id": "262",
+    "id": "262",
     "name": "没有队名就是最好的队名",
     "organization": "烟台大学",
     "official": 1,

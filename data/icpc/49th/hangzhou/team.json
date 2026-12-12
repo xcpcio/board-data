@@ -1,6 +1,6 @@
 [
   {
-    "team_id": "C01",
+    "id": "C01",
     "name": "庄周梦韩",
     "organization": "西安理工大学",
     "members": [
@@ -15,7 +15,7 @@
     "icpc_id": "1006256"
   },
   {
-    "team_id": "A71",
+    "id": "A71",
     "name": "NJIT_13队_被封了七十六个账号",
     "organization": "南京工程学院",
     "members": [
@@ -30,7 +30,7 @@
     "icpc_id": "1014275"
   },
   {
-    "team_id": "A72",
+    "id": "A72",
     "name": "不祈者",
     "organization": "沈阳理工大学",
     "members": [
@@ -44,7 +44,7 @@
     ]
   },
   {
-    "team_id": "A73",
+    "id": "A73",
     "name": "栀晓",
     "organization": "湖南师范大学",
     "members": [
@@ -58,7 +58,7 @@
     ]
   },
   {
-    "team_id": "A74",
+    "id": "A74",
     "name": "未铭记何谈淡忘",
     "organization": "西安交通大学",
     "members": [
@@ -73,7 +73,7 @@
     "icpc_id": "1005662"
   },
   {
-    "team_id": "A75",
+    "id": "A75",
     "name": "海底小纵队",
     "organization": "东北师范大学",
     "members": [
@@ -88,7 +88,7 @@
     "icpc_id": "1014129"
   },
   {
-    "team_id": "A76",
+    "id": "A76",
     "name": "别闹了老婆，咱们回家吧",
     "organization": "曲阜师范大学",
     "members": [
@@ -103,7 +103,7 @@
     "icpc_id": "1017066"
   },
   {
-    "team_id": "A77",
+    "id": "A77",
     "name": "悬笔一绝",
     "organization": "南阳师范学院",
     "members": [
@@ -118,7 +118,7 @@
     "icpc_id": "1016216"
   },
   {
-    "team_id": "A81",
+    "id": "A81",
     "name": "我从来不觉得打ICPC开心过",
     "organization": "南昌大学",
     "members": [
@@ -133,7 +133,7 @@
     "icpc_id": "1019447"
   },
   {
-    "team_id": "A82",
+    "id": "A82",
     "name": "空花阳焰",
     "organization": "浙江工商大学",
     "members": [
@@ -148,7 +148,7 @@
     "icpc_id": "1012533"
   },
   {
-    "team_id": "A83",
+    "id": "A83",
     "name": "河东食堂转生队",
     "organization": "华东师范大学",
     "members": [
@@ -162,7 +162,7 @@
     ]
   },
   {
-    "team_id": "A84",
+    "id": "A84",
     "name": "倒头就睡",
     "organization": "浙大宁波理工学院",
     "members": [
@@ -177,7 +177,7 @@
     "icpc_id": "1011760"
   },
   {
-    "team_id": "A85",
+    "id": "A85",
     "name": "学军信友队1队",
     "organization": "杭州学军中学",
     "members": [
@@ -191,7 +191,7 @@
     ]
   },
   {
-    "team_id": "A86",
+    "id": "A86",
     "name": "粥畜除三害",
     "organization": "南开大学",
     "members": [
@@ -206,7 +206,7 @@
     "icpc_id": "1006666"
   },
   {
-    "team_id": "A87",
+    "id": "A87",
     "name": "XCPC第一道难题是买机票",
     "organization": "北京理工大学珠海学院",
     "members": [
@@ -220,7 +220,7 @@
     ]
   },
   {
-    "team_id": "A91",
+    "id": "A91",
     "name": "秘封俱乐部",
     "organization": "武汉大学",
     "members": [
@@ -235,7 +235,7 @@
     "icpc_id": "1008277"
   },
   {
-    "team_id": "A92",
+    "id": "A92",
     "name": "Wrong_answer_on_test_1",
     "organization": "江西师范大学",
     "members": [
@@ -250,7 +250,7 @@
     "icpc_id": "1009151"
   },
   {
-    "team_id": "A93",
+    "id": "A93",
     "name": "杭电5队",
     "organization": "杭州电子科技大学",
     "members": [
@@ -265,7 +265,7 @@
     "icpc_id": "1007660"
   },
   {
-    "team_id": "A94",
+    "id": "A94",
     "name": "求你让我过一道",
     "organization": "上海大学",
     "members": [
@@ -280,7 +280,7 @@
     "icpc_id": "1010453"
   },
   {
-    "team_id": "A95",
+    "id": "A95",
     "name": "风灵玉秀",
     "organization": "哈尔滨工业大学",
     "members": [
@@ -295,7 +295,7 @@
     "icpc_id": "1008542"
   },
   {
-    "team_id": "A96",
+    "id": "A96",
     "name": "蓝图测绘分队",
     "organization": "绍兴文理学院元培学院",
     "members": [
@@ -310,7 +310,7 @@
     "icpc_id": "1019189"
   },
   {
-    "team_id": "A97",
+    "id": "A97",
     "name": "UESTC_EndlessEmbrace",
     "organization": "电子科技大学",
     "members": [
@@ -325,7 +325,7 @@
     "icpc_id": "1009209"
   },
   {
-    "team_id": "D01",
+    "id": "D01",
     "name": "电子界探寻者",
     "organization": "中南大学",
     "members": [
@@ -340,7 +340,7 @@
     "icpc_id": "1011363"
   },
   {
-    "team_id": "D02",
+    "id": "D02",
     "name": "#define 铁 金",
     "organization": "重庆交通大学",
     "members": [
@@ -355,7 +355,7 @@
     "icpc_id": "1014063"
   },
   {
-    "team_id": "D03",
+    "id": "D03",
     "name": "好好想想",
     "organization": "北京邮电大学",
     "members": [
@@ -370,7 +370,7 @@
     "icpc_id": "1009181"
   },
   {
-    "team_id": "D04",
+    "id": "D04",
     "name": "存在证明的自动机械",
     "organization": "北京理工大学",
     "members": [
@@ -385,7 +385,7 @@
     "icpc_id": "1016346"
   },
   {
-    "team_id": "D05",
+    "id": "D05",
     "name": "#N/A",
     "organization": "西北工业大学",
     "members": [
@@ -400,7 +400,7 @@
     "icpc_id": "1015337"
   },
   {
-    "team_id": "D06",
+    "id": "D06",
     "name": "锐刻没有电",
     "organization": "天津大学",
     "members": [
@@ -415,7 +415,7 @@
     "icpc_id": "1011352"
   },
   {
-    "team_id": "D07",
+    "id": "D07",
     "name": "浑水摸奖",
     "organization": "中国科学技术大学",
     "members": [
@@ -430,7 +430,7 @@
     "icpc_id": "1007490"
   },
   {
-    "team_id": "D11",
+    "id": "D11",
     "name": "难开题开题难",
     "organization": "南开大学",
     "members": [
@@ -445,7 +445,7 @@
     "icpc_id": "1007041"
   },
   {
-    "team_id": "D12",
+    "id": "D12",
     "name": "青春ac少年不会遇到wa学姐",
     "organization": "湖州师范学院",
     "members": [
@@ -460,7 +460,7 @@
     "icpc_id": "1020224"
   },
   {
-    "team_id": "D13",
+    "id": "D13",
     "name": "做博丽灵梦，谈古明地恋",
     "organization": "浙江工业大学之江学院",
     "members": [
@@ -475,7 +475,7 @@
     "icpc_id": "1020297"
   },
   {
-    "team_id": "D14",
+    "id": "D14",
     "name": "永昼2.0",
     "organization": "浙江农林大学暨阳学院",
     "members": [
@@ -489,7 +489,7 @@
     ]
   },
   {
-    "team_id": "D15",
+    "id": "D15",
     "name": "循序渐WA",
     "organization": "南京航空航天大学",
     "members": [
@@ -504,7 +504,7 @@
     "icpc_id": "1010890"
   },
   {
-    "team_id": "D16",
+    "id": "D16",
     "name": "五小时战神",
     "organization": "湖南文理学院",
     "members": [
@@ -519,7 +519,7 @@
     "icpc_id": "1004621"
   },
   {
-    "team_id": "D17",
+    "id": "D17",
     "name": "六尺之下",
     "organization": "浙江广厦建设职业技术大学",
     "members": [
@@ -534,7 +534,7 @@
     "icpc_id": "1023637"
   },
   {
-    "team_id": "D21",
+    "id": "D21",
     "name": "字节无虞",
     "organization": "中国人民大学",
     "members": [
@@ -549,7 +549,7 @@
     "icpc_id": "1010701"
   },
   {
-    "team_id": "D22",
+    "id": "D22",
     "name": "一人写，两人睡",
     "organization": "天津理工大学",
     "members": [
@@ -564,7 +564,7 @@
     "icpc_id": "1009144"
   },
   {
-    "team_id": "D23",
+    "id": "D23",
     "name": "CF灰名也有打铁梦",
     "organization": "南京信息工程大学",
     "members": [
@@ -579,7 +579,7 @@
     "icpc_id": "1006290"
   },
   {
-    "team_id": "D24",
+    "id": "D24",
     "name": "Sanagi",
     "organization": "集美大学",
     "members": [
@@ -594,7 +594,7 @@
     "icpc_id": "1016986"
   },
   {
-    "team_id": "D25",
+    "id": "D25",
     "name": "趁红利学Java狠赚一笔",
     "organization": "中国地质大学（北京）",
     "members": [
@@ -609,7 +609,7 @@
     "icpc_id": "1011311"
   },
   {
-    "team_id": "D26",
+    "id": "D26",
     "name": "先輩愛♪♡",
     "organization": "香港城市大学（东莞）",
     "members": [
@@ -623,7 +623,7 @@
     ]
   },
   {
-    "team_id": "D27",
+    "id": "D27",
     "name": "ACMore",
     "organization": "武汉大学",
     "members": [
@@ -638,7 +638,7 @@
     "icpc_id": "1009474"
   },
   {
-    "team_id": "D31",
+    "id": "D31",
     "name": "完蛋！我被原P包围了！",
     "organization": "江西师范大学",
     "members": [
@@ -653,7 +653,7 @@
     "icpc_id": "1009150"
   },
   {
-    "team_id": "D32",
+    "id": "D32",
     "name": "东北大学_哦莫",
     "organization": "东北大学",
     "members": [
@@ -668,7 +668,7 @@
     "icpc_id": "1005779"
   },
   {
-    "team_id": "D33",
+    "id": "D33",
     "name": "了解你的捍卫者",
     "organization": "浙江工商大学",
     "members": [
@@ -683,7 +683,7 @@
     "icpc_id": "1014919"
   },
   {
-    "team_id": "D34",
+    "id": "D34",
     "name": "就是你的生活",
     "organization": "中国计量大学",
     "members": [
@@ -698,7 +698,7 @@
     "icpc_id": "1008299"
   },
   {
-    "team_id": "D35",
+    "id": "D35",
     "name": "多压力队友才会有好成绩",
     "organization": "山东师范大学",
     "members": [
@@ -713,7 +713,7 @@
     "icpc_id": "1007495"
   },
   {
-    "team_id": "D36",
+    "id": "D36",
     "name": "白随鸡",
     "organization": "原神大学",
     "members": [
@@ -727,7 +727,7 @@
     ]
   },
   {
-    "team_id": "D37",
+    "id": "D37",
     "name": "goto: 希腊奶",
     "organization": "哈尔滨工程大学",
     "members": [
@@ -742,7 +742,7 @@
     "icpc_id": "1014236"
   },
   {
-    "team_id": "D41",
+    "id": "D41",
     "name": "于离别之朝束起约定之花",
     "organization": "同济大学",
     "members": [
@@ -756,7 +756,7 @@
     ]
   },
   {
-    "team_id": "D42",
+    "id": "D42",
     "name": "对WA使用无懈可击",
     "organization": "华北水利水电大学",
     "members": [
@@ -771,7 +771,7 @@
     "icpc_id": "1016971"
   },
   {
-    "team_id": "D43",
+    "id": "D43",
     "name": "能否让我停止这场追逐",
     "organization": "宁夏大学",
     "members": [
@@ -785,7 +785,7 @@
     ]
   },
   {
-    "team_id": "D44",
+    "id": "D44",
     "name": "甘！文！！崔！！！",
     "organization": "合肥大学",
     "members": [
@@ -800,7 +800,7 @@
     "icpc_id": "1007318"
   },
   {
-    "team_id": "D45",
+    "id": "D45",
     "name": "GDUTJY_揭宿乐队",
     "organization": "广东工业大学揭阳校区",
     "members": [
@@ -815,7 +815,7 @@
     "icpc_id": "1024392"
   },
   {
-    "team_id": "D46",
+    "id": "D46",
     "name": "塔尖粉丝团",
     "organization": "上海大学",
     "members": [
@@ -830,7 +830,7 @@
     "icpc_id": "1010452"
   },
   {
-    "team_id": "D47",
+    "id": "D47",
     "name": "众梦之聚",
     "organization": "安徽大学",
     "members": [
@@ -845,7 +845,7 @@
     "icpc_id": "1005381"
   },
   {
-    "team_id": "D51",
+    "id": "D51",
     "name": "猿农舟",
     "organization": "福建理工大学",
     "members": [
@@ -860,7 +860,7 @@
     "icpc_id": "1011296"
   },
   {
-    "team_id": "D52",
+    "id": "D52",
     "name": "杭电8队",
     "organization": "杭州电子科技大学",
     "members": [
@@ -875,7 +875,7 @@
     "icpc_id": "1007662"
   },
   {
-    "team_id": "D53",
+    "id": "D53",
     "name": "ZJNU_12队",
     "organization": "浙江师范大学",
     "members": [
@@ -890,7 +890,7 @@
     "icpc_id": "1005646"
   },
   {
-    "team_id": "D54",
+    "id": "D54",
     "name": "上海纽约大学队伍1",
     "organization": "上海纽约大学",
     "members": [
@@ -904,7 +904,7 @@
     ]
   },
   {
-    "team_id": "D55",
+    "id": "D55",
     "name": "学军信友队2队",
     "organization": "杭州学军中学",
     "members": [
@@ -918,7 +918,7 @@
     ]
   },
   {
-    "team_id": "D56",
+    "id": "D56",
     "name": "想想MJ怎么做",
     "organization": "暨南大学",
     "members": [
@@ -933,7 +933,7 @@
     "icpc_id": "1016337"
   },
   {
-    "team_id": "D57",
+    "id": "D57",
     "name": "马拉车拉马",
     "organization": "电子科技大学中山学院",
     "members": [
@@ -948,7 +948,7 @@
     "icpc_id": "1014272"
   },
   {
-    "team_id": "D61",
+    "id": "D61",
     "name": "治愈ACM致郁我的AC梦",
     "organization": "嘉应学院",
     "members": [
@@ -963,7 +963,7 @@
     "icpc_id": "1008673"
   },
   {
-    "team_id": "D62",
+    "id": "D62",
     "name": "中文队名想不出",
     "organization": "宁波大学",
     "members": [
@@ -978,7 +978,7 @@
     "icpc_id": "1015543"
   },
   {
-    "team_id": "D63",
+    "id": "D63",
     "name": "关注带工喵，关注带工谢谢喵(≧^.^≦)",
     "organization": "大连理工大学",
     "members": [
@@ -992,7 +992,7 @@
     ]
   },
   {
-    "team_id": "D64",
+    "id": "D64",
     "name": "小狗怎么叫",
     "organization": "郑州轻工业大学",
     "members": [
@@ -1006,7 +1006,7 @@
     ]
   },
   {
-    "team_id": "D65",
+    "id": "D65",
     "name": "三人行，必有考研工作教培",
     "organization": "西南科技大学",
     "members": [
@@ -1021,7 +1021,7 @@
     "icpc_id": "1010801"
   },
   {
-    "team_id": "D66",
+    "id": "D66",
     "name": "温大一队",
     "organization": "温州大学",
     "members": [
@@ -1036,7 +1036,7 @@
     "icpc_id": "1002012"
   },
   {
-    "team_id": "D67",
+    "id": "D67",
     "name": "氪金",
     "organization": "大连理工大学(盘锦校区)",
     "members": [
@@ -1051,7 +1051,7 @@
     "icpc_id": "1016198"
   },
   {
-    "team_id": "D71",
+    "id": "D71",
     "name": "中山大学_无限天堂",
     "organization": "中山大学",
     "members": [
@@ -1066,7 +1066,7 @@
     "icpc_id": "1005284"
   },
   {
-    "team_id": "D72",
+    "id": "D72",
     "name": "正在评测中",
     "organization": "西安交通大学",
     "members": [
@@ -1081,7 +1081,7 @@
     "icpc_id": "1005664"
   },
   {
-    "team_id": "D73",
+    "id": "D73",
     "name": "东方 homo 馆",
     "organization": "华东师范大学",
     "members": [
@@ -1096,7 +1096,7 @@
     "icpc_id": "1004578"
   },
   {
-    "team_id": "D74",
+    "id": "D74",
     "name": "便邀东风揽明月",
     "organization": "中国民航大学",
     "members": [
@@ -1111,7 +1111,7 @@
     "icpc_id": "1010875"
   },
   {
-    "team_id": "D75",
+    "id": "D75",
     "name": "命运旋律",
     "organization": "成都信息工程大学",
     "members": [
@@ -1126,7 +1126,7 @@
     "icpc_id": "1008728"
   },
   {
-    "team_id": "D76",
+    "id": "D76",
     "name": "随机队名",
     "organization": "华南农业大学",
     "members": [
@@ -1141,7 +1141,7 @@
     "icpc_id": "1008263"
   },
   {
-    "team_id": "D77",
+    "id": "D77",
     "name": "她还爱我对不队",
     "organization": "江西财经大学",
     "members": [
@@ -1156,7 +1156,7 @@
     "icpc_id": "1004767"
   },
   {
-    "team_id": "D81",
+    "id": "D81",
     "name": "自行车",
     "organization": "北京师范大学",
     "members": [
@@ -1171,7 +1171,7 @@
     "icpc_id": "1014923"
   },
   {
-    "team_id": "D82",
+    "id": "D82",
     "name": "睡到自然醒",
     "organization": "哈尔滨工业大学",
     "members": [
@@ -1186,7 +1186,7 @@
     "icpc_id": "1008543"
   },
   {
-    "team_id": "D83",
+    "id": "D83",
     "name": "华为云遥遥领先",
     "organization": "华为技术有限公司",
     "members": [
@@ -1200,7 +1200,7 @@
     ]
   },
   {
-    "team_id": "D84",
+    "id": "D84",
     "name": "不可视境界线",
     "organization": "东华大学",
     "members": [
@@ -1215,7 +1215,7 @@
     "icpc_id": "1004665"
   },
   {
-    "team_id": "D85",
+    "id": "D85",
     "name": "由于该校无XCPC经费,正在联系该队伍教练退赛",
     "organization": "山东财经大学",
     "members": [
@@ -1230,7 +1230,7 @@
     "icpc_id": "1004448"
   },
   {
-    "team_id": "D86",
+    "id": "D86",
     "name": "崔神启动",
     "organization": "山东科技大学济南校区",
     "members": [
@@ -1244,7 +1244,7 @@
     ]
   },
   {
-    "team_id": "D87",
+    "id": "D87",
     "name": "UESTC_牢东西",
     "organization": "电子科技大学",
     "members": [
@@ -1259,7 +1259,7 @@
     "icpc_id": "1009208"
   },
   {
-    "team_id": "D91",
+    "id": "D91",
     "name": "三WA打碎AC梦",
     "organization": "绍兴文理学院元培学院",
     "members": [
@@ -1274,7 +1274,7 @@
     "icpc_id": "1010104"
   },
   {
-    "team_id": "D92",
+    "id": "D92",
     "name": "追梦者",
     "organization": "西安工程大学",
     "members": [
@@ -1288,7 +1288,7 @@
     ]
   },
   {
-    "team_id": "D93",
+    "id": "D93",
     "name": "中石大2011",
     "organization": "中国石油大学（华东）",
     "members": [
@@ -1303,7 +1303,7 @@
     "icpc_id": "1014957"
   },
   {
-    "team_id": "D94",
+    "id": "D94",
     "name": "拼图",
     "organization": "四川大学",
     "members": [
@@ -1318,7 +1318,7 @@
     "icpc_id": "1016292"
   },
   {
-    "team_id": "D95",
+    "id": "D95",
     "name": "漫游者",
     "organization": "广东工业大学",
     "members": [
@@ -1333,7 +1333,7 @@
     "icpc_id": "1009926"
   },
   {
-    "team_id": "D96",
+    "id": "D96",
     "name": "超级梦之队",
     "organization": "西安工业大学",
     "members": [
@@ -1348,7 +1348,7 @@
     "icpc_id": "1005101"
   },
   {
-    "team_id": "D97",
+    "id": "D97",
     "name": "报名晚了，名额没了",
     "organization": "杭州第二中学",
     "members": [
@@ -1362,7 +1362,7 @@
     ]
   },
   {
-    "team_id": "C13",
+    "id": "C13",
     "name": "NUM-L3",
     "organization": "National University of Mongolia",
     "members": [
@@ -1377,7 +1377,7 @@
     "icpc_id": "1011347"
   },
   {
-    "team_id": "C02",
+    "id": "C02",
     "name": "理塘最速WA传说",
     "organization": "浙江工商大学",
     "members": [
@@ -1392,7 +1392,7 @@
     "icpc_id": "1012534"
   },
   {
-    "team_id": "C03",
+    "id": "C03",
     "name": "chengcheng567_fan",
     "organization": "中国矿业大学",
     "members": [
@@ -1407,7 +1407,7 @@
     "icpc_id": "1000887"
   },
   {
-    "team_id": "C04",
+    "id": "C04",
     "name": "我有一个绝妙的算法，但空白处太少，我写不下",
     "organization": "太原理工大学",
     "members": [
@@ -1422,7 +1422,7 @@
     "icpc_id": "1009516"
   },
   {
-    "team_id": "C05",
+    "id": "C05",
     "name": "WXU_Excalibur",
     "organization": "无锡学院",
     "members": [
@@ -1437,7 +1437,7 @@
     "icpc_id": "1013985"
   },
   {
-    "team_id": "C06",
+    "id": "C06",
     "name": "永远都像初次见你那样，使我心荡漾",
     "organization": "西南民族大学",
     "members": [
@@ -1452,7 +1452,7 @@
     "icpc_id": "1010883"
   },
   {
-    "team_id": "C07",
+    "id": "C07",
     "name": "家门口的下午茶好喝吗",
     "organization": "西湖大学",
     "members": [
@@ -1467,7 +1467,7 @@
     "icpc_id": "1009995"
   },
   {
-    "team_id": "C11",
+    "id": "C11",
     "name": "全甲野牛突袭派蒙",
     "organization": "海南大学",
     "members": [
@@ -1482,7 +1482,7 @@
     "icpc_id": "1022183"
   },
   {
-    "team_id": "C12",
+    "id": "C12",
     "name": "你用着二次元头像说我是二次元？",
     "organization": "上海师范大学",
     "members": [
@@ -1497,7 +1497,7 @@
     "icpc_id": "1006221"
   },
   {
-    "team_id": "C14",
+    "id": "C14",
     "name": "尼采说得队",
     "organization": "上海财经大学",
     "members": [
@@ -1512,7 +1512,7 @@
     "icpc_id": "1010130"
   },
   {
-    "team_id": "C15",
+    "id": "C15",
     "name": "不知江月待何人",
     "organization": "华中师范大学",
     "members": [
@@ -1526,7 +1526,7 @@
     ]
   },
   {
-    "team_id": "C16",
+    "id": "C16",
     "name": "长生",
     "organization": "湖北工业大学",
     "members": [
@@ -1541,7 +1541,7 @@
     "icpc_id": "1020949"
   },
   {
-    "team_id": "C17",
+    "id": "C17",
     "name": "嚼菜根队",
     "organization": "南京大学",
     "members": [
@@ -1556,7 +1556,7 @@
     "icpc_id": "1008269"
   },
   {
-    "team_id": "C21",
+    "id": "C21",
     "name": "可达鸭觉得你说得对",
     "organization": "可达鸭编程",
     "members": [
@@ -1570,7 +1570,7 @@
     ]
   },
   {
-    "team_id": "C22",
+    "id": "C22",
     "name": "阿莫西林",
     "organization": "河南师范大学",
     "members": [
@@ -1585,7 +1585,7 @@
     "icpc_id": "1019832"
   },
   {
-    "team_id": "C23",
+    "id": "C23",
     "name": "蓝色空间号",
     "organization": "国防科技大学",
     "members": [
@@ -1600,7 +1600,7 @@
     "icpc_id": "1015553"
   },
   {
-    "team_id": "C24",
+    "id": "C24",
     "name": "智算先锋队",
     "organization": "中国人民大学",
     "members": [
@@ -1615,7 +1615,7 @@
     "icpc_id": "1010887"
   },
   {
-    "team_id": "C25",
+    "id": "C25",
     "name": "代码不能从这一侧AC",
     "organization": "长沙理工大学",
     "members": [
@@ -1630,7 +1630,7 @@
     "icpc_id": "1004442"
   },
   {
-    "team_id": "C26",
+    "id": "C26",
     "name": "不如加训",
     "organization": "哈尔滨工业大学（深圳）",
     "members": [
@@ -1645,7 +1645,7 @@
     "icpc_id": "1018058"
   },
   {
-    "team_id": "C27",
+    "id": "C27",
     "name": "烟花易冷",
     "organization": "浙江金华第一中学",
     "members": [
@@ -1659,7 +1659,7 @@
     ]
   },
   {
-    "team_id": "C31",
+    "id": "C31",
     "name": "普罗旺斯",
     "organization": "浙江大学",
     "members": [
@@ -1673,7 +1673,7 @@
     ]
   },
   {
-    "team_id": "C32",
+    "id": "C32",
     "name": "凌云",
     "organization": "福建农林大学",
     "members": [
@@ -1687,7 +1687,7 @@
     ]
   },
   {
-    "team_id": "C33",
+    "id": "C33",
     "name": "桃李酥",
     "organization": "长春理工大学",
     "members": [
@@ -1702,7 +1702,7 @@
     "icpc_id": "1015162"
   },
   {
-    "team_id": "C34",
+    "id": "C34",
     "name": "我庄严宣誓我不干好事",
     "organization": "中国矿业大学（北京）",
     "members": [
@@ -1717,7 +1717,7 @@
     "icpc_id": "1005902"
   },
   {
-    "team_id": "C35",
+    "id": "C35",
     "name": "徐麒雯信奥共同体",
     "organization": "个人参赛",
     "members": [
@@ -1731,7 +1731,7 @@
     ]
   },
   {
-    "team_id": "C37",
+    "id": "C37",
     "name": "老师说拿不到奖就要开除我们",
     "organization": "湖州师范学院",
     "members": [
@@ -1746,7 +1746,7 @@
     "icpc_id": "1000445"
   },
   {
-    "team_id": "C41",
+    "id": "C41",
     "name": "队名本来超级长但因为太长被ban呜呜呜队",
     "organization": "浙江理工大学",
     "members": [
@@ -1761,7 +1761,7 @@
     "icpc_id": "1014881"
   },
   {
-    "team_id": "C42",
+    "id": "C42",
     "name": "寒春知梦",
     "organization": "北方工业大学",
     "members": [
@@ -1776,7 +1776,7 @@
     "icpc_id": "1009466"
   },
   {
-    "team_id": "C43",
+    "id": "C43",
     "name": "踏雪寻梅",
     "organization": "浙江财经大学",
     "members": [
@@ -1791,7 +1791,7 @@
     "icpc_id": "1008515"
   },
   {
-    "team_id": "C44",
+    "id": "C44",
     "name": "重生之我在贵大上高中",
     "organization": "贵州大学",
     "members": [
@@ -1806,7 +1806,7 @@
     "icpc_id": "1014439"
   },
   {
-    "team_id": "C45",
+    "id": "C45",
     "name": "能和我打一辈子ACM吗",
     "organization": "浙江机电职业技术大学",
     "members": [
@@ -1820,7 +1820,7 @@
     ]
   },
   {
-    "team_id": "C46",
+    "id": "C46",
     "name": "镇海中学2队",
     "organization": "宁波市镇海中学",
     "members": [
@@ -1834,7 +1834,7 @@
     ]
   },
   {
-    "team_id": "C47",
+    "id": "C47",
     "name": " 突破极限",
     "organization": "武汉理工大学",
     "members": [
@@ -1849,7 +1849,7 @@
     "icpc_id": "1010748"
   },
   {
-    "team_id": "C51",
+    "id": "C51",
     "name": "布尔诺",
     "organization": "南方科技大学",
     "members": [
@@ -1864,7 +1864,7 @@
     "icpc_id": "1008772"
   },
   {
-    "team_id": "C52",
+    "id": "C52",
     "name": "转生异世界发现自己acm水平下降100倍",
     "organization": "台州学院",
     "members": [
@@ -1879,7 +1879,7 @@
     "icpc_id": "1006003"
   },
   {
-    "team_id": "C53",
+    "id": "C53",
     "name": "蓝桥杯深圳总部",
     "organization": "深圳大学",
     "members": [
@@ -1894,7 +1894,7 @@
     "icpc_id": "1005391"
   },
   {
-    "team_id": "C54",
+    "id": "C54",
     "name": "很内向在电脑前不敢写代码",
     "organization": "西南交通大学",
     "members": [
@@ -1908,7 +1908,7 @@
     ]
   },
   {
-    "team_id": "C55",
+    "id": "C55",
     "name": "搏至无憾",
     "organization": "山东农业大学",
     "members": [
@@ -1922,7 +1922,7 @@
     ]
   },
   {
-    "team_id": "C56",
+    "id": "C56",
     "name": "杭电9队",
     "organization": "杭州电子科技大学",
     "members": [
@@ -1937,7 +1937,7 @@
     "icpc_id": "1007663"
   },
   {
-    "team_id": "C57",
+    "id": "C57",
     "name": "RE手动机",
     "organization": "苏州大学",
     "members": [
@@ -1952,7 +1952,7 @@
     "icpc_id": "1007923"
   },
   {
-    "team_id": "C61",
+    "id": "C61",
     "name": "仙银",
     "organization": "同济大学",
     "members": [
@@ -1967,7 +1967,7 @@
     "icpc_id": "1004656"
   },
   {
-    "team_id": "C62",
+    "id": "C62",
     "name": "我们从未知道那天所参加的ICPC的报销日期",
     "organization": "大连海事大学",
     "members": [
@@ -1982,7 +1982,7 @@
     "icpc_id": "1004782"
   },
   {
-    "team_id": "C63",
+    "id": "C63",
     "name": "小展小陈小吴",
     "organization": "南京邮电大学",
     "members": [
@@ -1997,7 +1997,7 @@
     "icpc_id": "1006850"
   },
   {
-    "team_id": "C64",
+    "id": "C64",
     "name": "青梅绿茶",
     "organization": "浙大宁波理工学院",
     "members": [
@@ -2012,7 +2012,7 @@
     "icpc_id": "1008768"
   },
   {
-    "team_id": "C65",
+    "id": "C65",
     "name": "UESTC_篝月明火",
     "organization": "电子科技大学",
     "members": [
@@ -2027,7 +2027,7 @@
     "icpc_id": "1008992"
   },
   {
-    "team_id": "C66",
+    "id": "C66",
     "name": "本场比赛所有花销由杨公子买单",
     "organization": "延安大学西安创新学院",
     "members": [
@@ -2042,7 +2042,7 @@
     "icpc_id": "1013853"
   },
   {
-    "team_id": "C67",
+    "id": "C67",
     "name": "学军信友队4队",
     "organization": "杭州学军中学",
     "members": [
@@ -2056,7 +2056,7 @@
     ]
   },
   {
-    "team_id": "C71",
+    "id": "C71",
     "name": "祥子帮帮写",
     "organization": "天津工业大学",
     "members": [
@@ -2071,7 +2071,7 @@
     "icpc_id": "1017669"
   },
   {
-    "team_id": "C72",
+    "id": "C72",
     "name": "榴莲忘返",
     "organization": "厦门理工学院",
     "members": [
@@ -2085,7 +2085,7 @@
     ]
   },
   {
-    "team_id": "C73",
+    "id": "C73",
     "name": "月球猫猫",
     "organization": "浙江工业大学",
     "members": [
@@ -2100,7 +2100,7 @@
     "icpc_id": "1009338"
   },
   {
-    "team_id": "C74",
+    "id": "C74",
     "name": "我是外卡三个顶俩",
     "organization": "福建理工大学",
     "members": [
@@ -2114,7 +2114,7 @@
     ]
   },
   {
-    "team_id": "C75",
+    "id": "C75",
     "name": "三脸懵逼",
     "organization": "长沙学院",
     "members": [
@@ -2129,7 +2129,7 @@
     "icpc_id": "1005866"
   },
   {
-    "team_id": "C76",
+    "id": "C76",
     "name": "早知道，还是可口可乐",
     "organization": "北京航空航天大学",
     "members": [
@@ -2144,7 +2144,7 @@
     "icpc_id": "1010811"
   },
   {
-    "team_id": "C77",
+    "id": "C77",
     "name": "剑来",
     "organization": "宁波大学",
     "members": [
@@ -2158,7 +2158,7 @@
     ]
   },
   {
-    "team_id": "C81",
+    "id": "C81",
     "name": "柏林号",
     "organization": "山东科技大学",
     "members": [
@@ -2172,7 +2172,7 @@
     ]
   },
   {
-    "team_id": "C82",
+    "id": "C82",
     "name": "羊羊羊",
     "organization": "北京交通大学",
     "members": [
@@ -2187,7 +2187,7 @@
     "icpc_id": "1008093"
   },
   {
-    "team_id": "C83",
+    "id": "C83",
     "name": "五条牢师",
     "organization": "香港大学",
     "members": [
@@ -2202,7 +2202,7 @@
     "icpc_id": "1009942"
   },
   {
-    "team_id": "C84",
+    "id": "C84",
     "name": "S属性大爆发",
     "organization": "香港科技大学（广州）",
     "members": [
@@ -2217,7 +2217,7 @@
     "icpc_id": "1001636"
   },
   {
-    "team_id": "C85",
+    "id": "C85",
     "name": "帮Zn刷牙",
     "organization": "浙江工业大学之江学院",
     "members": [
@@ -2231,7 +2231,7 @@
     ]
   },
   {
-    "team_id": "C86",
+    "id": "C86",
     "name": "茶姬猫猫头",
     "organization": "南京理工大学",
     "members": [
@@ -2246,7 +2246,7 @@
     "icpc_id": "1005454"
   },
   {
-    "team_id": "C87",
+    "id": "C87",
     "name": "不知道",
     "organization": "湖南工业大学",
     "members": [
@@ -2260,7 +2260,7 @@
     ]
   },
   {
-    "team_id": "C91",
+    "id": "C91",
     "name": "浙科二十队",
     "organization": "浙江科技大学",
     "members": [
@@ -2275,7 +2275,7 @@
     "icpc_id": "1007482"
   },
   {
-    "team_id": "C92",
+    "id": "C92",
     "name": "踏月乘歌",
     "organization": "吉林大学",
     "members": [
@@ -2290,7 +2290,7 @@
     "icpc_id": "1010209"
   },
   {
-    "team_id": "C93",
+    "id": "C93",
     "name": "不时以暴力算法tle的邻座acm同学",
     "organization": "河海大学",
     "members": [
@@ -2305,7 +2305,7 @@
     "icpc_id": "1019595"
   },
   {
-    "team_id": "C94",
+    "id": "C94",
     "name": "D.D.D.",
     "organization": "西北工业大学",
     "members": [
@@ -2320,7 +2320,7 @@
     "icpc_id": "1015841"
   },
   {
-    "team_id": "C95",
+    "id": "C95",
     "name": "黑吗喽：无码",
     "organization": "上海大学",
     "members": [
@@ -2335,7 +2335,7 @@
     "icpc_id": "1010451"
   },
   {
-    "team_id": "C96",
+    "id": "C96",
     "name": "憂鬱烏龜",
     "organization": "哈尔滨工业大学",
     "members": [
@@ -2350,7 +2350,7 @@
     "icpc_id": "1008544"
   },
   {
-    "team_id": "C97",
+    "id": "C97",
     "name": "假飞了！",
     "organization": "华东师范大学",
     "members": [
@@ -2365,7 +2365,7 @@
     "icpc_id": "1004579"
   },
   {
-    "team_id": "F01",
+    "id": "F01",
     "name": "乌拉呀哈 呀哈乌拉",
     "organization": "浙江大学",
     "members": [
@@ -2379,7 +2379,7 @@
     ]
   },
   {
-    "team_id": "F02",
+    "id": "F02",
     "name": "NUM-BNTs",
     "organization": "National University of Mongolia",
     "members": [
@@ -2394,7 +2394,7 @@
     "icpc_id": "1011344"
   },
   {
-    "team_id": "F03",
+    "id": "F03",
     "name": "再见了，所有的ICPC",
     "organization": "江苏大学",
     "members": [
@@ -2408,7 +2408,7 @@
     ]
   },
   {
-    "team_id": "F04",
+    "id": "F04",
     "name": "灰姑娘的故事",
     "organization": "湖南城市学院",
     "members": [
@@ -2422,7 +2422,7 @@
     ]
   },
   {
-    "team_id": "F05",
+    "id": "F05",
     "name": "UESTC_诶多诶多呐呐呐",
     "organization": "电子科技大学",
     "members": [
@@ -2437,7 +2437,7 @@
     "icpc_id": "1009207"
   },
   {
-    "team_id": "F06",
+    "id": "F06",
     "name": "完美答案",
     "organization": "浙大城市学院",
     "members": [
@@ -2452,7 +2452,7 @@
     "icpc_id": "1012040"
   },
   {
-    "team_id": "F07",
+    "id": "F07",
     "name": "ZJUT12",
     "organization": "浙江工业大学",
     "members": [
@@ -2467,7 +2467,7 @@
     "icpc_id": "1014953"
   },
   {
-    "team_id": "F11",
+    "id": "F11",
     "name": "黑唐龙 : 暴暴龙",
     "organization": "武汉理工大学",
     "members": [
@@ -2482,7 +2482,7 @@
     "icpc_id": "1010749"
   },
   {
-    "team_id": "F12",
+    "id": "F12",
     "name": "队长啊，你不玩原神，难道原神题会自己ac吗？",
     "organization": "烟台大学",
     "members": [
@@ -2496,7 +2496,7 @@
     ]
   },
   {
-    "team_id": "F13",
+    "id": "F13",
     "name": "你猜金城厚不厚",
     "organization": "北京信息科技大学",
     "members": [
@@ -2511,7 +2511,7 @@
     "icpc_id": "1011308"
   },
   {
-    "team_id": "F14",
+    "id": "F14",
     "name": "team_name",
     "organization": "华南理工大学",
     "members": [
@@ -2526,7 +2526,7 @@
     "icpc_id": "1006206"
   },
   {
-    "team_id": "F15",
+    "id": "F15",
     "name": "春平习艺中学口十木木大土土",
     "organization": "亦赋量化",
     "members": [
@@ -2540,7 +2540,7 @@
     ]
   },
   {
-    "team_id": "F16",
+    "id": "F16",
     "name": "送你一朵邮菜花",
     "organization": "西安邮电大学",
     "members": [
@@ -2555,7 +2555,7 @@
     "icpc_id": "1014078"
   },
   {
-    "team_id": "F17",
+    "id": "F17",
     "name": "轰炸机数学学院",
     "organization": "西湖大学",
     "members": [
@@ -2569,7 +2569,7 @@
     ]
   },
   {
-    "team_id": "F21",
+    "id": "F21",
     "name": "为帅哥学长征婚QQ2216541094",
     "organization": "哈尔滨工业大学（威海）",
     "members": [
@@ -2584,7 +2584,7 @@
     "icpc_id": "1008635"
   },
   {
-    "team_id": "F22",
+    "id": "F22",
     "name": "银从必过队",
     "organization": "浙江金融职业学院",
     "members": [
@@ -2599,7 +2599,7 @@
     "icpc_id": "1018104"
   },
   {
-    "team_id": "F23",
+    "id": "F23",
     "name": "不时以藏语遮羞的邻座丁真同学",
     "organization": "福州大学",
     "members": [
@@ -2614,7 +2614,7 @@
     "icpc_id": "1005967"
   },
   {
-    "team_id": "F24",
+    "id": "F24",
     "name": "坂田金银铜时",
     "organization": "江南大学",
     "members": [
@@ -2629,7 +2629,7 @@
     "icpc_id": "1014134"
   },
   {
-    "team_id": "F25",
+    "id": "F25",
     "name": "幻想成为ICPC糕手",
     "organization": "嘉兴大学",
     "members": [
@@ -2643,7 +2643,7 @@
     ]
   },
   {
-    "team_id": "F26",
+    "id": "F26",
     "name": "A了这题就去吃麦旋风",
     "organization": "华南师范大学",
     "members": [
@@ -2658,7 +2658,7 @@
     "icpc_id": "1002995"
   },
   {
-    "team_id": "F27",
+    "id": "F27",
     "name": "鳄鱼也要做鳄梦",
     "organization": "集美大学",
     "members": [
@@ -2672,7 +2672,7 @@
     ]
   },
   {
-    "team_id": "F31",
+    "id": "F31",
     "name": "我们只是来吃西湖醋鱼的",
     "organization": "云南大学",
     "members": [
@@ -2687,7 +2687,7 @@
     "icpc_id": "1014270"
   },
   {
-    "team_id": "F32",
+    "id": "F32",
     "name": "兔八鸽",
     "organization": "浙江机电职业技术大学",
     "members": [
@@ -2702,7 +2702,7 @@
     "icpc_id": "1004507"
   },
   {
-    "team_id": "F33",
+    "id": "F33",
     "name": "开局重伤倒地，激发队友潜力",
     "organization": "中国传媒大学",
     "members": [
@@ -2717,7 +2717,7 @@
     "icpc_id": "1008139"
   },
   {
-    "team_id": "F34",
+    "id": "F34",
     "name": "o1-IOI 中之人",
     "organization": "北京化工大学",
     "members": [
@@ -2732,7 +2732,7 @@
     "icpc_id": "1010183"
   },
   {
-    "team_id": "F35",
+    "id": "F35",
     "name": "你有这样高速运转的机械进入软件园",
     "organization": "山东大学",
     "members": [
@@ -2746,7 +2746,7 @@
     ]
   },
   {
-    "team_id": "F36",
+    "id": "F36",
     "name": "睡觉养神队",
     "organization": "昆山杜克大学",
     "members": [
@@ -2761,7 +2761,7 @@
     "icpc_id": "1016538"
   },
   {
-    "team_id": "F37",
+    "id": "F37",
     "name": "赛场偶遇沟槽大模拟，三页题面长如怪物，拼尽全力无法AC",
     "organization": "浙江理工大学",
     "members": [
@@ -2775,7 +2775,7 @@
     ]
   },
   {
-    "team_id": "F41",
+    "id": "F41",
     "name": "题不在会，猜对则赢",
     "organization": "青岛理工大学",
     "members": [
@@ -2790,7 +2790,7 @@
     "icpc_id": "1007975"
   },
   {
-    "team_id": "F42",
+    "id": "F42",
     "name": "疾速命名",
     "organization": "广州华商学院",
     "members": [
@@ -2805,7 +2805,7 @@
     "icpc_id": "1005415"
   },
   {
-    "team_id": "F43",
+    "id": "F43",
     "name": "流泪猫猫头",
     "organization": "湖南理工学院",
     "members": [
@@ -2820,7 +2820,7 @@
     "icpc_id": "1010179"
   },
   {
-    "team_id": "F44",
+    "id": "F44",
     "name": "ΨoO",
     "organization": "温州商学院",
     "members": [
@@ -2835,7 +2835,7 @@
     "icpc_id": "1011698"
   },
   {
-    "team_id": "F45",
+    "id": "F45",
     "name": "我也不知道叫什么",
     "organization": "南京航空航天大学",
     "members": [
@@ -2850,7 +2850,7 @@
     "icpc_id": "1010891"
   },
   {
-    "team_id": "F46",
+    "id": "F46",
     "name": "深藏不露",
     "organization": "长沙理工大学",
     "members": [
@@ -2865,7 +2865,7 @@
     "icpc_id": "1004449"
   },
   {
-    "team_id": "F47",
+    "id": "F47",
     "name": "樱花泪",
     "organization": "成都锦城学院",
     "members": [
@@ -2880,7 +2880,7 @@
     "icpc_id": "1001291"
   },
   {
-    "team_id": "F51",
+    "id": "F51",
     "name": "总裁，夫人说这签到题写不完，今晚不许回家",
     "organization": "浙江师范大学",
     "members": [
@@ -2895,7 +2895,7 @@
     "icpc_id": "1005648"
   },
   {
-    "team_id": "F52",
+    "id": "F52",
     "name": "别急，再给我五分钟",
     "organization": "浙江农林大学",
     "members": [
@@ -2909,7 +2909,7 @@
     ]
   },
   {
-    "team_id": "F53",
+    "id": "F53",
     "name": "Chirp-Z变换",
     "organization": "中国科学院大学",
     "members": [
@@ -2924,7 +2924,7 @@
     "icpc_id": "1015482"
   },
   {
-    "team_id": "F54",
+    "id": "F54",
     "name": "爱哇tv之哈基米对签到哈气",
     "organization": "武汉大学",
     "members": [
@@ -2939,7 +2939,7 @@
     "icpc_id": "1015861"
   },
   {
-    "team_id": "F55",
+    "id": "F55",
     "name": "镇海中学1队",
     "organization": "宁波市镇海中学",
     "members": [
@@ -2953,7 +2953,7 @@
     ]
   },
   {
-    "team_id": "F56",
+    "id": "F56",
     "name": "中石大1969",
     "organization": "中国石油大学（华东）",
     "members": [
@@ -2967,7 +2967,7 @@
     ]
   },
   {
-    "team_id": "F57",
+    "id": "F57",
     "name": "一唱雄鸡天下白",
     "organization": "青岛科技大学",
     "members": [
@@ -2982,7 +2982,7 @@
     "icpc_id": "1020206"
   },
   {
-    "team_id": "F61",
+    "id": "F61",
     "name": "哈理工12队HZ",
     "organization": "哈尔滨理工大学",
     "members": [
@@ -2997,7 +2997,7 @@
     "icpc_id": "1004605"
   },
   {
-    "team_id": "F62",
+    "id": "F62",
     "name": "都不玩原神",
     "organization": "郑州大学",
     "members": [
@@ -3012,7 +3012,7 @@
     "icpc_id": "1008115"
   },
   {
-    "team_id": "F63",
+    "id": "F63",
     "name": "随风飘游于阳炎热浪",
     "organization": "哈尔滨工程大学",
     "members": [
@@ -3026,7 +3026,7 @@
     ]
   },
   {
-    "team_id": "F64",
+    "id": "F64",
     "name": "领航者",
     "organization": "江西农业大学",
     "members": [
@@ -3040,7 +3040,7 @@
     ]
   },
   {
-    "team_id": "F65",
+    "id": "F65",
     "name": "极限水花",
     "organization": "南昌航空大学",
     "members": [
@@ -3055,7 +3055,7 @@
     "icpc_id": "1014917"
   },
   {
-    "team_id": "F66",
+    "id": "F66",
     "name": "育英七队",
     "organization": "浙江育英职业技术学院",
     "members": [
@@ -3070,7 +3070,7 @@
     "icpc_id": "1008567"
   },
   {
-    "team_id": "F67",
+    "id": "F67",
     "name": "Twilight Illusion",
     "organization": "深圳大学",
     "members": [
@@ -3085,7 +3085,7 @@
     "icpc_id": "1005390"
   },
   {
-    "team_id": "F71",
+    "id": "F71",
     "name": "空零",
     "organization": "国防科技大学",
     "members": [
@@ -3100,7 +3100,7 @@
     "icpc_id": "1011817"
   },
   {
-    "team_id": "F72",
+    "id": "F72",
     "name": "糖醋奶龙",
     "organization": "成都东软学院",
     "members": [
@@ -3115,7 +3115,7 @@
     "icpc_id": "1019122"
   },
   {
-    "team_id": "F73",
+    "id": "F73",
     "name": "爱鸡TV之我不要爱我要麦",
     "organization": "杭州电子科技大学信息工程学院",
     "members": [
@@ -3129,7 +3129,7 @@
     ]
   },
   {
-    "team_id": "F74",
+    "id": "F74",
     "name": "南京Hero久竞",
     "organization": "南京邮电大学",
     "members": [
@@ -3144,7 +3144,7 @@
     "icpc_id": "1006849"
   },
   {
-    "team_id": "F75",
+    "id": "F75",
     "name": "双翼翱翔",
     "organization": "北京工业大学",
     "members": [
@@ -3159,7 +3159,7 @@
     "icpc_id": "1006118"
   },
   {
-    "team_id": "F76",
+    "id": "F76",
     "name": "帰宅部。",
     "organization": "香港城市大学",
     "members": [
@@ -3174,7 +3174,7 @@
     "icpc_id": "1009169"
   },
   {
-    "team_id": "F77",
+    "id": "F77",
     "name": "東雲端",
     "organization": "吉林大学",
     "members": [
@@ -3189,7 +3189,7 @@
     "icpc_id": "1010217"
   },
   {
-    "team_id": "F81",
+    "id": "F81",
     "name": "就我们没实力",
     "organization": "重庆理工大学",
     "members": [
@@ -3204,7 +3204,7 @@
     "icpc_id": "1008691"
   },
   {
-    "team_id": "F82",
+    "id": "F82",
     "name": "什么都不会也能参加acm吗",
     "organization": "西安电子科技大学",
     "members": [
@@ -3219,7 +3219,7 @@
     "icpc_id": "1005634"
   },
   {
-    "team_id": "F83",
+    "id": "F83",
     "name": "越来越好",
     "organization": "西北大学",
     "members": [
@@ -3234,7 +3234,7 @@
     "icpc_id": "1010108"
   },
   {
-    "team_id": "F84",
+    "id": "F84",
     "name": "会挽雕弓如满月",
     "organization": "北京航空航天大学",
     "members": [
@@ -3249,7 +3249,7 @@
     "icpc_id": "1010829"
   },
   {
-    "team_id": "F85",
+    "id": "F85",
     "name": "现充队友太多了！",
     "organization": "北京大学",
     "members": [
@@ -3264,7 +3264,7 @@
     "icpc_id": "1004522"
   },
   {
-    "team_id": "F86",
+    "id": "F86",
     "name": "txt说的都队",
     "organization": "个人联合参赛",
     "members": [
@@ -3278,7 +3278,7 @@
     ]
   },
   {
-    "team_id": "F87",
+    "id": "F87",
     "name": "杠上林克，队长砍树",
     "organization": "复旦大学",
     "members": [
@@ -3292,7 +3292,7 @@
     ]
   },
   {
-    "team_id": "F91",
+    "id": "F91",
     "name": "树上的忍者",
     "organization": "上海大学",
     "members": [
@@ -3307,7 +3307,7 @@
     "icpc_id": "1010450"
   },
   {
-    "team_id": "F92",
+    "id": "F92",
     "name": "以上队伍成绩全部无效",
     "organization": "武汉科技大学",
     "members": [
@@ -3322,7 +3322,7 @@
     "icpc_id": "1014017"
   },
   {
-    "team_id": "F93",
+    "id": "F93",
     "name": "菜鸡的最终幻想",
     "organization": "上海海洋大学",
     "members": [
@@ -3337,7 +3337,7 @@
     "icpc_id": "1005096"
   },
   {
-    "team_id": "F94",
+    "id": "F94",
     "name": "一路风光，一路风霜",
     "organization": "上海电力大学",
     "members": [
@@ -3352,7 +3352,7 @@
     "icpc_id": "1011313"
   },
   {
-    "team_id": "F95",
+    "id": "F95",
     "name": "world. search (you);",
     "organization": "清华大学",
     "members": [
@@ -3367,7 +3367,7 @@
     "icpc_id": "1005811"
   },
   {
-    "team_id": "F96",
+    "id": "F96",
     "name": "可以组一辈子acm队吗",
     "organization": "河海大学",
     "members": [
@@ -3381,7 +3381,7 @@
     ]
   },
   {
-    "team_id": "F97",
+    "id": "F97",
     "name": "可爱白毛萝莉",
     "organization": "中国科学技术大学",
     "members": [
@@ -3396,7 +3396,7 @@
     "icpc_id": "1007489"
   },
   {
-    "team_id": "B01",
+    "id": "B01",
     "name": "？神？动",
     "organization": "北京化工大学",
     "members": [
@@ -3411,7 +3411,7 @@
     "icpc_id": "1013952"
   },
   {
-    "team_id": "B02",
+    "id": "B02",
     "name": "无尽的风之轨迹",
     "organization": "杭州电子科技大学信息工程学院",
     "members": [
@@ -3426,7 +3426,7 @@
     "icpc_id": "1001505"
   },
   {
-    "team_id": "B03",
+    "id": "B03",
     "name": "一剑霜寒十四州",
     "organization": "北京航空航天大学",
     "members": [
@@ -3441,7 +3441,7 @@
     "icpc_id": "1010830"
   },
   {
-    "team_id": "B04",
+    "id": "B04",
     "name": "喵亦或鱼",
     "organization": "西安电子科技大学",
     "members": [
@@ -3455,7 +3455,7 @@
     ]
   },
   {
-    "team_id": "B05",
+    "id": "B05",
     "name": "报告阎王：处死蓝鸟!",
     "organization": "东华大学",
     "members": [
@@ -3470,7 +3470,7 @@
     "icpc_id": "1001879"
   },
   {
-    "team_id": "B06",
+    "id": "B06",
     "name": "dlut 06",
     "organization": "大连理工大学",
     "members": [
@@ -3485,7 +3485,7 @@
     "icpc_id": "1018091"
   },
   {
-    "team_id": "B07",
+    "id": "B07",
     "name": "总湿摇篮",
     "organization": "西北工业大学",
     "members": [
@@ -3500,7 +3500,7 @@
     "icpc_id": "1015339"
   },
   {
-    "team_id": "B11",
+    "id": "B11",
     "name": "最有希望的一集",
     "organization": "福建师范大学",
     "members": [
@@ -3514,7 +3514,7 @@
     ]
   },
   {
-    "team_id": "B12",
+    "id": "B12",
     "name": "扫雷爱好者",
     "organization": "浙大城市学院",
     "members": [
@@ -3529,7 +3529,7 @@
     "icpc_id": "1000891"
   },
   {
-    "team_id": "B13",
+    "id": "B13",
     "name": "拔丝地瓜",
     "organization": "华南理工大学",
     "members": [
@@ -3544,7 +3544,7 @@
     "icpc_id": "1016302"
   },
   {
-    "team_id": "B14",
+    "id": "B14",
     "name": "青青子衿，悠悠我心",
     "organization": "武汉工程大学",
     "members": [
@@ -3559,7 +3559,7 @@
     "icpc_id": "1015211"
   },
   {
-    "team_id": "B15",
+    "id": "B15",
     "name": "学军信友队3队",
     "organization": "杭州学军中学",
     "members": [
@@ -3573,7 +3573,7 @@
     ]
   },
   {
-    "team_id": "B16",
+    "id": "B16",
     "name": "今宵露宿何妨",
     "organization": "北京交通大学",
     "members": [
@@ -3588,7 +3588,7 @@
     "icpc_id": "1008094"
   },
   {
-    "team_id": "B17",
+    "id": "B17",
     "name": "银钥之门",
     "organization": "丽水学院",
     "members": [
@@ -3603,7 +3603,7 @@
     "icpc_id": "1000844"
   },
   {
-    "team_id": "B21",
+    "id": "B21",
     "name": "蓝桥春雪",
     "organization": "中国科学技术大学",
     "members": [
@@ -3618,7 +3618,7 @@
     "icpc_id": "1014283"
   },
   {
-    "team_id": "B22",
+    "id": "B22",
     "name": "食堂难民走线和园卖花",
     "organization": "南京大学",
     "members": [
@@ -3633,7 +3633,7 @@
     "icpc_id": "1008267"
   },
   {
-    "team_id": "B23",
+    "id": "B23",
     "name": "断桥雪",
     "organization": "吉林大学",
     "members": [
@@ -3647,7 +3647,7 @@
     ]
   },
   {
-    "team_id": "B24",
+    "id": "B24",
     "name": "金职1队",
     "organization": "金华职业技术大学",
     "members": [
@@ -3662,7 +3662,7 @@
     "icpc_id": "1017532"
   },
   {
-    "team_id": "B25",
+    "id": "B25",
     "name": "miku DAD",
     "organization": "天津仁爱学院",
     "members": [
@@ -3677,7 +3677,7 @@
     "icpc_id": "1014761"
   },
   {
-    "team_id": "B26",
+    "id": "B26",
     "name": "雾里看花",
     "organization": "清华大学",
     "members": [
@@ -3692,7 +3692,7 @@
     "icpc_id": "1005810"
   },
   {
-    "team_id": "B27",
+    "id": "B27",
     "name": "命名空间",
     "organization": "浙江省余姚中学",
     "members": [
@@ -3706,7 +3706,7 @@
     ]
   },
   {
-    "team_id": "B31",
+    "id": "B31",
     "name": "东北大学_出毛",
     "organization": "东北大学",
     "members": [
@@ -3721,7 +3721,7 @@
     "icpc_id": "1001582"
   },
   {
-    "team_id": "B32",
+    "id": "B32",
     "name": "炒饭梦想家",
     "organization": "浙江财经大学",
     "members": [
@@ -3736,7 +3736,7 @@
     "icpc_id": "1008516"
   },
   {
-    "team_id": "B33",
+    "id": "B33",
     "name": "趁他们睡觉偷偷训一题",
     "organization": "东北大学秦皇岛分校",
     "members": [
@@ -3751,7 +3751,7 @@
     "icpc_id": "1008198"
   },
   {
-    "team_id": "B34",
+    "id": "B34",
     "name": "我们队有人延毕才有了这次机会最后一舞",
     "organization": "大连大学",
     "members": [
@@ -3766,7 +3766,7 @@
     "icpc_id": "1014878"
   },
   {
-    "team_id": "B35",
+    "id": "B35",
     "name": "我们一起去匹诺康尼大冒险",
     "organization": "重庆移通学院",
     "members": [
@@ -3780,7 +3780,7 @@
     ]
   },
   {
-    "team_id": "B36",
+    "id": "B36",
     "name": "猫狗鱼",
     "organization": "四川大学",
     "members": [
@@ -3795,7 +3795,7 @@
     "icpc_id": "1016937"
   },
   {
-    "team_id": "B37",
+    "id": "B37",
     "name": "求求给个昆明牌牌和白毛萝莉吧我们什么都可以做的",
     "organization": "湖南科技大学",
     "members": [
@@ -3810,7 +3810,7 @@
     "icpc_id": "1005713"
   },
   {
-    "team_id": "B41",
+    "id": "B41",
     "name": "错误",
     "organization": "南京航空航天大学",
     "members": [
@@ -3824,7 +3824,7 @@
     ]
   },
   {
-    "team_id": "B42",
+    "id": "B42",
     "name": "香蕉的感觉不奇妙",
     "organization": "北京理工大学",
     "members": [
@@ -3839,7 +3839,7 @@
     "icpc_id": "1016344"
   },
   {
-    "team_id": "B43",
+    "id": "B43",
     "name": "诺曼底上岸",
     "organization": "山东大学",
     "members": [
@@ -3854,7 +3854,7 @@
     "icpc_id": "1008236"
   },
   {
-    "team_id": "B44",
+    "id": "B44",
     "name": "中山大学_二分对勾函数",
     "organization": "中山大学",
     "members": [
@@ -3869,7 +3869,7 @@
     "icpc_id": "1005622"
   },
   {
-    "team_id": "B45",
+    "id": "B45",
     "name": "杭电0队",
     "organization": "杭州电子科技大学",
     "members": [
@@ -3884,7 +3884,7 @@
     "icpc_id": "1007659"
   },
   {
-    "team_id": "B46",
+    "id": "B46",
     "name": "wc又不是正解",
     "organization": "中国计量大学",
     "members": [
@@ -3899,7 +3899,7 @@
     "icpc_id": "1008289"
   },
   {
-    "team_id": "B47",
+    "id": "B47",
     "name": "Select Capoo",
     "organization": "江苏省苏州中学校",
     "members": [
@@ -3913,7 +3913,7 @@
     ]
   },
   {
-    "team_id": "B51",
+    "id": "B51",
     "name": "你不能拿我们和那些本科队伍比",
     "organization": "宁波职业技术学院",
     "members": [
@@ -3928,7 +3928,7 @@
     "icpc_id": "1007809"
   },
   {
-    "team_id": "B52",
+    "id": "B52",
     "name": "孤高曼波",
     "organization": "福州大学",
     "members": [
@@ -3942,7 +3942,7 @@
     ]
   },
   {
-    "team_id": "B53",
+    "id": "B53",
     "name": "找到工作考上研了吗还在打A",
     "organization": "浙江农林大学",
     "members": [
@@ -3957,7 +3957,7 @@
     "icpc_id": "1016197"
   },
   {
-    "team_id": "B54",
+    "id": "B54",
     "name": "乱搞一下就对了",
     "organization": "华东交通大学",
     "members": [
@@ -3972,7 +3972,7 @@
     "icpc_id": "1004485"
   },
   {
-    "team_id": "B55",
+    "id": "B55",
     "name": "Ad Astra Abyssosque",
     "organization": "香港理工大学",
     "members": [
@@ -3987,7 +3987,7 @@
     "icpc_id": "1015036"
   },
   {
-    "team_id": "B56",
+    "id": "B56",
     "name": "别质疑我们了好吗好的乖摸摸头",
     "organization": "武汉纺织大学",
     "members": [
@@ -4001,7 +4001,7 @@
     ]
   },
   {
-    "team_id": "B57",
+    "id": "B57",
     "name": "憧憬成为膜法ACMer",
     "organization": "河海大学",
     "members": [
@@ -4016,7 +4016,7 @@
     "icpc_id": "1009988"
   },
   {
-    "team_id": "B61",
+    "id": "B61",
     "name": "粉毛大香蕉",
     "organization": "江苏科技大学",
     "members": [
@@ -4031,7 +4031,7 @@
     "icpc_id": "1005862"
   },
   {
-    "team_id": "B62",
+    "id": "B62",
     "name": "分秒易逝，V我5时",
     "organization": "浙江师范大学",
     "members": [
@@ -4046,7 +4046,7 @@
     "icpc_id": "1005645"
   },
   {
-    "team_id": "B63",
+    "id": "B63",
     "name": "饿饿饿不知道吃什么",
     "organization": "中南大学",
     "members": [
@@ -4061,7 +4061,7 @@
     "icpc_id": "1011377"
   },
   {
-    "team_id": "B64",
+    "id": "B64",
     "name": "在ACM校赛中被大一oi爷暴虐的大二蒟蒻能打xcpc吗?",
     "organization": "重庆邮电大学",
     "members": [
@@ -4076,7 +4076,7 @@
     "icpc_id": "1016961"
   },
   {
-    "team_id": "B65",
+    "id": "B65",
     "name": "重生之道",
     "organization": "惠州学院",
     "members": [
@@ -4091,7 +4091,7 @@
     "icpc_id": "1014783"
   },
   {
-    "team_id": "B66",
+    "id": "B66",
     "name": "WhiteLoneliness",
     "organization": "安徽大学",
     "members": [
@@ -4106,7 +4106,7 @@
     "icpc_id": "1018575"
   },
   {
-    "team_id": "B67",
+    "id": "B67",
     "name": "思路打开",
     "organization": "北京大学",
     "members": [
@@ -4121,7 +4121,7 @@
     "icpc_id": "1004501"
   },
   {
-    "team_id": "B71",
+    "id": "B71",
     "name": "凌空摘星",
     "organization": "湖南大学",
     "members": [
@@ -4136,7 +4136,7 @@
     "icpc_id": "1017591"
   },
   {
-    "team_id": "B72",
+    "id": "B72",
     "name": "口胡金牌题",
     "organization": "莆田学院",
     "members": [
@@ -4151,7 +4151,7 @@
     "icpc_id": "1017317"
   },
   {
-    "team_id": "B73",
+    "id": "B73",
     "name": "菠萝好吃",
     "organization": "南京邮电大学",
     "members": [
@@ -4166,7 +4166,7 @@
     "icpc_id": "1006848"
   },
   {
-    "team_id": "B74",
+    "id": "B74",
     "name": "南方科技大学-特隆赫姆",
     "organization": "南方科技大学",
     "members": [
@@ -4181,7 +4181,7 @@
     "icpc_id": "1008604"
   },
   {
-    "team_id": "B75",
+    "id": "B75",
     "name": "懒大王",
     "organization": "华中科技大学",
     "members": [
@@ -4196,7 +4196,7 @@
     "icpc_id": "1011869"
   },
   {
-    "team_id": "B76",
+    "id": "B76",
     "name": "打火匣之队",
     "organization": "浙江警官职业学院",
     "members": [
@@ -4211,7 +4211,7 @@
     "icpc_id": "1000511"
   },
   {
-    "team_id": "B77",
+    "id": "B77",
     "name": "电光火石的前奏",
     "organization": "上海交通大学",
     "members": [
@@ -4226,7 +4226,7 @@
     "icpc_id": "1005293"
   },
   {
-    "team_id": "E01",
+    "id": "E01",
     "name": "VP Expert",
     "organization": "郑州轻工业大学",
     "members": [
@@ -4241,7 +4241,7 @@
     "icpc_id": "1011000"
   },
   {
-    "team_id": "E02",
+    "id": "E02",
     "name": "WA症候群",
     "organization": "西安交通大学",
     "members": [
@@ -4256,7 +4256,7 @@
     "icpc_id": "1005663"
   },
   {
-    "team_id": "E03",
+    "id": "E03",
     "name": "风浪越大题越队",
     "organization": "青岛大学",
     "members": [
@@ -4271,7 +4271,7 @@
     "icpc_id": "1017415"
   },
   {
-    "team_id": "E04",
+    "id": "E04",
     "name": "三只菜狗的算竞梦",
     "organization": "江西理工大学南昌校区",
     "members": [
@@ -4286,7 +4286,7 @@
     "icpc_id": "1013837"
   },
   {
-    "team_id": "E05",
+    "id": "E05",
     "name": "会赢的",
     "organization": "华南师范大学",
     "members": [
@@ -4301,7 +4301,7 @@
     "icpc_id": "1002996"
   },
   {
-    "team_id": "E06",
+    "id": "E06",
     "name": "关于我的队长4级323这件事",
     "organization": "安徽农业大学",
     "members": [
@@ -4316,7 +4316,7 @@
     "icpc_id": "1019117"
   },
   {
-    "team_id": "E07",
+    "id": "E07",
     "name": "夏日影",
     "organization": "上海交通大学",
     "members": [
@@ -4331,7 +4331,7 @@
     "icpc_id": "1005292"
   },
   {
-    "team_id": "E11",
+    "id": "E11",
     "name": "白色基地",
     "organization": "中国地质大学（武汉）",
     "members": [
@@ -4346,7 +4346,7 @@
     "icpc_id": "1007994"
   },
   {
-    "team_id": "E12",
+    "id": "E12",
     "name": "打一辈子出你字母能转生为AC高手吗",
     "organization": "武汉理工大学",
     "members": [
@@ -4361,7 +4361,7 @@
     "icpc_id": "1010750"
   },
   {
-    "team_id": "E13",
+    "id": "E13",
     "name": "原来的队名太难听了所以先把这个队名填上去",
     "organization": "华东理工大学",
     "members": [
@@ -4376,7 +4376,7 @@
     "icpc_id": "1017436"
   },
   {
-    "team_id": "E14",
+    "id": "E14",
     "name": "fas de fanci",
     "organization": "山东大学（威海）",
     "members": [
@@ -4391,7 +4391,7 @@
     "icpc_id": "1012554"
   },
   {
-    "team_id": "E15",
+    "id": "E15",
     "name": "东北大学_好果汁",
     "organization": "东北大学",
     "members": [
@@ -4405,7 +4405,7 @@
     ]
   },
   {
-    "team_id": "E16",
+    "id": "E16",
     "name": "银狼",
     "organization": "鲁东大学",
     "members": [
@@ -4420,7 +4420,7 @@
     "icpc_id": "1019164"
   },
   {
-    "team_id": "E17",
+    "id": "E17",
     "name": "狼狼狼",
     "organization": "西南财经大学",
     "members": [
@@ -4435,7 +4435,7 @@
     "icpc_id": "1007807"
   },
   {
-    "team_id": "E21",
+    "id": "E21",
     "name": "想喝绪山家的药",
     "organization": "北京邮电大学",
     "members": [
@@ -4450,7 +4450,7 @@
     "icpc_id": "1016941"
   },
   {
-    "team_id": "E22",
+    "id": "E22",
     "name": "二仙桥AP的救赎",
     "organization": "成都理工大学",
     "members": [
@@ -4465,7 +4465,7 @@
     "icpc_id": "1013846"
   },
   {
-    "team_id": "E23",
+    "id": "E23",
     "name": "i * i = -1",
     "organization": "广州大学",
     "members": [
@@ -4480,7 +4480,7 @@
     "icpc_id": "1010111"
   },
   {
-    "team_id": "E24",
+    "id": "E24",
     "name": "ICPC杭州简直就是一个乙游大世界！",
     "organization": "上海理工大学",
     "members": [
@@ -4494,7 +4494,7 @@
     ]
   },
   {
-    "team_id": "E25",
+    "id": "E25",
     "name": "樱之重生",
     "organization": "济南大学",
     "members": [
@@ -4509,7 +4509,7 @@
     "icpc_id": "1017759"
   },
   {
-    "team_id": "E26",
+    "id": "E26",
     "name": "积极向上，到处睡觉",
     "organization": "安徽工业大学",
     "members": [
@@ -4524,7 +4524,7 @@
     "icpc_id": "1014232"
   },
   {
-    "team_id": "E27",
+    "id": "E27",
     "name": "Cheeky Chubbies",
     "organization": "香港大学",
     "members": [
@@ -4539,7 +4539,7 @@
     "icpc_id": "1010203"
   },
   {
-    "team_id": "E31",
+    "id": "E31",
     "name": "vivo50",
     "organization": "浙江广厦建设职业技术大学",
     "members": [
@@ -4554,7 +4554,7 @@
     "icpc_id": "1008523"
   },
   {
-    "team_id": "E32",
+    "id": "E32",
     "name": "三位一体",
     "organization": "辽宁大学",
     "members": [
@@ -4569,7 +4569,7 @@
     "icpc_id": "1014912"
   },
   {
-    "team_id": "E33",
+    "id": "E33",
     "name": "夜曲",
     "organization": "湘潭大学",
     "members": [
@@ -4584,7 +4584,7 @@
     "icpc_id": "1006027"
   },
   {
-    "team_id": "E34",
+    "id": "E34",
     "name": "我有一个AC梦",
     "organization": "新疆大学",
     "members": [
@@ -4599,7 +4599,7 @@
     "icpc_id": "1013840"
   },
   {
-    "team_id": "E35",
+    "id": "E35",
     "name": "南方科技大学-利贝雷茨",
     "organization": "南方科技大学",
     "members": [
@@ -4614,7 +4614,7 @@
     "icpc_id": "1008605"
   },
   {
-    "team_id": "E36",
+    "id": "E36",
     "name": "考研择校考察队",
     "organization": "武汉商学院",
     "members": [
@@ -4629,7 +4629,7 @@
     "icpc_id": "1017476"
   },
   {
-    "team_id": "E37",
+    "id": "E37",
     "name": "温大二队",
     "organization": "温州大学",
     "members": [
@@ -4643,7 +4643,7 @@
     ]
   },
   {
-    "team_id": "E41",
+    "id": "E41",
     "name": "橙子往昔",
     "organization": "河南理工大学",
     "members": [
@@ -4658,7 +4658,7 @@
     "icpc_id": "1008114"
   },
   {
-    "team_id": "E42",
+    "id": "E42",
     "name": "残差连接",
     "organization": "华中农业大学",
     "members": [
@@ -4673,7 +4673,7 @@
     "icpc_id": "1011012"
   },
   {
-    "team_id": "E43",
+    "id": "E43",
     "name": "自信，沉着，冷静。",
     "organization": "兰州大学",
     "members": [
@@ -4688,7 +4688,7 @@
     "icpc_id": "1015766"
   },
   {
-    "team_id": "E44",
+    "id": "E44",
     "name": "签不来到怎么办吧",
     "organization": "重庆大学",
     "members": [
@@ -4703,7 +4703,7 @@
     "icpc_id": "1015642"
   },
   {
-    "team_id": "E45",
+    "id": "E45",
     "name": "阿尔吉侬",
     "organization": "山西大学",
     "members": [
@@ -4718,7 +4718,7 @@
     "icpc_id": "1016844"
   },
   {
-    "team_id": "E46",
+    "id": "E46",
     "name": "仨人成行",
     "organization": "北京大学",
     "members": [
@@ -4733,7 +4733,7 @@
     "icpc_id": "1004519"
   },
   {
-    "team_id": "E47",
+    "id": "E47",
     "name": "AutoC++",
     "organization": "西南大学",
     "members": [
@@ -4748,7 +4748,7 @@
     "icpc_id": "1008241"
   },
   {
-    "team_id": "E51",
+    "id": "E51",
     "name": "传奇援桌骑士0x0d00",
     "organization": "厦门大学",
     "members": [
@@ -4763,7 +4763,7 @@
     "icpc_id": "1012725"
   },
   {
-    "team_id": "E52",
+    "id": "E52",
     "name": "三唐大闹 icpc",
     "organization": "上海科技大学",
     "members": [
@@ -4777,7 +4777,7 @@
     ]
   },
   {
-    "team_id": "E53",
+    "id": "E53",
     "name": "阿尔法",
     "organization": "东北大学秦皇岛分校",
     "members": [
@@ -4792,7 +4792,7 @@
     "icpc_id": "1008217"
   },
   {
-    "team_id": "E54",
+    "id": "E54",
     "name": "重生之我是原神高手",
     "organization": "浙江中医药大学",
     "members": [
@@ -4807,7 +4807,7 @@
     "icpc_id": "1015437"
   },
   {
-    "team_id": "E55",
+    "id": "E55",
     "name": "菜狗要带可达鸭去西湖游泳",
     "organization": "长安大学",
     "members": [
@@ -4822,7 +4822,7 @@
     "icpc_id": "1006121"
   },
   {
-    "team_id": "E56",
+    "id": "E56",
     "name": "这次一定AC",
     "organization": "海南大学",
     "members": [
@@ -4837,7 +4837,7 @@
     "icpc_id": "1006867"
   },
   {
-    "team_id": "E57",
+    "id": "E57",
     "name": "Ulterior Motive",
     "organization": "云南大学",
     "members": [
@@ -4852,7 +4852,7 @@
     "icpc_id": "1012910"
   },
   {
-    "team_id": "E61",
+    "id": "E61",
     "name": "SDU-TCS",
     "organization": "山东大学",
     "members": [
@@ -4867,7 +4867,7 @@
     "icpc_id": "1008690"
   },
   {
-    "team_id": "E62",
+    "id": "E62",
     "name": "雍正王朝老太医",
     "organization": "四川大学",
     "members": [
@@ -4881,7 +4881,7 @@
     ]
   },
   {
-    "team_id": "E63",
+    "id": "E63",
     "name": "幼稚原",
     "organization": "河南农业大学",
     "members": [
@@ -4895,7 +4895,7 @@
     ]
   },
   {
-    "team_id": "E64",
+    "id": "E64",
     "name": "帮帮我，鲍汁锅！",
     "organization": "南京理工大学",
     "members": [
@@ -4910,7 +4910,7 @@
     "icpc_id": "1005199"
   },
   {
-    "team_id": "E65",
+    "id": "E65",
     "name": "老九农",
     "organization": "西北农林科技大学",
     "members": [
@@ -4925,7 +4925,7 @@
     "icpc_id": "1017050"
   },
   {
-    "team_id": "E66",
+    "id": "E66",
     "name": "中山大学_可燃乌龙茶",
     "organization": "中山大学",
     "members": [
@@ -4940,7 +4940,7 @@
     "icpc_id": "1005281"
   },
   {
-    "team_id": "E67",
+    "id": "E67",
     "name": "打饿了吃隔壁桌",
     "organization": "北京理工大学",
     "members": [
@@ -4955,7 +4955,7 @@
     "icpc_id": "1016345"
   },
   {
-    "team_id": "E71",
+    "id": "E71",
     "name": "物之不齐，物之情也",
     "organization": "信息工程大学",
     "members": [
@@ -4970,7 +4970,7 @@
     "icpc_id": "1014149"
   },
   {
-    "team_id": "E72",
+    "id": "E72",
     "name": "玛卡巴卡和它的秘密花园",
     "organization": "中南民族大学",
     "members": [
@@ -4985,7 +4985,7 @@
     "icpc_id": "1013993"
   },
   {
-    "team_id": "E73",
+    "id": "E73",
     "name": "艰难依然坚持",
     "organization": "齐鲁工业大学",
     "members": [
@@ -4999,7 +4999,7 @@
     ]
   },
   {
-    "team_id": "E74",
+    "id": "E74",
     "name": "飞带长队",
     "organization": "浙江省衢州第二中学",
     "members": [
@@ -5013,7 +5013,7 @@
     ]
   },
   {
-    "team_id": "E75",
+    "id": "E75",
     "name": "Poetry of The Day After",
     "organization": "浙江万里学院",
     "members": [
@@ -5028,7 +5028,7 @@
     "icpc_id": "1010177"
   },
   {
-    "team_id": "E76",
+    "id": "E76",
     "name": "武汉希区柯克亲手操办邹知秋退役仪式",
     "organization": "华中科技大学",
     "members": [
@@ -5043,7 +5043,7 @@
     "icpc_id": "1017511"
   },
   {
-    "team_id": "E77",
+    "id": "E77",
     "name": "ZJUT11",
     "organization": "浙江工业大学",
     "members": [
@@ -5058,7 +5058,7 @@
     "icpc_id": "1010004"
   },
   {
-    "team_id": "A01",
+    "id": "A01",
     "name": "低语的月亮",
     "organization": "中央民族大学",
     "members": [
@@ -5073,7 +5073,7 @@
     "icpc_id": "1015350"
   },
   {
-    "team_id": "A02",
+    "id": "A02",
     "name": "躺在沙发上变成没知觉的植物沉入泥中蝶泳",
     "organization": "北京大学",
     "members": [
@@ -5088,7 +5088,7 @@
     "icpc_id": "1004518"
   },
   {
-    "team_id": "A03",
+    "id": "A03",
     "name": "中山大学_cutelyou",
     "organization": "中山大学",
     "members": [
@@ -5102,7 +5102,7 @@
     ]
   },
   {
-    "team_id": "A04",
+    "id": "A04",
     "name": "对了吗？如队",
     "organization": "北京邮电大学",
     "members": [
@@ -5117,7 +5117,7 @@
     "icpc_id": "1009459"
   },
   {
-    "team_id": "A05",
+    "id": "A05",
     "name": "铁逝二度",
     "organization": "中国海洋大学",
     "members": [
@@ -5132,7 +5132,7 @@
     "icpc_id": "1008116"
   },
   {
-    "team_id": "A06",
+    "id": "A06",
     "name": "Wonder of U",
     "organization": "浙江万里学院",
     "members": [
@@ -5147,7 +5147,7 @@
     "icpc_id": "1010176"
   },
   {
-    "team_id": "A07",
+    "id": "A07",
     "name": "极光队",
     "organization": "华为技术有限公司",
     "members": [
@@ -5161,7 +5161,7 @@
     ]
   },
   {
-    "team_id": "A11",
+    "id": "A11",
     "name": "一码归一码",
     "organization": "北京林业大学",
     "members": [
@@ -5176,7 +5176,7 @@
     "icpc_id": "1006833"
   },
   {
-    "team_id": "A12",
+    "id": "A12",
     "name": "锐笔速写",
     "organization": "阜阳师范大学",
     "members": [
@@ -5190,7 +5190,7 @@
     ]
   },
   {
-    "team_id": "A13",
+    "id": "A13",
     "name": "哈理工10队HZ",
     "organization": "哈尔滨理工大学",
     "members": [
@@ -5205,7 +5205,7 @@
     "icpc_id": "1007266"
   },
   {
-    "team_id": "A14",
+    "id": "A14",
     "name": "初始之音，响彻未来",
     "organization": "江西理工大学",
     "members": [
@@ -5220,7 +5220,7 @@
     "icpc_id": "1009161"
   },
   {
-    "team_id": "A15",
+    "id": "A15",
     "name": "学海无涯，回头是岸",
     "organization": "复旦大学",
     "members": [
@@ -5235,7 +5235,7 @@
     "icpc_id": "1013139"
   },
   {
-    "team_id": "A16",
+    "id": "A16",
     "name": "你的择路人",
     "organization": "北京师范大学-香港浸会大学联合国际学院",
     "members": [
@@ -5249,7 +5249,7 @@
     ]
   },
   {
-    "team_id": "A17",
+    "id": "A17",
     "name": "别急",
     "organization": "台州学院",
     "members": [
@@ -5264,7 +5264,7 @@
     "icpc_id": "1005996"
   },
   {
-    "team_id": "A21",
+    "id": "A21",
     "name": "Must be the right",
     "organization": "云南大学",
     "members": [
@@ -5279,7 +5279,7 @@
     "icpc_id": "1014312"
   },
   {
-    "team_id": "A22",
+    "id": "A22",
     "name": "今亦求金",
     "organization": "浙江工业大学",
     "members": [
@@ -5294,7 +5294,7 @@
     "icpc_id": "1009339"
   },
   {
-    "team_id": "A23",
+    "id": "A23",
     "name": "东北大学_十三的全排列",
     "organization": "东北大学",
     "members": [
@@ -5309,7 +5309,7 @@
     "icpc_id": "1001592"
   },
   {
-    "team_id": "A24",
+    "id": "A24",
     "name": "原始人，起洞！",
     "organization": "齐鲁工业大学",
     "members": [
@@ -5324,7 +5324,7 @@
     "icpc_id": "1007473"
   },
   {
-    "team_id": "A25",
+    "id": "A25",
     "name": "托腮",
     "organization": "浙江大学",
     "members": [
@@ -5338,7 +5338,7 @@
     ]
   },
   {
-    "team_id": "A26",
+    "id": "A26",
     "name": "Oops",
     "organization": "香港科技大学",
     "members": [
@@ -5353,7 +5353,7 @@
     "icpc_id": "1015062"
   },
   {
-    "team_id": "A27",
+    "id": "A27",
     "name": "AAA蜜雪冰城代购",
     "organization": "浙江师范大学",
     "members": [
@@ -5367,7 +5367,7 @@
     ]
   },
   {
-    "team_id": "A31",
+    "id": "A31",
     "name": "我打铁牌？真的假的？",
     "organization": "南京大学",
     "members": [
@@ -5382,7 +5382,7 @@
     "icpc_id": "1008268"
   },
   {
-    "team_id": "A32",
+    "id": "A32",
     "name": "夏日青空",
     "organization": "浙大城市学院",
     "members": [
@@ -5397,7 +5397,7 @@
     "icpc_id": "1000892"
   },
   {
-    "team_id": "A33",
+    "id": "A33",
     "name": "和平讨论不带节奏",
     "organization": "华中科技大学",
     "members": [
@@ -5412,7 +5412,7 @@
     "icpc_id": "1009562"
   },
   {
-    "team_id": "A34",
+    "id": "A34",
     "name": "与星尘的握手",
     "organization": "广西大学",
     "members": [
@@ -5427,7 +5427,7 @@
     "icpc_id": "1007847"
   },
   {
-    "team_id": "A35",
+    "id": "A35",
     "name": "南航猫猫头（队长十年单身换区域赛铜牌版）",
     "organization": "南京航空航天大学",
     "members": [
@@ -5442,7 +5442,7 @@
     "icpc_id": "1010889"
   },
   {
-    "team_id": "A36",
+    "id": "A36",
     "name": "打xcpc不喊我",
     "organization": "华南理工大学",
     "members": [
@@ -5457,7 +5457,7 @@
     "icpc_id": "1006208"
   },
   {
-    "team_id": "A37",
+    "id": "A37",
     "name": "蓝桥杯梦之队",
     "organization": "重庆邮电大学",
     "members": [
@@ -5472,7 +5472,7 @@
     "icpc_id": "1015534"
   },
   {
-    "team_id": "A41",
+    "id": "A41",
     "name": "帅哥队长还在征婚QQ2216541094",
     "organization": "哈尔滨工业大学（威海）",
     "members": [
@@ -5487,7 +5487,7 @@
     "icpc_id": "1005976"
   },
   {
-    "team_id": "A42",
+    "id": "A42",
     "name": "请你给个牌子，我什么都可以做",
     "organization": "新疆大学",
     "members": [
@@ -5502,7 +5502,7 @@
     "icpc_id": "1007954"
   },
   {
-    "team_id": "A43",
+    "id": "A43",
     "name": "找不到队友",
     "organization": "广东培正学院",
     "members": [
@@ -5517,7 +5517,7 @@
     "icpc_id": "1019683"
   },
   {
-    "team_id": "A44",
+    "id": "A44",
     "name": "重生之我在哈工深打ACM",
     "organization": "哈尔滨工业大学（深圳）",
     "members": [
@@ -5532,7 +5532,7 @@
     "icpc_id": "1018227"
   },
   {
-    "team_id": "A45",
+    "id": "A45",
     "name": "初心",
     "organization": "香港城市大学",
     "members": [
@@ -5547,7 +5547,7 @@
     "icpc_id": "1009168"
   },
   {
-    "team_id": "A46",
+    "id": "A46",
     "name": "带带我，我也会挂名",
     "organization": "浙江理工大学",
     "members": [
@@ -5562,7 +5562,7 @@
     "icpc_id": "1014882"
   },
   {
-    "team_id": "A47",
+    "id": "A47",
     "name": "卡批炉批和穹批",
     "organization": "北京理工大学",
     "members": [
@@ -5577,7 +5577,7 @@
     "icpc_id": "1016347"
   },
   {
-    "team_id": "A51",
+    "id": "A51",
     "name": "退休中灯再就业",
     "organization": "中国科学技术大学",
     "members": [
@@ -5591,7 +5591,7 @@
     ]
   },
   {
-    "team_id": "A52",
+    "id": "A52",
     "name": "清纯白毛小萝莉",
     "organization": "山东理工大学",
     "members": [
@@ -5606,7 +5606,7 @@
     "icpc_id": "1006912"
   },
   {
-    "team_id": "A53",
+    "id": "A53",
     "name": "我们只要敲代码就可以了，可是测评机要考虑的事情就多了",
     "organization": "浙江工业职业技术学院",
     "members": [
@@ -5621,7 +5621,7 @@
     "icpc_id": "1010032"
   },
   {
-    "team_id": "A54",
+    "id": "A54",
     "name": "西西弗斯",
     "organization": "东南大学",
     "members": [
@@ -5635,7 +5635,7 @@
     ]
   },
   {
-    "team_id": "A55",
+    "id": "A55",
     "name": "拼搏百天，我要上天津大学",
     "organization": "天津大学",
     "members": [
@@ -5650,7 +5650,7 @@
     "icpc_id": "1011356"
   },
   {
-    "team_id": "A56",
+    "id": "A56",
     "name": "我爱杭师",
     "organization": "长春理工大学",
     "members": [
@@ -5665,7 +5665,7 @@
     "icpc_id": "1015313"
   },
   {
-    "team_id": "A57",
+    "id": "A57",
     "name": "大鸟ZigZigZag",
     "organization": "中南大学",
     "members": [
@@ -5680,7 +5680,7 @@
     "icpc_id": "1011374"
   },
   {
-    "team_id": "A61",
+    "id": "A61",
     "name": "训练两年半，何日上绿名",
     "organization": "湘潭大学",
     "members": [
@@ -5695,7 +5695,7 @@
     "icpc_id": "1006028"
   },
   {
-    "team_id": "A62",
+    "id": "A62",
     "name": "狗不理包子",
     "organization": "河南大学",
     "members": [
@@ -5710,7 +5710,7 @@
     "icpc_id": "1005655"
   },
   {
-    "team_id": "A63",
+    "id": "A63",
     "name": "啥",
     "organization": "中国科学院大学",
     "members": [
@@ -5725,7 +5725,7 @@
     "icpc_id": "1015489"
   },
   {
-    "team_id": "A64",
+    "id": "A64",
     "name": "jump！！！！",
     "organization": "广东工业大学",
     "members": [
@@ -5740,7 +5740,7 @@
     "icpc_id": "1009925"
   },
   {
-    "team_id": "A65",
+    "id": "A65",
     "name": "牛战士的AK之梦",
     "organization": "西北工业大学",
     "members": [
@@ -5755,7 +5755,7 @@
     "icpc_id": "1015338"
   },
   {
-    "team_id": "A66",
+    "id": "A66",
     "name": "不拿牌就不能守护你，拿起牌就不能拥抱你",
     "organization": "浙江农林大学",
     "members": [
@@ -5770,7 +5770,7 @@
     "icpc_id": "1016202"
   },
   {
-    "team_id": "A67",
+    "id": "A67",
     "name": "我我我我我我",
     "organization": "上海理工大学",
     "members": [

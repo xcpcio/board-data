@@ -1,6 +1,6 @@
 [
   {
-    "team_id": "1",
+    "id": "1",
     "name": "SYSU_CodeChant",
     "organization": "Zhongshan (Sun Yat-sen) University",
     "group": [
@@ -9,7 +9,7 @@
     "icpc_id": "439935"
   },
   {
-    "team_id": "2",
+    "id": "2",
     "name": "ORION_PIE",
     "organization": "Peking University",
     "group": [
@@ -18,7 +18,7 @@
     "icpc_id": "434339"
   },
   {
-    "team_id": "3",
+    "id": "3",
     "name": "Play Energy",
     "organization": "The Chinese University of Hong Kong",
     "group": [
@@ -27,7 +27,7 @@
     "icpc_id": "440512"
   },
   {
-    "team_id": "4",
+    "id": "4",
     "name": "UESTC_Beijing_To_HongKong",
     "organization": "University of Electronic Science and Technology of China",
     "group": [
@@ -36,7 +36,7 @@
     "icpc_id": "413886"
   },
   {
-    "team_id": "5",
+    "id": "5",
     "name": "GDUT_Tepig gogogo",
     "organization": "Guangdong University of Technology",
     "group": [
@@ -45,7 +45,7 @@
     "icpc_id": "421956"
   },
   {
-    "team_id": "6",
+    "id": "6",
     "name": "Go go = new Sky(ground);",
     "organization": "South China University of Technology",
     "group": [
@@ -54,7 +54,7 @@
     "icpc_id": "414124"
   },
   {
-    "team_id": "7",
+    "id": "7",
     "name": "Rescue the Mushroom!",
     "organization": "Hong Kong University of Science and Technology",
     "group": [
@@ -63,7 +63,7 @@
     "icpc_id": "437447"
   },
   {
-    "team_id": "8",
+    "id": "8",
     "name": "Soha",
     "organization": "South China University of Technology",
     "group": [
@@ -72,7 +72,7 @@
     "icpc_id": "420719"
   },
   {
-    "team_id": "9",
+    "id": "9",
     "name": "rbqrbq",
     "organization": "Xi'an Jiaotong University",
     "group": [
@@ -81,7 +81,7 @@
     "icpc_id": "416898"
   },
   {
-    "team_id": "10",
+    "id": "10",
     "name": "guet_hongkong_01",
     "organization": "Guilin University of Electronic Technology",
     "group": [
@@ -90,7 +90,7 @@
     "icpc_id": "422045"
   },
   {
-    "team_id": "11",
+    "id": "11",
     "name": "SUSTech_Zwolle",
     "organization": "Southern University of Science and Technology",
     "group": [
@@ -99,7 +99,7 @@
     "icpc_id": "425233"
   },
   {
-    "team_id": "12",
+    "id": "12",
     "name": "VS Code Delicious",
     "organization": "Renmin University of China",
     "group": [
@@ -108,7 +108,7 @@
     "icpc_id": "412890"
   },
   {
-    "team_id": "13",
+    "id": "13",
     "name": "The Affiliated High School of SCNU",
     "organization": "The Affiliated High School of SCNU",
     "group": [
@@ -116,7 +116,7 @@
     ]
   },
   {
-    "team_id": "14",
+    "id": "14",
     "name": "Yakimochi",
     "organization": "Beijing University of Posts and Telecommunications",
     "group": [
@@ -125,7 +125,7 @@
     "icpc_id": "421744"
   },
   {
-    "team_id": "15",
+    "id": "15",
     "name": "Think of a team name 8",
     "organization": "Beijing University of Chemical Technology",
     "group": [
@@ -134,7 +134,7 @@
     "icpc_id": "421843"
   },
   {
-    "team_id": "16",
+    "id": "16",
     "name": "Third Blood",
     "organization": "Hunan University",
     "group": [
@@ -143,7 +143,7 @@
     "icpc_id": "422654"
   },
   {
-    "team_id": "17",
+    "id": "17",
     "name": "No AC No Life",
     "organization": "City University of Hong Kong",
     "group": [
@@ -152,7 +152,7 @@
     "icpc_id": "439361"
   },
   {
-    "team_id": "18",
+    "id": "18",
     "name": "SUSTech_Emmeloord",
     "organization": "Southern University of Science and Technology",
     "group": [
@@ -161,7 +161,7 @@
     "icpc_id": "422540"
   },
   {
-    "team_id": "19",
+    "id": "19",
     "name": "cugb_HongKong",
     "organization": "China University of Geosciences, Beijing",
     "group": [
@@ -170,7 +170,7 @@
     "icpc_id": "412690"
   },
   {
-    "team_id": "20",
+    "id": "20",
     "name": "GDUT_light at dawn",
     "organization": "Guangdong University of Technology",
     "group": [
@@ -179,7 +179,7 @@
     "icpc_id": "421957"
   },
   {
-    "team_id": "21",
+    "id": "21",
     "name": "wow",
     "organization": "Xi'an Jiaotong University",
     "group": [
@@ -188,7 +188,7 @@
     "icpc_id": "420607"
   },
   {
-    "team_id": "22",
+    "id": "22",
     "name": "team4",
     "organization": "Hong Kong University of Science and Technology",
     "group": [
@@ -197,7 +197,7 @@
     "icpc_id": "437444"
   },
   {
-    "team_id": "23",
+    "id": "23",
     "name": "DeDeRong_SCNU_CS",
     "organization": "South China Normal University",
     "group": [
@@ -206,7 +206,7 @@
     "icpc_id": "427964"
   },
   {
-    "team_id": "24",
+    "id": "24",
     "name": "Go! Pikachu",
     "organization": "Renmin University of China",
     "group": [
@@ -215,7 +215,7 @@
     "icpc_id": "412891"
   },
   {
-    "team_id": "25",
+    "id": "25",
     "name": "UESTC_Florid",
     "organization": "University of Electronic Science and Technology of China",
     "group": [
@@ -224,7 +224,7 @@
     "icpc_id": "418784"
   },
   {
-    "team_id": "26",
+    "id": "26",
     "name": "HKPU01",
     "organization": "Hong Kong Polytechnic University",
     "group": [
@@ -233,7 +233,7 @@
     "icpc_id": "438120"
   },
   {
-    "team_id": "27",
+    "id": "27",
     "name": "Triple W",
     "organization": "City University of Hong Kong",
     "group": [
@@ -242,7 +242,7 @@
     "icpc_id": "439362"
   },
   {
-    "team_id": "28",
+    "id": "28",
     "name": "No Response",
     "organization": "University of Hong Kong",
     "group": [
@@ -251,7 +251,7 @@
     "icpc_id": "419258"
   },
   {
-    "team_id": "29",
+    "id": "29",
     "name": "Shenzhen Middle School",
     "organization": "Shenzhen Middle School",
     "group": [
@@ -259,7 +259,7 @@
     ]
   },
   {
-    "team_id": "30",
+    "id": "30",
     "name": "normally WA",
     "organization": "Nankai University",
     "group": [
@@ -268,7 +268,7 @@
     "icpc_id": "423074"
   },
   {
-    "team_id": "31",
+    "id": "31",
     "name": "ReturnVoid",
     "organization": "Hong Kong Polytechnic University",
     "group": [
@@ -277,7 +277,7 @@
     "icpc_id": "438121"
   },
   {
-    "team_id": "32",
+    "id": "32",
     "name": "404 Accepted Not Found",
     "organization": "The Chinese University of Hong Kong",
     "group": [
@@ -286,7 +286,7 @@
     "icpc_id": "440514"
   },
   {
-    "team_id": "33",
+    "id": "33",
     "name": "Planting vegetables",
     "organization": "Guangdong University of Foreign Studies",
     "group": [
@@ -295,7 +295,7 @@
     "icpc_id": "414314"
   },
   {
-    "team_id": "34",
+    "id": "34",
     "name": "Newbie",
     "organization": "University of Macau",
     "group": [
@@ -304,7 +304,7 @@
     "icpc_id": "443394"
   },
   {
-    "team_id": "35",
+    "id": "35",
     "name": "Balloon Collector",
     "organization": "City University of Hong Kong",
     "group": [
@@ -313,7 +313,7 @@
     "icpc_id": "439363"
   },
   {
-    "team_id": "36",
+    "id": "36",
     "name": "Monster of Ying",
     "organization": "Southwest University of Science and Technology",
     "group": [
@@ -322,7 +322,7 @@
     "icpc_id": "421842"
   },
   {
-    "team_id": "37",
+    "id": "37",
     "name": "YoYo",
     "organization": "University of Macau",
     "group": [
@@ -331,7 +331,7 @@
     "icpc_id": "443393"
   },
   {
-    "team_id": "38",
+    "id": "38",
     "name": "The View is Good",
     "organization": "The Hang Seng University of Hong Kong",
     "group": [

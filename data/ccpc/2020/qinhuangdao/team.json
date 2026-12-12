@@ -9,7 +9,7 @@
     "name": "代码养生学",
     "official": 1,
     "organization": "北京大学",
-    "team_id": "T003"
+    "id": "T003"
   },
   {
     "coach": "罗国杰",
@@ -21,7 +21,7 @@
     "name": "好丽友派",
     "official": 1,
     "organization": "北京大学",
-    "team_id": "T004"
+    "id": "T004"
   },
   {
     "coach": "罗国杰",
@@ -33,7 +33,7 @@
     "name": "校门外歪脖树上的鸽子",
     "official": 1,
     "organization": "北京大学",
-    "team_id": "T005"
+    "id": "T005"
   },
   {
     "coach": "张玉清",
@@ -45,7 +45,7 @@
     "name": "不a也罢",
     "official": 1,
     "organization": "中国地质大学（北京）",
-    "team_id": "T006"
+    "id": "T006"
   },
   {
     "coach": "刘高军",
@@ -57,7 +57,7 @@
     "name": "皇家击剑协会",
     "official": 1,
     "organization": "北方工业大学",
-    "team_id": "T008"
+    "id": "T008"
   },
   {
     "coach": "宋友",
@@ -69,7 +69,7 @@
     "name": "奔跑的小菜鸡",
     "official": 1,
     "organization": "北京航空航天大学",
-    "team_id": "T009"
+    "id": "T009"
   },
   {
     "coach": "宋友",
@@ -81,7 +81,7 @@
     "name": "铲车人",
     "official": 1,
     "organization": "北京航空航天大学",
-    "team_id": "T010"
+    "id": "T010"
   },
   {
     "coach": "宋友",
@@ -93,7 +93,7 @@
     "name": "地址过低",
     "official": 1,
     "organization": "北京航空航天大学",
-    "team_id": "T011"
+    "id": "T011"
   },
   {
     "coach": "鲁静轩",
@@ -105,7 +105,7 @@
     "name": "董学姐带我们吃海底捞",
     "official": 1,
     "organization": "北华大学",
-    "team_id": "T012"
+    "id": "T012"
   },
   {
     "coach": "曹洪宇",
@@ -117,7 +117,7 @@
     "name": "全体起立",
     "official": 1,
     "organization": "北华大学",
-    "team_id": "T013"
+    "id": "T013"
   },
   {
     "coach": "刘勇",
@@ -128,7 +128,7 @@
     ],
     "name": "AC亩产一千八",
     "organization": "北京化工大学",
-    "team_id": "T019",
+    "id": "T019",
     "unofficial": 1
   },
   {
@@ -141,7 +141,7 @@
     "name": "啊这",
     "official": 1,
     "organization": "北京化工大学",
-    "team_id": "T020"
+    "id": "T020"
   },
   {
     "coach": "彭冰",
@@ -153,7 +153,7 @@
     "name": "超哥数据库过了吗",
     "official": 1,
     "organization": "北京化工大学",
-    "team_id": "T021"
+    "id": "T021"
   },
   {
     "coach": "刘勇",
@@ -164,7 +164,7 @@
     ],
     "name": "飞快地爬",
     "organization": "北京化工大学",
-    "team_id": "T022",
+    "id": "T022",
     "unofficial": 1
   },
   {
@@ -176,7 +176,7 @@
     ],
     "name": "三傻大闹北化",
     "organization": "北京化工大学",
-    "team_id": "T023",
+    "id": "T023",
     "unofficial": 1
   },
   {
@@ -189,7 +189,7 @@
     "name": "AC马",
     "official": 1,
     "organization": "北京交通大学",
-    "team_id": "T024"
+    "id": "T024"
   },
   {
     "coach": "许华婷",
@@ -200,7 +200,7 @@
     ],
     "name": "被题AK",
     "organization": "北京交通大学",
-    "team_id": "T025",
+    "id": "T025",
     "unofficial": 1
   },
   {
@@ -213,7 +213,7 @@
     "name": "崂山啤酒酒花",
     "official": 1,
     "organization": "北京交通大学",
-    "team_id": "T026"
+    "id": "T026"
   },
   {
     "coach": "史继筠",
@@ -225,7 +225,7 @@
     "name": "阿咆变节biu",
     "official": 1,
     "organization": "北京理工大学",
-    "team_id": "T027"
+    "id": "T027"
   },
   {
     "coach": "林永钢",
@@ -237,7 +237,7 @@
     "name": "马拉车拉马",
     "official": 1,
     "organization": "北京理工大学",
-    "team_id": "T028"
+    "id": "T028"
   },
   {
     "coach": "徐艳艳",
@@ -248,7 +248,7 @@
     ],
     "name": "北林幻想机场",
     "organization": "北京林业大学",
-    "team_id": "T029",
+    "id": "T029",
     "unofficial": 1
   },
   {
@@ -261,7 +261,7 @@
     "name": "北林三十八队",
     "official": 1,
     "organization": "北京林业大学",
-    "team_id": "T030"
+    "id": "T030"
   },
   {
     "coach": "徐艳艳",
@@ -273,7 +273,7 @@
     "name": "打铁自身也不硬",
     "official": 1,
     "organization": "北京林业大学",
-    "team_id": "T031"
+    "id": "T031"
   },
   {
     "coach": "徐鹏飞",
@@ -285,7 +285,7 @@
     "name": "快乐水",
     "official": 1,
     "organization": "北京师范大学",
-    "team_id": "T034"
+    "id": "T034"
   },
   {
     "coach": "徐鹏飞",
@@ -296,7 +296,7 @@
     ],
     "name": "人菜瘾大",
     "organization": "北京师范大学",
-    "team_id": "T035",
+    "id": "T035",
     "unofficial": 1
   },
   {
@@ -309,7 +309,7 @@
     "name": "水人波高地",
     "official": 1,
     "organization": "北京师范大学",
-    "team_id": "T036"
+    "id": "T036"
   },
   {
     "coach": "徐鹏飞",
@@ -321,7 +321,7 @@
     "name": "想要一个牌子x",
     "official": 1,
     "organization": "北京师范大学",
-    "team_id": "T037"
+    "id": "T037"
   },
   {
     "coach": "牟永敏",
@@ -333,7 +333,7 @@
     "name": "花咲川学院队",
     "official": 1,
     "organization": "北京信息科技大学",
-    "team_id": "T039"
+    "id": "T039"
   },
   {
     "coach": "杨亚",
@@ -344,7 +344,7 @@
     ],
     "name": "0x424E4453",
     "organization": "北京邮电大学",
-    "team_id": "T040",
+    "id": "T040",
     "unofficial": 1
   },
   {
@@ -356,7 +356,7 @@
     ],
     "name": "孤天里的鹤",
     "organization": "北京邮电大学",
-    "team_id": "T041",
+    "id": "T041",
     "unofficial": 1
   },
   {
@@ -368,7 +368,7 @@
     ],
     "name": "鸿蒙",
     "organization": "北京邮电大学",
-    "team_id": "T042",
+    "id": "T042",
     "unofficial": 1
   },
   {
@@ -381,7 +381,7 @@
     "name": "极限过题",
     "official": 1,
     "organization": "北京邮电大学",
-    "team_id": "T043"
+    "id": "T043"
   },
   {
     "coach": "杨亚",
@@ -392,7 +392,7 @@
     ],
     "name": "见到你很高兴",
     "organization": "北京邮电大学",
-    "team_id": "T044",
+    "id": "T044",
     "unofficial": 1
   },
   {
@@ -405,7 +405,7 @@
     "name": "三只蒟蒻",
     "official": 1,
     "organization": "北京邮电大学",
-    "team_id": "T045"
+    "id": "T045"
   },
   {
     "coach": "杨亚",
@@ -417,7 +417,7 @@
     "name": "沙河软件园",
     "official": 1,
     "organization": "北京邮电大学",
-    "team_id": "T046"
+    "id": "T046"
   },
   {
     "coach": "杨亚",
@@ -428,7 +428,7 @@
     ],
     "name": "无限键制",
     "organization": "北京邮电大学",
-    "team_id": "T047",
+    "id": "T047",
     "unofficial": 1
   },
   {
@@ -440,7 +440,7 @@
     ],
     "name": "咸鱼GO",
     "organization": "北京邮电大学",
-    "team_id": "T048",
+    "id": "T048",
     "unofficial": 1
   },
   {
@@ -452,7 +452,7 @@
     ],
     "name": "幸福安心养老所",
     "organization": "北京邮电大学",
-    "team_id": "T049",
+    "id": "T049",
     "unofficial": 1
   },
   {
@@ -464,7 +464,7 @@
     ],
     "name": "东风",
     "organization": "常熟理工学院",
-    "team_id": "T051",
+    "id": "T051",
     "unofficial": 1
   },
   {
@@ -477,7 +477,7 @@
     "name": "我爱吃炸鸡",
     "official": 1,
     "organization": "常熟理工学院",
-    "team_id": "T052"
+    "id": "T052"
   },
   {
     "coach": "张萌洁",
@@ -489,7 +489,7 @@
     "name": "OFFLINE",
     "official": 1,
     "organization": "电子科技大学",
-    "team_id": "T054"
+    "id": "T054"
   },
   {
     "coach": "汪小平",
@@ -501,7 +501,7 @@
     "name": "Sticey",
     "official": 1,
     "organization": "电子科技大学",
-    "team_id": "T055"
+    "id": "T055"
   },
   {
     "coach": "张萌洁",
@@ -513,7 +513,7 @@
     "name": "swimmer",
     "official": 1,
     "organization": "电子科技大学",
-    "team_id": "T056"
+    "id": "T056"
   },
   {
     "coach": "汪小平",
@@ -525,7 +525,7 @@
     "name": "赤兔马",
     "official": 1,
     "organization": "电子科技大学",
-    "team_id": "T057"
+    "id": "T057"
   },
   {
     "coach": "田霖",
@@ -537,7 +537,7 @@
     "name": "甘文崔",
     "official": 1,
     "organization": "成都东软学院",
-    "team_id": "T059"
+    "id": "T059"
   },
   {
     "coach": "田霖",
@@ -549,7 +549,7 @@
     "name": "我们队长英语无敌",
     "official": 1,
     "organization": "成都东软学院",
-    "team_id": "T060"
+    "id": "T060"
   },
   {
     "coach": "左劼",
@@ -561,7 +561,7 @@
     "name": "哎呀不管了怎样都行",
     "official": 1,
     "organization": "四川大学",
-    "team_id": "T064"
+    "id": "T064"
   },
   {
     "coach": "左劼",
@@ -573,7 +573,7 @@
     "name": "我永远喜欢丁丁妹妹",
     "official": 1,
     "organization": "四川大学",
-    "team_id": "T065"
+    "id": "T065"
   },
   {
     "coach": "李丹",
@@ -584,7 +584,7 @@
     ],
     "name": "不会吧不会吧",
     "organization": "四川大学锦城学院",
-    "team_id": "T066",
+    "id": "T066",
     "unofficial": 1
   },
   {
@@ -597,7 +597,7 @@
     "name": "莫名塘深度优先",
     "official": 1,
     "organization": "四川大学锦城学院",
-    "team_id": "T067"
+    "id": "T067"
   },
   {
     "coach": "潘勇浩",
@@ -609,7 +609,7 @@
     "name": "懂的都懂",
     "official": 1,
     "organization": "四川农业大学",
-    "team_id": "T068"
+    "id": "T068"
   },
   {
     "coach": "何海涛",
@@ -621,7 +621,7 @@
     "name": "咻咻咻",
     "official": 1,
     "organization": "四川轻化工大学",
-    "team_id": "T069"
+    "id": "T069"
   },
   {
     "coach": "陆坤",
@@ -633,7 +633,7 @@
     "name": "寒雨连江夜入吴",
     "official": 1,
     "organization": "大连理工大学",
-    "team_id": "T071"
+    "id": "T071"
   },
   {
     "coach": "陆坤",
@@ -645,7 +645,7 @@
     "name": "泥栽柑葚馍",
     "official": 1,
     "organization": "大连理工大学",
-    "team_id": "T072"
+    "id": "T072"
   },
   {
     "coach": "张锋",
@@ -656,7 +656,7 @@
     ],
     "name": "ac automaton",
     "organization": "中国地质大学（武汉）",
-    "team_id": "T075",
+    "id": "T075",
     "unofficial": 1
   },
   {
@@ -669,7 +669,7 @@
     "name": "滑稽自动机",
     "official": 1,
     "organization": "中国地质大学（武汉）",
-    "team_id": "T076"
+    "id": "T076"
   },
   {
     "coach": "谷峪",
@@ -680,7 +680,7 @@
     ],
     "name": "河童重工",
     "organization": "东北大学",
-    "team_id": "T080",
+    "id": "T080",
     "unofficial": 1
   },
   {
@@ -693,7 +693,7 @@
     "name": "剪完枝暴力搜",
     "official": 1,
     "organization": "东北大学",
-    "team_id": "T081"
+    "id": "T081"
   },
   {
     "coach": "寇月",
@@ -704,7 +704,7 @@
     ],
     "name": "起队名好nan",
     "organization": "东北大学",
-    "team_id": "T082",
+    "id": "T082",
     "unofficial": 1
   },
   {
@@ -716,7 +716,7 @@
     ],
     "name": "二息步行",
     "organization": "东北林业大学",
-    "team_id": "T083",
+    "id": "T083",
     "unofficial": 1
   },
   {
@@ -729,7 +729,7 @@
     "name": "喵内不要打篮球",
     "official": 1,
     "organization": "东北林业大学",
-    "team_id": "T084"
+    "id": "T084"
   },
   {
     "coach": "陈宇",
@@ -740,7 +740,7 @@
     ],
     "name": "三个顶个球",
     "organization": "东北林业大学",
-    "team_id": "T085",
+    "id": "T085",
     "unofficial": 1
   },
   {
@@ -752,7 +752,7 @@
     ],
     "name": "三个演员",
     "organization": "东北林业大学",
-    "team_id": "T086",
+    "id": "T086",
     "unofficial": 1
   },
   {
@@ -765,7 +765,7 @@
     "name": "先WA一发",
     "official": 1,
     "organization": "东北林业大学",
-    "team_id": "T087"
+    "id": "T087"
   },
   {
     "coach": "李晓明",
@@ -777,7 +777,7 @@
     "name": "打完比赛回去搬砖",
     "official": 1,
     "organization": "东北农业大学",
-    "team_id": "T090"
+    "id": "T090"
   },
   {
     "coach": "李晓明",
@@ -789,7 +789,7 @@
     "name": "我也想参加女生赛",
     "official": 1,
     "organization": "东北农业大学",
-    "team_id": "T091"
+    "id": "T091"
   },
   {
     "coach": "周治国",
@@ -801,7 +801,7 @@
     "name": "凛冬将逝",
     "official": 1,
     "organization": "东北师范大学",
-    "team_id": "T094"
+    "id": "T094"
   },
   {
     "coach": "黄永锋",
@@ -813,7 +813,7 @@
     "name": "cf没上红",
     "official": 1,
     "organization": "东华大学",
-    "team_id": "T096"
+    "id": "T096"
   },
   {
     "coach": "黄永锋",
@@ -825,7 +825,7 @@
     "name": "华东大学2队",
     "official": 1,
     "organization": "东华大学",
-    "team_id": "T097"
+    "id": "T097"
   },
   {
     "coach": "倪庆剑",
@@ -837,7 +837,7 @@
     "name": "KAT",
     "official": 1,
     "organization": "东南大学",
-    "team_id": "T098"
+    "id": "T098"
   },
   {
     "coach": "倪庆剑",
@@ -848,7 +848,7 @@
     ],
     "name": "常盘台女子技校",
     "organization": "东南大学",
-    "team_id": "T099",
+    "id": "T099",
     "unofficial": 1
   },
   {
@@ -861,7 +861,7 @@
     "name": "咸水小黄鸭",
     "official": 1,
     "organization": "东南大学",
-    "team_id": "T100"
+    "id": "T100"
   },
   {
     "coach": "王和兴",
@@ -872,7 +872,7 @@
     ],
     "name": "awen粉丝团",
     "organization": "东北大学秦皇岛分校",
-    "team_id": "T101",
+    "id": "T101",
     "unofficial": 1
   },
   {
@@ -884,7 +884,7 @@
     ],
     "name": "CFA-Y剑指",
     "organization": "东北大学秦皇岛分校",
-    "team_id": "T102",
+    "id": "T102",
     "unofficial": 1
   },
   {
@@ -896,7 +896,7 @@
     ],
     "name": "Friday",
     "organization": "东北大学秦皇岛分校",
-    "team_id": "T103",
+    "id": "T103",
     "unofficial": 1
   },
   {
@@ -908,7 +908,7 @@
     ],
     "name": "lucky crystal",
     "organization": "东北大学秦皇岛分校",
-    "team_id": "T104",
+    "id": "T104",
     "unofficial": 1
   },
   {
@@ -920,7 +920,7 @@
     ],
     "name": "WA自动机",
     "organization": "东北大学秦皇岛分校",
-    "team_id": "T105",
+    "id": "T105",
     "unofficial": 1
   },
   {
@@ -932,7 +932,7 @@
     ],
     "name": "不兼容",
     "organization": "东北大学秦皇岛分校",
-    "team_id": "T106",
+    "id": "T106",
     "unofficial": 1
   },
   {
@@ -944,7 +944,7 @@
     ],
     "name": "码码小能手",
     "organization": "东北大学秦皇岛分校",
-    "team_id": "T107",
+    "id": "T107",
     "unofficial": 1
   },
   {
@@ -956,7 +956,7 @@
     ],
     "name": "面包杀手",
     "organization": "东北大学秦皇岛分校",
-    "team_id": "T108",
+    "id": "T108",
     "unofficial": 1
   },
   {
@@ -968,7 +968,7 @@
     ],
     "name": "面向bug编程",
     "organization": "东北大学秦皇岛分校",
-    "team_id": "T109",
+    "id": "T109",
     "unofficial": 1
   },
   {
@@ -980,7 +980,7 @@
     ],
     "name": "妙啊",
     "organization": "东北大学秦皇岛分校",
-    "team_id": "T110",
+    "id": "T110",
     "unofficial": 1
   },
   {
@@ -992,7 +992,7 @@
     ],
     "name": "十三",
     "organization": "东北大学秦皇岛分校",
-    "team_id": "T111",
+    "id": "T111",
     "unofficial": 1
   },
   {
@@ -1004,7 +1004,7 @@
     ],
     "name": "西瓜汁小分队",
     "organization": "东北大学秦皇岛分校",
-    "team_id": "T112",
+    "id": "T112",
     "unofficial": 1
   },
   {
@@ -1016,7 +1016,7 @@
     ],
     "name": "严肃活泼",
     "organization": "东北大学秦皇岛分校",
-    "team_id": "T113",
+    "id": "T113",
     "unofficial": 1
   },
   {
@@ -1028,7 +1028,7 @@
     ],
     "name": "就进来看看题",
     "organization": "福建工程学院",
-    "team_id": "T114",
+    "id": "T114",
     "unofficial": 1
   },
   {
@@ -1041,7 +1041,7 @@
     "name": "猫猫不流泪",
     "official": 1,
     "organization": "福建工程学院",
-    "team_id": "T115"
+    "id": "T115"
   },
   {
     "coach": "吴闻",
@@ -1053,7 +1053,7 @@
     "name": "零题上分",
     "official": 1,
     "organization": "福建师范大学",
-    "team_id": "T118"
+    "id": "T118"
   },
   {
     "coach": "傅仰耿",
@@ -1065,7 +1065,7 @@
     "name": "从头开始",
     "official": 1,
     "organization": "福州大学",
-    "team_id": "T121"
+    "id": "T121"
   },
   {
     "coach": "傅仰耿",
@@ -1077,7 +1077,7 @@
     "name": "全机房都叫大能石米",
     "official": 1,
     "organization": "福州大学",
-    "team_id": "T122"
+    "id": "T122"
   },
   {
     "coach": "傅仰耿",
@@ -1088,7 +1088,7 @@
     ],
     "name": "我和两个憨憨",
     "organization": "福州大学",
-    "team_id": "T123",
+    "id": "T123",
     "unofficial": 1
   },
   {
@@ -1101,7 +1101,7 @@
     "name": "FCT太难啦",
     "official": 1,
     "organization": "复旦大学",
-    "team_id": "T125"
+    "id": "T125"
   },
   {
     "coach": "孙未未",
@@ -1113,7 +1113,7 @@
     "name": "稻花香里说丰年",
     "official": 1,
     "organization": "复旦大学",
-    "team_id": "T126"
+    "id": "T126"
   },
   {
     "coach": "孙未未",
@@ -1125,7 +1125,7 @@
     "name": "罚时之星",
     "official": 1,
     "organization": "复旦大学",
-    "team_id": "T127"
+    "id": "T127"
   },
   {
     "coach": "潘文安",
@@ -1137,7 +1137,7 @@
     "name": "三只天线宝宝",
     "official": 1,
     "organization": "香港中文大学（深圳）",
-    "team_id": "T128"
+    "id": "T128"
   },
   {
     "coach": "高文宇",
@@ -1149,7 +1149,7 @@
     "name": "瓜皮瓜皮瓜",
     "official": 1,
     "organization": "广东财经大学",
-    "team_id": "T130"
+    "id": "T130"
   },
   {
     "coach": "孙宣东",
@@ -1161,7 +1161,7 @@
     "name": "轱辘淋巴",
     "official": 1,
     "organization": "广东工业大学",
-    "team_id": "T132"
+    "id": "T132"
   },
   {
     "coach": "孙宣东",
@@ -1172,7 +1172,7 @@
     ],
     "name": "老爷保号",
     "organization": "广东工业大学",
-    "team_id": "T133",
+    "id": "T133",
     "unofficial": 1
   },
   {
@@ -1185,7 +1185,7 @@
     "name": "猪猪冲冲冲",
     "official": 1,
     "organization": "广东工业大学",
-    "team_id": "T134"
+    "id": "T134"
   },
   {
     "coach": "王金艳",
@@ -1197,7 +1197,7 @@
     "name": "会当凌绝顶",
     "official": 1,
     "organization": "广西师范大学",
-    "team_id": "T136"
+    "id": "T136"
   },
   {
     "coach": "丘凯伦",
@@ -1209,7 +1209,7 @@
     "name": "楼下好兄弟",
     "official": 1,
     "organization": "广州大学",
-    "team_id": "T137"
+    "id": "T137"
   },
   {
     "coach": "高鹰",
@@ -1221,7 +1221,7 @@
     "name": "这里难道不是麦当劳吗",
     "official": 1,
     "organization": "广州大学",
-    "team_id": "T138"
+    "id": "T138"
   },
   {
     "coach": "王子民",
@@ -1233,7 +1233,7 @@
     "name": "爆0爆0爆0",
     "official": 1,
     "organization": "桂林电子科技大学",
-    "team_id": "T139"
+    "id": "T139"
   },
   {
     "coach": "王子民",
@@ -1244,7 +1244,7 @@
     ],
     "name": "这题必能a",
     "organization": "桂林电子科技大学",
-    "team_id": "T140",
+    "id": "T140",
     "unofficial": 1
   },
   {
@@ -1257,7 +1257,7 @@
     "name": "这题你来写吧",
     "official": 1,
     "organization": "桂林电子科技大学",
-    "team_id": "T141"
+    "id": "T141"
   },
   {
     "coach": "孙晓明",
@@ -1269,7 +1269,7 @@
     "name": "Freshman Pro X",
     "official": 1,
     "organization": "中国科学院大学",
-    "team_id": "T143"
+    "id": "T143"
   },
   {
     "coach": "国林",
@@ -1281,7 +1281,7 @@
     "name": "噔噔咚",
     "official": 1,
     "organization": "哈尔滨工程大学",
-    "team_id": "T144"
+    "id": "T144"
   },
   {
     "coach": "国林",
@@ -1293,7 +1293,7 @@
     "name": "紫罗兰永恒花园",
     "official": 1,
     "organization": "哈尔滨工程大学",
-    "team_id": "T145"
+    "id": "T145"
   },
   {
     "coach": "孙大烈",
@@ -1305,7 +1305,7 @@
     "name": "哈工大还是没有空调",
     "official": 1,
     "organization": "哈尔滨工业大学",
-    "team_id": "T147"
+    "id": "T147"
   },
   {
     "coach": "孙大烈",
@@ -1316,7 +1316,7 @@
     ],
     "name": "汤姆不在的1e8+7天",
     "organization": "哈尔滨工业大学",
-    "team_id": "T148",
+    "id": "T148",
     "unofficial": 1
   },
   {
@@ -1329,7 +1329,7 @@
     "name": "希望气球没事",
     "official": 1,
     "organization": "哈尔滨工业大学",
-    "team_id": "T149"
+    "id": "T149"
   },
   {
     "coach": "孙大烈",
@@ -1341,7 +1341,7 @@
     "name": "仲夏夜之梦",
     "official": 1,
     "organization": "哈尔滨工业大学",
-    "team_id": "T150"
+    "id": "T150"
   },
   {
     "coach": "唐琳琳",
@@ -1353,7 +1353,7 @@
     "name": "4队",
     "official": 1,
     "organization": "哈尔滨工业大学（深圳）",
-    "team_id": "T151"
+    "id": "T151"
   },
   {
     "coach": "唐琳琳",
@@ -1365,7 +1365,7 @@
     "name": "鸽子自动稽",
     "official": 1,
     "organization": "哈尔滨工业大学（深圳）",
-    "team_id": "T152"
+    "id": "T152"
   },
   {
     "coach": "唐琳琳",
@@ -1377,7 +1377,7 @@
     "name": "逆流沙",
     "official": 1,
     "organization": "哈尔滨工业大学（深圳）",
-    "team_id": "T153"
+    "id": "T153"
   },
   {
     "coach": "韩希先",
@@ -1389,7 +1389,7 @@
     "name": "三鸽战队",
     "official": 1,
     "organization": "哈尔滨工业大学（威海）",
-    "team_id": "T154"
+    "id": "T154"
   },
   {
     "coach": "董开坤",
@@ -1401,7 +1401,7 @@
     "name": "三个拉跨",
     "official": 1,
     "organization": "哈尔滨工业大学（威海）",
-    "team_id": "T155"
+    "id": "T155"
   },
   {
     "coach": "张岩",
@@ -1413,7 +1413,7 @@
     "name": "窝窝头",
     "official": 1,
     "organization": "哈尔滨工业大学（威海）",
-    "team_id": "T156"
+    "id": "T156"
   },
   {
     "coach": "董开坤",
@@ -1425,7 +1425,7 @@
     "name": "芜湖摸鱼",
     "official": 1,
     "organization": "哈尔滨工业大学（威海）",
-    "team_id": "T157"
+    "id": "T157"
   },
   {
     "coach": "唐远新",
@@ -1437,7 +1437,7 @@
     "name": "哈理工3队",
     "official": 1,
     "organization": "哈尔滨理工大学",
-    "team_id": "T159"
+    "id": "T159"
   },
   {
     "coach": "金恩海",
@@ -1449,7 +1449,7 @@
     "name": "哈理工4队",
     "official": 1,
     "organization": "哈尔滨理工大学",
-    "team_id": "T160"
+    "id": "T160"
   },
   {
     "coach": "叶飞",
@@ -1460,7 +1460,7 @@
     ],
     "name": "哈理工5队",
     "organization": "哈尔滨理工大学",
-    "team_id": "T161",
+    "id": "T161",
     "unofficial": 1
   },
   {
@@ -1473,7 +1473,7 @@
     "name": "可乐鸡",
     "official": 1,
     "organization": "哈尔滨学院",
-    "team_id": "T162"
+    "id": "T162"
   },
   {
     "coach": "王克朝",
@@ -1484,7 +1484,7 @@
     ],
     "name": "你看我还有机会吗",
     "organization": "哈尔滨学院",
-    "team_id": "T163",
+    "id": "T163",
     "unofficial": 1
   },
   {
@@ -1497,7 +1497,7 @@
     "name": "BonVoyage",
     "official": 1,
     "organization": "杭州电子科技大学",
-    "team_id": "T165"
+    "id": "T165"
   },
   {
     "coach": "刘春英",
@@ -1509,7 +1509,7 @@
     "name": "轮到我了",
     "official": 1,
     "organization": "杭州电子科技大学",
-    "team_id": "T166"
+    "id": "T166"
   },
   {
     "coach": "刘春英",
@@ -1521,7 +1521,7 @@
     "name": "吾有一數名之曰誒",
     "official": 1,
     "organization": "杭州电子科技大学",
-    "team_id": "T167"
+    "id": "T167"
   },
   {
     "coach": "单振宇",
@@ -1533,7 +1533,7 @@
     "name": "TI1049",
     "official": 1,
     "organization": "杭州师范大学",
-    "team_id": "T170"
+    "id": "T170"
   },
   {
     "coach": "单振宇",
@@ -1545,7 +1545,7 @@
     "name": "洗洗睡了",
     "official": 1,
     "organization": "杭州师范大学",
-    "team_id": "T171"
+    "id": "T171"
   },
   {
     "coach": "胡春玲",
@@ -1557,7 +1557,7 @@
     "name": "God.random",
     "official": 1,
     "organization": "合肥学院",
-    "team_id": "T173"
+    "id": "T173"
   },
   {
     "coach": "胡春玲",
@@ -1569,7 +1569,7 @@
     "name": "可乐狗",
     "official": 1,
     "organization": "合肥学院",
-    "team_id": "T174"
+    "id": "T174"
   },
   {
     "coach": "曹力",
@@ -1580,7 +1580,7 @@
     ],
     "name": "秦皇岛一日游",
     "organization": "合肥工业大学",
-    "team_id": "T175",
+    "id": "T175",
     "unofficial": 1
   },
   {
@@ -1592,7 +1592,7 @@
     ],
     "name": "歪比巴卜",
     "organization": "合肥工业大学",
-    "team_id": "T176",
+    "id": "T176",
     "unofficial": 1
   },
   {
@@ -1605,7 +1605,7 @@
     "name": "飞升辣椒",
     "official": 1,
     "organization": "合肥工业大学宣城校区",
-    "team_id": "T177"
+    "id": "T177"
   },
   {
     "coach": "石强",
@@ -1617,7 +1617,7 @@
     "name": "云帆WA",
     "official": 1,
     "organization": "河北大学",
-    "team_id": "T179"
+    "id": "T179"
   },
   {
     "coach": "石陆魁",
@@ -1629,7 +1629,7 @@
     "name": "铁牌镀铜",
     "official": 1,
     "organization": "河北工业大学",
-    "team_id": "T180"
+    "id": "T180"
   },
   {
     "coach": "程银波",
@@ -1641,7 +1641,7 @@
     "name": "主办方我能看下奖牌吗",
     "official": 1,
     "organization": "河北农业大学",
-    "team_id": "T182"
+    "id": "T182"
   },
   {
     "coach": "张培欣",
@@ -1653,7 +1653,7 @@
     "name": "两极反转",
     "official": 1,
     "organization": "河北师范大学",
-    "team_id": "T185"
+    "id": "T185"
   },
   {
     "coach": "韩东梅",
@@ -1664,7 +1664,7 @@
     ],
     "name": "依旧两极反转",
     "organization": "河北师范大学",
-    "team_id": "T186",
+    "id": "T186",
     "unofficial": 1
   },
   {
@@ -1677,7 +1677,7 @@
     "name": "咸鱼翻身",
     "official": 1,
     "organization": "河海大学常州校区",
-    "team_id": "T187"
+    "id": "T187"
   },
   {
     "coach": "朱云",
@@ -1689,7 +1689,7 @@
     "name": "ccpc加油",
     "official": 1,
     "organization": "河海大学",
-    "team_id": "T188"
+    "id": "T188"
   },
   {
     "coach": "张雪洁",
@@ -1701,7 +1701,7 @@
     "name": "我永远喜欢由比滨结衣",
     "official": 1,
     "organization": "河海大学",
-    "team_id": "T189"
+    "id": "T189"
   },
   {
     "coach": "张小红",
@@ -1713,7 +1713,7 @@
     "name": "打铁小分队",
     "official": 1,
     "organization": "河南财政金融学院",
-    "team_id": "T190"
+    "id": "T190"
   },
   {
     "coach": "王建林",
@@ -1725,7 +1725,7 @@
     "name": "怎么不问问派大星呢",
     "official": 1,
     "organization": "河南大学",
-    "team_id": "T192"
+    "id": "T192"
   },
   {
     "coach": "刘宏月",
@@ -1737,7 +1737,7 @@
     "name": "选错赛区白打三年",
     "official": 1,
     "organization": "河南工业大学",
-    "team_id": "T193"
+    "id": "T193"
   },
   {
     "coach": "陈艳丽",
@@ -1749,7 +1749,7 @@
     "name": "咕咕自动机",
     "official": 1,
     "organization": "河南理工大学",
-    "team_id": "T196"
+    "id": "T196"
   },
   {
     "coach": "陈艳丽",
@@ -1760,7 +1760,7 @@
     ],
     "name": "三个菜鸡齐力下厨",
     "organization": "河南理工大学",
-    "team_id": "T197",
+    "id": "T197",
     "unofficial": 1
   },
   {
@@ -1773,7 +1773,7 @@
     "name": "我想要个offer",
     "official": 1,
     "organization": "河南农业大学",
-    "team_id": "T199"
+    "id": "T199"
   },
   {
     "coach": "徐辉",
@@ -1784,7 +1784,7 @@
     ],
     "name": "从WA开始的打铁生涯",
     "organization": "黑龙江大学",
-    "team_id": "T200",
+    "id": "T200",
     "unofficial": 1
   },
   {
@@ -1797,7 +1797,7 @@
     "name": "加帕里哲学三轮车改",
     "official": 1,
     "organization": "黑龙江大学",
-    "team_id": "T201"
+    "id": "T201"
   },
   {
     "coach": "徐承志",
@@ -1809,7 +1809,7 @@
     "name": "菜鸡抱大腿",
     "official": 1,
     "organization": "湖北工业大学",
-    "team_id": "T202"
+    "id": "T202"
   },
   {
     "coach": "王海军",
@@ -1821,7 +1821,7 @@
     "name": "不要停下来啊",
     "official": 1,
     "organization": "湖北第二师范学院",
-    "team_id": "T203"
+    "id": "T203"
   },
   {
     "coach": "王海军",
@@ -1832,7 +1832,7 @@
     ],
     "name": "您看我还有机会吗",
     "organization": "湖北第二师范学院",
-    "team_id": "T204",
+    "id": "T204",
     "unofficial": 1
   },
   {
@@ -1845,7 +1845,7 @@
     "name": "膜先堡的小膜仙",
     "official": 1,
     "organization": "华东交通大学",
-    "team_id": "T205"
+    "id": "T205"
   },
   {
     "coach": "肖春芸",
@@ -1857,7 +1857,7 @@
     "name": "下划线",
     "official": 1,
     "organization": "华东师范大学",
-    "team_id": "T206"
+    "id": "T206"
   },
   {
     "coach": "冼楚华",
@@ -1869,7 +1869,7 @@
     "name": "零号行星群",
     "official": 1,
     "organization": "华南理工大学",
-    "team_id": "T207"
+    "id": "T207"
   },
   {
     "coach": "冼楚华",
@@ -1881,7 +1881,7 @@
     "name": "清炖鸽子汤",
     "official": 1,
     "organization": "华南理工大学",
-    "team_id": "T208"
+    "id": "T208"
   },
   {
     "coach": "陈俊颖",
@@ -1893,7 +1893,7 @@
     "name": "我亲爱的大佬请带带我",
     "official": 1,
     "organization": "华南理工大学",
-    "team_id": "T209"
+    "id": "T209"
   },
   {
     "coach": "曹霑懋",
@@ -1905,7 +1905,7 @@
     "name": "我带你们打",
     "official": 1,
     "organization": "华南师范大学",
-    "team_id": "T211"
+    "id": "T211"
   },
   {
     "coach": "杨绍禹",
@@ -1917,7 +1917,7 @@
     "name": "这题不A掉谁也别想睡",
     "official": 1,
     "organization": "华北水利水电大学",
-    "team_id": "T212"
+    "id": "T212"
   },
   {
     "coach": "何琨",
@@ -1929,7 +1929,7 @@
     "name": "不给牌就捣蛋",
     "official": 1,
     "organization": "华中科技大学",
-    "team_id": "T213"
+    "id": "T213"
   },
   {
     "coach": "章英",
@@ -1941,7 +1941,7 @@
     "name": "暴力碾标算",
     "official": 1,
     "organization": "华中农业大学",
-    "team_id": "T214"
+    "id": "T214"
   },
   {
     "coach": "章英",
@@ -1953,7 +1953,7 @@
     "name": "你在赣神魔",
     "official": 1,
     "organization": "华中农业大学",
-    "team_id": "T215"
+    "id": "T215"
   },
   {
     "coach": "叶俊民",
@@ -1965,7 +1965,7 @@
     "name": "咕咕咕的三只鸽子",
     "official": 1,
     "organization": "华中师范大学",
-    "team_id": "T218"
+    "id": "T218"
   },
   {
     "coach": "李强",
@@ -1977,7 +1977,7 @@
     "name": "世末鸽者",
     "official": 1,
     "organization": "吉林大学",
-    "team_id": "T221"
+    "id": "T221"
   },
   {
     "coach": "蒋彦",
@@ -1989,7 +1989,7 @@
     "name": "流星",
     "official": 1,
     "organization": "济南大学",
-    "team_id": "T222"
+    "id": "T222"
   },
   {
     "coach": "陈双平",
@@ -2001,7 +2001,7 @@
     "name": "hsp的小弟",
     "official": 1,
     "organization": "暨南大学",
-    "team_id": "T224"
+    "id": "T224"
   },
   {
     "coach": "陈广明",
@@ -2012,7 +2012,7 @@
     ],
     "name": "三只绵羊去秦皇",
     "organization": "嘉应学院",
-    "team_id": "T226",
+    "id": "T226",
     "unofficial": 1
   },
   {
@@ -2025,7 +2025,7 @@
     "name": "拿金就女装",
     "official": 1,
     "organization": "江苏科技大学",
-    "team_id": "T227"
+    "id": "T227"
   },
   {
     "coach": "王颖",
@@ -2036,7 +2036,7 @@
     ],
     "name": "唧唧思密达",
     "organization": "江西财经大学",
-    "team_id": "T231",
+    "id": "T231",
     "unofficial": 1
   },
   {
@@ -2049,7 +2049,7 @@
     "name": "下一回合就刷cf",
     "official": 1,
     "organization": "江西财经大学",
-    "team_id": "T232"
+    "id": "T232"
   },
   {
     "coach": "蒋长根",
@@ -2061,7 +2061,7 @@
     "name": "从零开始的ACM生活",
     "official": 1,
     "organization": "江西师范大学",
-    "team_id": "T237"
+    "id": "T237"
   },
   {
     "coach": "吴水秀",
@@ -2072,7 +2072,7 @@
     ],
     "name": "求求了给萌新一个牌吧",
     "organization": "江西师范大学",
-    "team_id": "T238",
+    "id": "T238",
     "unofficial": 1
   },
   {
@@ -2084,7 +2084,7 @@
     ],
     "name": "华南虎",
     "organization": "深圳可达教育科技有限公司",
-    "team_id": "T241",
+    "id": "T241",
     "unofficial": 1
   },
   {
@@ -2096,7 +2096,7 @@
     ],
     "name": "华南三少",
     "organization": "深圳可达教育科技有限公司",
-    "team_id": "T242",
+    "id": "T242",
     "unofficial": 1
   },
   {
@@ -2108,7 +2108,7 @@
     ],
     "name": "可达二号",
     "organization": "深圳可达教育科技有限公司",
-    "team_id": "T243",
+    "id": "T243",
     "unofficial": 1
   },
   {
@@ -2120,7 +2120,7 @@
     ],
     "name": "可达深中队",
     "organization": "深圳可达教育科技有限公司",
-    "team_id": "T244",
+    "id": "T244",
     "unofficial": 1
   },
   {
@@ -2132,7 +2132,7 @@
     ],
     "name": "可达一号",
     "organization": "深圳可达教育科技有限公司",
-    "team_id": "T245",
+    "id": "T245",
     "unofficial": 1
   },
   {
@@ -2144,7 +2144,7 @@
     ],
     "name": "三个臭皮匠",
     "organization": "深圳可达教育科技有限公司",
-    "team_id": "T246",
+    "id": "T246",
     "unofficial": 1
   },
   {
@@ -2156,7 +2156,7 @@
     ],
     "name": "星队",
     "organization": "深圳可达教育科技有限公司",
-    "team_id": "T247",
+    "id": "T247",
     "unofficial": 1
   },
   {
@@ -2169,7 +2169,7 @@
     "name": "摸着我可爱的自己",
     "official": 1,
     "organization": "中国矿业大学",
-    "team_id": "T249"
+    "id": "T249"
   },
   {
     "coach": "杨骏",
@@ -2181,7 +2181,7 @@
     "name": "楼上慢一点",
     "official": 1,
     "organization": "乐山师范学院",
-    "team_id": "T252"
+    "id": "T252"
   },
   {
     "coach": "余兆钗",
@@ -2193,7 +2193,7 @@
     "name": "乱杀代码队",
     "official": 1,
     "organization": "闽江学院",
-    "team_id": "T254"
+    "id": "T254"
   },
   {
     "coach": "童先群",
@@ -2205,7 +2205,7 @@
     "name": "英语课代表",
     "official": 1,
     "organization": "闽南师范大学",
-    "team_id": "T257"
+    "id": "T257"
   },
   {
     "coach": "于海雯",
@@ -2217,7 +2217,7 @@
     "name": "#undefine",
     "official": 1,
     "organization": "南昌大学",
-    "team_id": "T259"
+    "id": "T259"
   },
   {
     "coach": "于海雯",
@@ -2228,7 +2228,7 @@
     ],
     "name": "supernova",
     "organization": "南昌大学",
-    "team_id": "T260",
+    "id": "T260",
     "unofficial": 1
   },
   {
@@ -2240,7 +2240,7 @@
     ],
     "name": "大佬带我",
     "organization": "南昌大学",
-    "team_id": "T261",
+    "id": "T261",
     "unofficial": 1
   },
   {
@@ -2253,7 +2253,7 @@
     "name": "三个工具人",
     "official": 1,
     "organization": "南昌航空大学",
-    "team_id": "T263"
+    "id": "T263"
   },
   {
     "coach": "陈英",
@@ -2265,7 +2265,7 @@
     "name": "自古签到是C题",
     "official": 1,
     "organization": "南昌航空大学",
-    "team_id": "T264"
+    "id": "T264"
   },
   {
     "coach": "黄震宇",
@@ -2276,7 +2276,7 @@
     ],
     "name": "AC大队",
     "organization": "南昌理工学院",
-    "team_id": "T265",
+    "id": "T265",
     "unofficial": 1
   },
   {
@@ -2288,7 +2288,7 @@
     ],
     "name": "LLL",
     "organization": "南昌理工学院",
-    "team_id": "T266",
+    "id": "T266",
     "unofficial": 1
   },
   {
@@ -2300,7 +2300,7 @@
     ],
     "name": "啾咪",
     "organization": "南昌理工学院",
-    "team_id": "T267",
+    "id": "T267",
     "unofficial": 1
   },
   {
@@ -2313,7 +2313,7 @@
     "name": "最终一战",
     "official": 1,
     "organization": "南昌理工学院",
-    "team_id": "T268"
+    "id": "T268"
   },
   {
     "coach": "马骏",
@@ -2324,7 +2324,7 @@
     ],
     "name": "AquaNeko",
     "organization": "南京大学",
-    "team_id": "T270",
+    "id": "T270",
     "unofficial": 1
   },
   {
@@ -2337,7 +2337,7 @@
     "name": "Icdereap",
     "official": 1,
     "organization": "南京大学",
-    "team_id": "T271"
+    "id": "T271"
   },
   {
     "coach": "马骏",
@@ -2348,7 +2348,7 @@
     ],
     "name": "别卷了别卷了",
     "organization": "南京大学",
-    "team_id": "T272",
+    "id": "T272",
     "unofficial": 1
   },
   {
@@ -2360,7 +2360,7 @@
     ],
     "name": "冰冰三元一个十元三个",
     "organization": "南京大学",
-    "team_id": "T273",
+    "id": "T273",
     "unofficial": 1
   },
   {
@@ -2372,7 +2372,7 @@
     ],
     "name": "戳戳让戳戳别戳戳戳",
     "organization": "南京大学",
-    "team_id": "T274",
+    "id": "T274",
     "unofficial": 1
   },
   {
@@ -2385,7 +2385,7 @@
     "name": "吊打yyb",
     "official": 1,
     "organization": "南京大学",
-    "team_id": "T275"
+    "id": "T275"
   },
   {
     "coach": "马骏",
@@ -2397,7 +2397,7 @@
     "name": "伽马猪",
     "official": 1,
     "organization": "南京大学",
-    "team_id": "T276"
+    "id": "T276"
   },
   {
     "coach": "马骏",
@@ -2408,7 +2408,7 @@
     ],
     "name": "鸽屋咕",
     "organization": "南京大学",
-    "team_id": "T277",
+    "id": "T277",
     "unofficial": 1
   },
   {
@@ -2420,7 +2420,7 @@
     ],
     "name": "还没想好叫什么",
     "organization": "南京大学",
-    "team_id": "T278",
+    "id": "T278",
     "unofficial": 1
   },
   {
@@ -2432,7 +2432,7 @@
     ],
     "name": "杰尼龟红烧针不戳",
     "organization": "南京大学",
-    "team_id": "T279",
+    "id": "T279",
     "unofficial": 1
   },
   {
@@ -2444,7 +2444,7 @@
     ],
     "name": "卷翻天",
     "organization": "南京大学",
-    "team_id": "T280",
+    "id": "T280",
     "unofficial": 1
   },
   {
@@ -2456,7 +2456,7 @@
     ],
     "name": "看看队名到底能起多长",
     "organization": "南京大学",
-    "team_id": "T281",
+    "id": "T281",
     "unofficial": 1
   },
   {
@@ -2468,7 +2468,7 @@
     ],
     "name": "烂飞机",
     "organization": "南京大学",
-    "team_id": "T282",
+    "id": "T282",
     "unofficial": 1
   },
   {
@@ -2481,7 +2481,7 @@
     "name": "想吃派蒙的旅行者",
     "official": 1,
     "organization": "南京大学",
-    "team_id": "T283"
+    "id": "T283"
   },
   {
     "coach": "唐博",
@@ -2492,7 +2492,7 @@
     ],
     "name": "阿尔高",
     "organization": "南方科技大学",
-    "team_id": "T286",
+    "id": "T286",
     "unofficial": 1
   },
   {
@@ -2505,7 +2505,7 @@
     "name": "奥奈克斯",
     "official": 1,
     "organization": "南方科技大学",
-    "team_id": "T287"
+    "id": "T287"
   },
   {
     "coach": "唐博",
@@ -2517,7 +2517,7 @@
     "name": "洛桑",
     "official": 1,
     "organization": "南方科技大学",
-    "team_id": "T288"
+    "id": "T288"
   },
   {
     "coach": "唐博",
@@ -2529,7 +2529,7 @@
     "name": "日内瓦",
     "official": 1,
     "organization": "南方科技大学",
-    "team_id": "T289"
+    "id": "T289"
   },
   {
     "coach": "余立功",
@@ -2541,7 +2541,7 @@
     "name": "莼菜的队",
     "official": 1,
     "organization": "南京理工大学",
-    "team_id": "T291"
+    "id": "T291"
   },
   {
     "coach": "余立功",
@@ -2553,7 +2553,7 @@
     "name": "南理瞎玩",
     "official": 1,
     "organization": "南京理工大学",
-    "team_id": "T292"
+    "id": "T292"
   },
   {
     "coach": "周恺",
@@ -2565,7 +2565,7 @@
     "name": "一千伍",
     "official": 1,
     "organization": "南京晓庄学院",
-    "team_id": "T294"
+    "id": "T294"
   },
   {
     "coach": "潘锦基",
@@ -2577,7 +2577,7 @@
     "name": "咕咕咕咕咕咕",
     "official": 1,
     "organization": "南京信息工程大学",
-    "team_id": "T297"
+    "id": "T297"
   },
   {
     "coach": "靳冰",
@@ -2589,7 +2589,7 @@
     "name": "被竞赛耽误的念诗先锋",
     "official": 1,
     "organization": "南阳理工学院",
-    "team_id": "T300"
+    "id": "T300"
   },
   {
     "coach": "陈志",
@@ -2601,7 +2601,7 @@
     "name": "池塘超越续蛤蜊蛤",
     "official": 1,
     "organization": "南京邮电大学",
-    "team_id": "T306"
+    "id": "T306"
   },
   {
     "coach": "陈志",
@@ -2613,7 +2613,7 @@
     "name": "大草原",
     "official": 1,
     "organization": "南京邮电大学",
-    "team_id": "T307"
+    "id": "T307"
   },
   {
     "coach": "陈志",
@@ -2624,7 +2624,7 @@
     ],
     "name": "三只单身狗",
     "organization": "南京邮电大学",
-    "team_id": "T308",
+    "id": "T308",
     "unofficial": 1
   },
   {
@@ -2637,7 +2637,7 @@
     "name": "可持久化深度学习",
     "official": 1,
     "organization": "内蒙古师范大学",
-    "team_id": "T310"
+    "id": "T310"
   },
   {
     "coach": "陈叶芳",
@@ -2649,7 +2649,7 @@
     "name": "快乐的小马驹",
     "official": 1,
     "organization": "宁波大学",
-    "team_id": "T312"
+    "id": "T312"
   },
   {
     "coach": "郭新友",
@@ -2661,7 +2661,7 @@
     "name": "灯火辛勤",
     "official": 1,
     "organization": "浙大宁波理工学院",
-    "team_id": "T314"
+    "id": "T314"
   },
   {
     "coach": "张志梅",
@@ -2673,7 +2673,7 @@
     "name": "大佬们带我飞",
     "official": 1,
     "organization": "青岛大学",
-    "team_id": "T316"
+    "id": "T316"
   },
   {
     "coach": "徐义春",
@@ -2685,7 +2685,7 @@
     "name": "凝固的牌牌",
     "official": 1,
     "organization": "三峡大学",
-    "team_id": "T319"
+    "id": "T319"
   },
   {
     "coach": "林文水",
@@ -2697,7 +2697,7 @@
     "name": "泰深",
     "official": 1,
     "organization": "厦门大学",
-    "team_id": "T320"
+    "id": "T320"
   },
   {
     "coach": "林文水",
@@ -2708,7 +2708,7 @@
     ],
     "name": "雨过天晴二重虹",
     "organization": "厦门大学",
-    "team_id": "T321",
+    "id": "T321",
     "unofficial": 1
   },
   {
@@ -2721,7 +2721,7 @@
     "name": "Pikachu",
     "official": 1,
     "organization": "山东大学",
-    "team_id": "T324"
+    "id": "T324"
   },
   {
     "coach": "汪云海",
@@ -2733,7 +2733,7 @@
     "name": "yaleyale",
     "official": 1,
     "organization": "山东大学",
-    "team_id": "T325"
+    "id": "T325"
   },
   {
     "coach": "鹿旭东",
@@ -2745,7 +2745,7 @@
     "name": "大白兔奶糖",
     "official": 1,
     "organization": "山东大学",
-    "team_id": "T326"
+    "id": "T326"
   },
   {
     "coach": "李恒武",
@@ -2757,7 +2757,7 @@
     "name": "西瓜开门",
     "official": 1,
     "organization": "山东财经大学",
-    "team_id": "T327"
+    "id": "T327"
   },
   {
     "coach": "曲志坚",
@@ -2769,7 +2769,7 @@
     "name": "lzz上分之旅",
     "official": 1,
     "organization": "山东理工大学",
-    "team_id": "T330"
+    "id": "T330"
   },
   {
     "coach": "鞠传香",
@@ -2781,7 +2781,7 @@
     "name": "今天拿铁半价",
     "official": 1,
     "organization": "山东理工大学",
-    "team_id": "T331"
+    "id": "T331"
   },
   {
     "coach": "张先伟",
@@ -2793,7 +2793,7 @@
     "name": "千寻",
     "official": 1,
     "organization": "山东理工大学",
-    "team_id": "T332"
+    "id": "T332"
   },
   {
     "coach": "费玉奎",
@@ -2805,7 +2805,7 @@
     "name": "秋天的第一个AC",
     "official": 1,
     "organization": "山东农业大学",
-    "team_id": "T334"
+    "id": "T334"
   },
   {
     "coach": "吴振寰",
@@ -2817,7 +2817,7 @@
     "name": "SKD大使号",
     "official": 1,
     "organization": "山东科技大学",
-    "team_id": "T336"
+    "id": "T336"
   },
   {
     "coach": "吴振寰",
@@ -2829,7 +2829,7 @@
     "name": "SKD夏延号",
     "official": 1,
     "organization": "山东科技大学",
-    "team_id": "T337"
+    "id": "T337"
   },
   {
     "coach": "苏琨",
@@ -2840,7 +2840,7 @@
     ],
     "name": "白给大队",
     "organization": "山东大学（威海）",
-    "team_id": "T338",
+    "id": "T338",
     "unofficial": 1
   },
   {
@@ -2852,7 +2852,7 @@
     ],
     "name": "快乐自动机",
     "organization": "山东大学（威海）",
-    "team_id": "T339",
+    "id": "T339",
     "unofficial": 1
   },
   {
@@ -2864,7 +2864,7 @@
     ],
     "name": "蓝到紫",
     "organization": "山东大学（威海）",
-    "team_id": "T340",
+    "id": "T340",
     "unofficial": 1
   },
   {
@@ -2877,7 +2877,7 @@
     "name": "老当益壮",
     "official": 1,
     "organization": "山东大学（威海）",
-    "team_id": "T341"
+    "id": "T341"
   },
   {
     "coach": "徐东亮",
@@ -2888,7 +2888,7 @@
     ],
     "name": "老鸽别哇了",
     "organization": "山东大学（威海）",
-    "team_id": "T342",
+    "id": "T342",
     "unofficial": 1
   },
   {
@@ -2900,7 +2900,7 @@
     ],
     "name": "石室诗士施氏誓食十狮",
     "organization": "山东大学（威海）",
-    "team_id": "T343",
+    "id": "T343",
     "unofficial": 1
   },
   {
@@ -2912,7 +2912,7 @@
     ],
     "name": "树新蜂",
     "organization": "山东大学（威海）",
-    "team_id": "T344",
+    "id": "T344",
     "unofficial": 1
   },
   {
@@ -2924,7 +2924,7 @@
     ],
     "name": "徐巨女装哪有这么可爱",
     "organization": "山东大学（威海）",
-    "team_id": "T345",
+    "id": "T345",
     "unofficial": 1
   },
   {
@@ -2936,7 +2936,7 @@
     ],
     "name": "这么小声还想AC",
     "organization": "山东大学（威海）",
-    "team_id": "T346",
+    "id": "T346",
     "unofficial": 1
   },
   {
@@ -2949,7 +2949,7 @@
     "name": "魔菜队",
     "official": 1,
     "organization": "上海大学",
-    "team_id": "T348"
+    "id": "T348"
   },
   {
     "coach": "沈云付",
@@ -2961,7 +2961,7 @@
     "name": "未命名",
     "official": 1,
     "organization": "上海大学",
-    "team_id": "T349"
+    "id": "T349"
   },
   {
     "coach": "俞勇",
@@ -2973,7 +2973,7 @@
     "name": "北落师门",
     "official": 1,
     "organization": "上海交通大学",
-    "team_id": "T351"
+    "id": "T351"
   },
   {
     "coach": "俞勇",
@@ -2985,7 +2985,7 @@
     "name": "竖起天线",
     "official": 1,
     "organization": "上海交通大学",
-    "team_id": "T352"
+    "id": "T352"
   },
   {
     "coach": "俞勇",
@@ -2997,7 +2997,7 @@
     "name": "希神始源",
     "official": 1,
     "organization": "上海交通大学",
-    "team_id": "T353"
+    "id": "T353"
   },
   {
     "coach": "张小健",
@@ -3009,7 +3009,7 @@
     "name": "Team of GB",
     "official": 1,
     "organization": "深圳大学",
-    "team_id": "T356"
+    "id": "T356"
   },
   {
     "coach": "张小健",
@@ -3021,7 +3021,7 @@
     "name": "那么小声还想ac",
     "official": 1,
     "organization": "深圳大学",
-    "team_id": "T357"
+    "id": "T357"
   },
   {
     "coach": "张学辉",
@@ -3033,7 +3033,7 @@
     "name": "手撕题面",
     "official": 1,
     "organization": "中国石油大学（华东）",
-    "team_id": "T359"
+    "id": "T359"
   },
   {
     "coach": "张学辉",
@@ -3045,7 +3045,7 @@
     "name": "先定一个小目标",
     "official": 1,
     "organization": "中国石油大学（华东）",
-    "team_id": "T360"
+    "id": "T360"
   },
   {
     "coach": "范江波",
@@ -3057,7 +3057,7 @@
     "name": "头顶天山鹅毛雪",
     "official": 1,
     "organization": "中国石油大学（北京）",
-    "team_id": "T365"
+    "id": "T365"
   },
   {
     "coach": "范江波",
@@ -3068,7 +3068,7 @@
     ],
     "name": "英雄扬鞭催战马",
     "organization": "中国石油大学（北京）",
-    "team_id": "T366",
+    "id": "T366",
     "unofficial": 1
   },
   {
@@ -3080,7 +3080,7 @@
     ],
     "name": "假如给我三天不爆零",
     "organization": "成都树德中学",
-    "team_id": "T368",
+    "id": "T368",
     "unofficial": 1
   },
   {
@@ -3093,7 +3093,7 @@
     "name": "可持久化键盘冒鸽",
     "official": 1,
     "organization": "苏州大学",
-    "team_id": "T371"
+    "id": "T371"
   },
   {
     "coach": "赵雷",
@@ -3105,7 +3105,7 @@
     "name": "树上停滞机",
     "official": 1,
     "organization": "苏州大学",
-    "team_id": "T372"
+    "id": "T372"
   },
   {
     "coach": "林福平",
@@ -3117,7 +3117,7 @@
     "name": "明向故事",
     "official": 1,
     "organization": "太原理工大学",
-    "team_id": "T373"
+    "id": "T373"
   },
   {
     "coach": "喻梅",
@@ -3129,7 +3129,7 @@
     "name": "_Tourist",
     "official": 1,
     "organization": "天津大学",
-    "team_id": "T376"
+    "id": "T376"
   },
   {
     "coach": "喻梅",
@@ -3141,7 +3141,7 @@
     "name": "背着队友偷偷WA",
     "official": 1,
     "organization": "天津大学",
-    "team_id": "T377"
+    "id": "T377"
   },
   {
     "coach": "喻梅",
@@ -3153,7 +3153,7 @@
     "name": "月下带花树",
     "official": 1,
     "organization": "天津大学",
-    "team_id": "T378"
+    "id": "T378"
   },
   {
     "coach": "冉娟",
@@ -3165,7 +3165,7 @@
     "name": "small guo guo退役了",
     "official": 1,
     "organization": "天津大学仁爱学院",
-    "team_id": "T381"
+    "id": "T381"
   },
   {
     "coach": "张磊",
@@ -3176,7 +3176,7 @@
     ],
     "name": "蜡笔小心",
     "organization": "天津大学仁爱学院",
-    "team_id": "T382",
+    "id": "T382",
     "unofficial": 1
   },
   {
@@ -3189,7 +3189,7 @@
     "name": "电脑",
     "official": 1,
     "organization": "同济大学",
-    "team_id": "T385"
+    "id": "T385"
   },
   {
     "coach": "叶晨",
@@ -3201,7 +3201,7 @@
     "name": "机械化就输不了",
     "official": 1,
     "organization": "同济大学",
-    "team_id": "T386"
+    "id": "T386"
   },
   {
     "coach": "柴本成",
@@ -3213,7 +3213,7 @@
     "name": "左手伏特加右手波波沙",
     "official": 1,
     "organization": "浙江万里学院",
-    "team_id": "T388"
+    "id": "T388"
   },
   {
     "coach": "胡明晓",
@@ -3225,7 +3225,7 @@
     "name": "温大一队",
     "official": 1,
     "organization": "温州大学",
-    "team_id": "T389"
+    "id": "T389"
   },
   {
     "coach": "董文永",
@@ -3237,7 +3237,7 @@
     "name": "队友睡着了",
     "official": 1,
     "organization": "武汉大学",
-    "team_id": "T390"
+    "id": "T390"
   },
   {
     "coach": "董文永",
@@ -3249,7 +3249,7 @@
     "name": "今晚不加班",
     "official": 1,
     "organization": "武汉大学",
-    "team_id": "T391"
+    "id": "T391"
   },
   {
     "coach": "彭涛",
@@ -3261,7 +3261,7 @@
     "name": "可持续化TLE",
     "official": 1,
     "organization": "武汉纺织大学",
-    "team_id": "T393"
+    "id": "T393"
   },
   {
     "coach": "李顺新",
@@ -3273,7 +3273,7 @@
     "name": "换个题继续wa",
     "official": 1,
     "organization": "武汉科技大学",
-    "team_id": "T396"
+    "id": "T396"
   },
   {
     "coach": "王晓峰",
@@ -3285,7 +3285,7 @@
     "name": "咩吖",
     "official": 1,
     "organization": "武汉科技大学",
-    "team_id": "T397"
+    "id": "T397"
   },
   {
     "coach": "赵冬冬",
@@ -3297,7 +3297,7 @@
     "name": "WAToFinal",
     "official": 1,
     "organization": "武汉理工大学",
-    "team_id": "T398"
+    "id": "T398"
   },
   {
     "coach": "王志晓",
@@ -3309,7 +3309,7 @@
     "name": "啥都不知道的萌新qaq",
     "official": 1,
     "organization": "西安理工大学",
-    "team_id": "T400"
+    "id": "T400"
   },
   {
     "coach": "吴桐",
@@ -3321,7 +3321,7 @@
     "name": "1e9V",
     "official": 1,
     "organization": "西北大学",
-    "team_id": "T401"
+    "id": "T401"
   },
   {
     "coach": "冯筠",
@@ -3333,7 +3333,7 @@
     "name": "双叶一下",
     "official": 1,
     "organization": "西北大学",
-    "team_id": "T402"
+    "id": "T402"
   },
   {
     "coach": "刘君瑞",
@@ -3345,7 +3345,7 @@
     "name": "教练我们学校有牌啦",
     "official": 1,
     "organization": "西北工业大学",
-    "team_id": "T406"
+    "id": "T406"
   },
   {
     "coach": "刘君瑞",
@@ -3357,7 +3357,7 @@
     "name": "炼金术士",
     "official": 1,
     "organization": "西北工业大学",
-    "team_id": "T407"
+    "id": "T407"
   },
   {
     "coach": "刘君瑞",
@@ -3369,7 +3369,7 @@
     "name": "日暮山水",
     "official": 1,
     "organization": "西北工业大学",
-    "team_id": "T408"
+    "id": "T408"
   },
   {
     "coach": "徐宏喆",
@@ -3381,7 +3381,7 @@
     "name": "渡渡鸟幼儿园",
     "official": 1,
     "organization": "西安交通大学",
-    "team_id": "T409"
+    "id": "T409"
   },
   {
     "coach": "徐宏喆",
@@ -3393,7 +3393,7 @@
     "name": "非自然AC",
     "official": 1,
     "organization": "西安交通大学",
-    "team_id": "T410"
+    "id": "T410"
   },
   {
     "coach": "徐弘喆",
@@ -3405,7 +3405,7 @@
     "name": "速八酒痞",
     "official": 1,
     "organization": "西安交通大学",
-    "team_id": "T411"
+    "id": "T411"
   },
   {
     "coach": "张晓煜",
@@ -3417,7 +3417,7 @@
     "name": "秦汉三人组",
     "official": 1,
     "organization": "西藏民族大学",
-    "team_id": "T413"
+    "id": "T413"
   },
   {
     "coach": "喻琇瑛",
@@ -3429,7 +3429,7 @@
     "name": "唯",
     "official": 1,
     "organization": "西南交通大学",
-    "team_id": "T415"
+    "id": "T415"
   },
   {
     "coach": "喻琇瑛",
@@ -3441,7 +3441,7 @@
     "name": "站着挣钱",
     "official": 1,
     "organization": "西南交通大学",
-    "team_id": "T416"
+    "id": "T416"
   },
   {
     "coach": "谭顺华",
@@ -3453,7 +3453,7 @@
     "name": "Endless",
     "official": 1,
     "organization": "西南科技大学",
-    "team_id": "T418"
+    "id": "T418"
   },
   {
     "coach": "杨春明",
@@ -3465,7 +3465,7 @@
     "name": "Z.C.R",
     "official": 1,
     "organization": "西南科技大学",
-    "team_id": "T419"
+    "id": "T419"
   },
   {
     "coach": "谭顺华",
@@ -3477,7 +3477,7 @@
     "name": "老年打铁选手",
     "official": 1,
     "organization": "西南科技大学",
-    "team_id": "T420"
+    "id": "T420"
   },
   {
     "coach": "谭顺华",
@@ -3489,7 +3489,7 @@
     "name": "其实我们是女队",
     "official": 1,
     "organization": "西南科技大学",
-    "team_id": "T421"
+    "id": "T421"
   },
   {
     "coach": "王琳",
@@ -3500,7 +3500,7 @@
     ],
     "name": "宁说得都对",
     "organization": "西南民族大学",
-    "team_id": "T424",
+    "id": "T424",
     "unofficial": 1
   },
   {
@@ -3513,7 +3513,7 @@
     "name": "肉蛋葱鸡",
     "official": 1,
     "organization": "西南民族大学",
-    "team_id": "T425"
+    "id": "T425"
   },
   {
     "coach": "刘小玲",
@@ -3525,7 +3525,7 @@
     "name": "运行错误",
     "official": 1,
     "organization": "西南石油大学",
-    "team_id": "T426"
+    "id": "T426"
   },
   {
     "coach": "卢云宏",
@@ -3537,7 +3537,7 @@
     "name": "伊丽莎白",
     "official": 1,
     "organization": "烟台大学",
-    "team_id": "T430"
+    "id": "T430"
   },
   {
     "coach": "荆树旭",
@@ -3549,7 +3549,7 @@
     "name": "打完比赛去吃黄焖鸡",
     "official": 1,
     "organization": "长安大学",
-    "team_id": "T432"
+    "id": "T432"
   },
   {
     "coach": "王睿",
@@ -3560,7 +3560,7 @@
     ],
     "name": "1是素数",
     "organization": "长春理工大学",
-    "team_id": "T434",
+    "id": "T434",
     "unofficial": 1
   },
   {
@@ -3572,7 +3572,7 @@
     ],
     "name": "金猫非猫",
     "organization": "长春理工大学",
-    "team_id": "T435",
+    "id": "T435",
     "unofficial": 1
   },
   {
@@ -3585,7 +3585,7 @@
     "name": "听取蛙声一片",
     "official": 1,
     "organization": "长春理工大学",
-    "team_id": "T436"
+    "id": "T436"
   },
   {
     "coach": "李华",
@@ -3597,7 +3597,7 @@
     "name": "我才是长理九队",
     "official": 1,
     "organization": "长春理工大学",
-    "team_id": "T437"
+    "id": "T437"
   },
   {
     "coach": "王睿",
@@ -3609,7 +3609,7 @@
     "name": "我真是长理9队",
     "official": 1,
     "organization": "长春理工大学",
-    "team_id": "T438"
+    "id": "T438"
   },
   {
     "coach": "赵建平",
@@ -3621,7 +3621,7 @@
     "name": "长理-1队",
     "official": 1,
     "organization": "长春理工大学",
-    "team_id": "T439"
+    "id": "T439"
   },
   {
     "coach": "邓泽林",
@@ -3633,7 +3633,7 @@
     "name": "小学生轻点虐",
     "official": 1,
     "organization": "长沙理工大学",
-    "team_id": "T441"
+    "id": "T441"
   },
   {
     "coach": "邓广慧",
@@ -3644,7 +3644,7 @@
     ],
     "name": "邪王真眼",
     "organization": "长沙理工大学",
-    "team_id": "T442",
+    "id": "T442",
     "unofficial": 1
   },
   {
@@ -3657,7 +3657,7 @@
     "name": "CraZyMoon",
     "official": 1,
     "organization": "浙江大学",
-    "team_id": "T443"
+    "id": "T443"
   },
   {
     "coach": "王灿",
@@ -3669,7 +3669,7 @@
     "name": "无人知晓的队伍名称",
     "official": 1,
     "organization": "浙江大学",
-    "team_id": "T444"
+    "id": "T444"
   },
   {
     "coach": "王灿",
@@ -3681,7 +3681,7 @@
     "name": "虚空之梦",
     "official": 1,
     "organization": "浙江大学",
-    "team_id": "T445"
+    "id": "T445"
   },
   {
     "coach": "柯海丰",
@@ -3693,7 +3693,7 @@
     "name": "童话术士",
     "official": 1,
     "organization": "浙大城市学院",
-    "team_id": "T446"
+    "id": "T446"
   },
   {
     "coach": "韩姗姗",
@@ -3705,7 +3705,7 @@
     "name": "ZJUT12",
     "official": 1,
     "organization": "浙江工业大学",
-    "team_id": "T450"
+    "id": "T450"
   },
   {
     "coach": "王春平",
@@ -3717,7 +3717,7 @@
     "name": "ZJUT13",
     "official": 1,
     "organization": "浙江工业大学",
-    "team_id": "T451"
+    "id": "T451"
   },
   {
     "coach": "韩姗姗",
@@ -3728,7 +3728,7 @@
     ],
     "name": "潮鸣",
     "organization": "浙江工业大学",
-    "team_id": "T452",
+    "id": "T452",
     "unofficial": 1
   },
   {
@@ -3740,7 +3740,7 @@
     ],
     "name": "耶梦加得",
     "organization": "浙江工业大学",
-    "team_id": "T453",
+    "id": "T453",
     "unofficial": 1
   },
   {
@@ -3753,7 +3753,7 @@
     "name": "这次一定",
     "official": 1,
     "organization": "浙江科技学院",
-    "team_id": "T456"
+    "id": "T456"
   },
   {
     "coach": "叶海荣",
@@ -3765,7 +3765,7 @@
     "name": "奶茶茶",
     "official": 1,
     "organization": "浙江理工大学",
-    "team_id": "T457"
+    "id": "T457"
   },
   {
     "coach": "叶海荣",
@@ -3777,7 +3777,7 @@
     "name": "你好骚啊",
     "official": 1,
     "organization": "浙江理工大学",
-    "team_id": "T458"
+    "id": "T458"
   },
   {
     "coach": "叶海荣",
@@ -3789,7 +3789,7 @@
     "name": "又双叒叕AC了",
     "official": 1,
     "organization": "浙江理工大学",
-    "team_id": "T459"
+    "id": "T459"
   },
   {
     "coach": "童孟军",
@@ -3801,7 +3801,7 @@
     "name": "AC不如跳舞",
     "official": 1,
     "organization": "浙江农林大学",
-    "team_id": "T462"
+    "id": "T462"
   },
   {
     "coach": "童孟军",
@@ -3813,7 +3813,7 @@
     "name": "此处为铜牌线",
     "official": 1,
     "organization": "浙江农林大学",
-    "team_id": "T463"
+    "id": "T463"
   },
   {
     "coach": "童孟军",
@@ -3825,7 +3825,7 @@
     "name": "讨论组",
     "official": 1,
     "organization": "浙江农林大学",
-    "team_id": "T464"
+    "id": "T464"
   },
   {
     "coach": "叶荣华",
@@ -3837,7 +3837,7 @@
     "name": "达芬奇骑芬达",
     "official": 1,
     "organization": "浙江师范大学",
-    "team_id": "T467"
+    "id": "T467"
   },
   {
     "coach": "韩建民",
@@ -3848,7 +3848,7 @@
     ],
     "name": "你们说对不对",
     "organization": "浙江师范大学",
-    "team_id": "T468",
+    "id": "T468",
     "unofficial": 1
   },
   {
@@ -3861,7 +3861,7 @@
     "name": "嘤嘤嘤",
     "official": 1,
     "organization": "浙江师范大学",
-    "team_id": "T469"
+    "id": "T469"
   },
   {
     "coach": "罗杰",
@@ -3873,7 +3873,7 @@
     "name": "小伙子你那什么车",
     "official": 1,
     "organization": "浙江中医药大学",
-    "team_id": "T472"
+    "id": "T472"
   },
   {
     "coach": "罗杰",
@@ -3885,7 +3885,7 @@
     "name": "一个滑铲",
     "official": 1,
     "organization": "浙江中医药大学",
-    "team_id": "T473"
+    "id": "T473"
   },
   {
     "coach": "张卫星",
@@ -3897,7 +3897,7 @@
     "name": "ZZU_0x11",
     "official": 1,
     "organization": "郑州大学",
-    "team_id": "T474"
+    "id": "T474"
   },
   {
     "coach": "吴云鹏",
@@ -3908,7 +3908,7 @@
     ],
     "name": "ZZU_0x22",
     "organization": "郑州大学",
-    "team_id": "T475",
+    "id": "T475",
     "unofficial": 1
   },
   {
@@ -3921,7 +3921,7 @@
     "name": "ZZU_0x44",
     "official": 1,
     "organization": "郑州大学",
-    "team_id": "T476"
+    "id": "T476"
   },
   {
     "coach": "吴云鹏",
@@ -3932,7 +3932,7 @@
     ],
     "name": "ZZU_0x88",
     "organization": "郑州大学",
-    "team_id": "T477",
+    "id": "T477",
     "unofficial": 1
   },
   {
@@ -3944,7 +3944,7 @@
     ],
     "name": "ZZU_0xEE",
     "organization": "郑州大学",
-    "team_id": "T478",
+    "id": "T478",
     "unofficial": 1
   },
   {
@@ -3956,7 +3956,7 @@
     ],
     "name": "NAN",
     "organization": "郑州轻工业大学",
-    "team_id": "T479",
+    "id": "T479",
     "unofficial": 1
   },
   {
@@ -3969,7 +3969,7 @@
     "name": "轻大幼儿园",
     "official": 1,
     "organization": "郑州轻工业大学",
-    "team_id": "T480"
+    "id": "T480"
   },
   {
     "coach": "李晔",
@@ -3980,7 +3980,7 @@
     ],
     "name": "这题太难，交给队友",
     "organization": "郑州轻工业大学",
-    "team_id": "T481",
+    "id": "T481",
     "unofficial": 1
   },
   {
@@ -3992,7 +3992,7 @@
     ],
     "name": "不做选择我们都要",
     "organization": "中北大学",
-    "team_id": "T483",
+    "id": "T483",
     "unofficial": 1
   },
   {
@@ -4005,7 +4005,7 @@
     "name": "键盘攻击伤害加倍",
     "official": 1,
     "organization": "中北大学",
-    "team_id": "T484"
+    "id": "T484"
   },
   {
     "coach": "张子臻",
@@ -4017,7 +4017,7 @@
     "name": "吃啥啥不剩",
     "official": 1,
     "organization": "中山大学",
-    "team_id": "T489"
+    "id": "T489"
   },
   {
     "coach": "林瀚",
@@ -4029,7 +4029,7 @@
     "name": "枸杞不加冰",
     "official": 1,
     "organization": "中山大学",
-    "team_id": "T490"
+    "id": "T490"
   },
   {
     "coach": "林瀚",
@@ -4040,7 +4040,7 @@
     ],
     "name": "歪比歪比",
     "organization": "中山大学",
-    "team_id": "T491",
+    "id": "T491",
     "unofficial": 1
   },
   {
@@ -4053,7 +4053,7 @@
     "name": "午餐奶",
     "official": 1,
     "organization": "中山大学",
-    "team_id": "T492"
+    "id": "T492"
   },
   {
     "coach": "闻育",
@@ -4065,7 +4065,7 @@
     "name": "超时自动机",
     "official": 1,
     "organization": "中国计量大学",
-    "team_id": "T494"
+    "id": "T494"
   },
   {
     "coach": "刘卫平",
@@ -4077,7 +4077,7 @@
     "name": "队友老划水我好没面子",
     "official": 1,
     "organization": "中南民族大学",
-    "team_id": "T497"
+    "id": "T497"
   },
   {
     "coach": "李佳",
@@ -4089,7 +4089,7 @@
     "name": "今晚打老虎",
     "official": 1,
     "organization": "重庆大学",
-    "team_id": "T498"
+    "id": "T498"
   },
   {
     "coach": "兰鑫",
@@ -4101,7 +4101,7 @@
     "name": "平安喜乐",
     "official": 1,
     "organization": "重庆大学",
-    "team_id": "T499"
+    "id": "T499"
   },
   {
     "coach": "兰鑫",
@@ -4113,7 +4113,7 @@
     "name": "一斤甲鱼",
     "official": 1,
     "organization": "重庆大学",
-    "team_id": "T500"
+    "id": "T500"
   },
   {
     "coach": "甘玲",
@@ -4125,7 +4125,7 @@
     "name": "老八秘制小汉堡",
     "official": 1,
     "organization": "重庆邮电大学",
-    "team_id": "T501"
+    "id": "T501"
   },
   {
     "coach": "甘玲",
@@ -4136,7 +4136,7 @@
     ],
     "name": "乐子",
     "organization": "重庆邮电大学",
-    "team_id": "T502",
+    "id": "T502",
     "unofficial": 1
   },
   {
@@ -4148,7 +4148,7 @@
     ],
     "name": "未名",
     "organization": "重庆邮电大学",
-    "team_id": "T503",
+    "id": "T503",
     "unofficial": 1
   }
 ]

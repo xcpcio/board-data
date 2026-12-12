@@ -1,6 +1,6 @@
 [
   {
-    "team_id": "1",
+    "id": "1",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -15,7 +15,7 @@
     "icpc_id": "381059"
   },
   {
-    "team_id": "2",
+    "id": "2",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -30,7 +30,7 @@
     "icpc_id": "381058"
   },
   {
-    "team_id": "3",
+    "id": "3",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -45,7 +45,7 @@
     "icpc_id": "382666"
   },
   {
-    "team_id": "4",
+    "id": "4",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -60,7 +60,7 @@
     "icpc_id": "385438"
   },
   {
-    "team_id": "5",
+    "id": "5",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -75,7 +75,7 @@
     "icpc_id": "382563"
   },
   {
-    "team_id": "6",
+    "id": "6",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -90,7 +90,7 @@
     "icpc_id": "380129"
   },
   {
-    "team_id": "7",
+    "id": "7",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -105,7 +105,7 @@
     "icpc_id": "380681"
   },
   {
-    "team_id": "8",
+    "id": "8",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -120,7 +120,7 @@
     "icpc_id": "380903"
   },
   {
-    "team_id": "9",
+    "id": "9",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -135,7 +135,7 @@
     "icpc_id": "376225"
   },
   {
-    "team_id": "10",
+    "id": "10",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -150,7 +150,7 @@
     "icpc_id": "376039"
   },
   {
-    "team_id": "11",
+    "id": "11",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -165,7 +165,7 @@
     "icpc_id": "382668"
   },
   {
-    "team_id": "12",
+    "id": "12",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -179,7 +179,7 @@
     ]
   },
   {
-    "team_id": "13",
+    "id": "13",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -194,7 +194,7 @@
     "icpc_id": "382960"
   },
   {
-    "team_id": "14",
+    "id": "14",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -209,7 +209,7 @@
     "icpc_id": "382667"
   },
   {
-    "team_id": "15",
+    "id": "15",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -224,7 +224,7 @@
     "icpc_id": "376731"
   },
   {
-    "team_id": "16",
+    "id": "16",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -239,7 +239,7 @@
     "icpc_id": "379442"
   },
   {
-    "team_id": "17",
+    "id": "17",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -254,7 +254,7 @@
     "icpc_id": "374849"
   },
   {
-    "team_id": "18",
+    "id": "18",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -269,7 +269,7 @@
     "icpc_id": "382033"
   },
   {
-    "team_id": "19",
+    "id": "19",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -284,7 +284,7 @@
     "icpc_id": "382564"
   },
   {
-    "team_id": "20",
+    "id": "20",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -299,7 +299,7 @@
     "icpc_id": "379184"
   },
   {
-    "team_id": "21",
+    "id": "21",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -314,7 +314,7 @@
     "icpc_id": "381718"
   },
   {
-    "team_id": "22",
+    "id": "22",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -329,7 +329,7 @@
     "icpc_id": "377447"
   },
   {
-    "team_id": "23",
+    "id": "23",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -344,7 +344,7 @@
     "icpc_id": "377060"
   },
   {
-    "team_id": "24",
+    "id": "24",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -359,7 +359,7 @@
     "icpc_id": "380447"
   },
   {
-    "team_id": "25",
+    "id": "25",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -373,7 +373,7 @@
     ]
   },
   {
-    "team_id": "26",
+    "id": "26",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -388,7 +388,7 @@
     "icpc_id": "376745"
   },
   {
-    "team_id": "27",
+    "id": "27",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -403,7 +403,7 @@
     "icpc_id": "380123"
   },
   {
-    "team_id": "28",
+    "id": "28",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -418,7 +418,7 @@
     "icpc_id": "381212"
   },
   {
-    "team_id": "29",
+    "id": "29",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -432,7 +432,7 @@
     ]
   },
   {
-    "team_id": "30",
+    "id": "30",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -447,7 +447,7 @@
     "icpc_id": "385382"
   },
   {
-    "team_id": "31",
+    "id": "31",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -461,7 +461,7 @@
     ]
   },
   {
-    "team_id": "32",
+    "id": "32",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -476,7 +476,7 @@
     "icpc_id": "380376"
   },
   {
-    "team_id": "33",
+    "id": "33",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -491,7 +491,7 @@
     "icpc_id": "383403"
   },
   {
-    "team_id": "34",
+    "id": "34",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -506,7 +506,7 @@
     "icpc_id": "380842"
   },
   {
-    "team_id": "35",
+    "id": "35",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -521,7 +521,7 @@
     "icpc_id": "381211"
   },
   {
-    "team_id": "36",
+    "id": "36",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -536,7 +536,7 @@
     "icpc_id": "382568"
   },
   {
-    "team_id": "37",
+    "id": "37",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -551,7 +551,7 @@
     "icpc_id": "386430"
   },
   {
-    "team_id": "38",
+    "id": "38",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -566,7 +566,7 @@
     "icpc_id": "381723"
   },
   {
-    "team_id": "39",
+    "id": "39",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -581,7 +581,7 @@
     "icpc_id": "382034"
   },
   {
-    "team_id": "40",
+    "id": "40",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -596,7 +596,7 @@
     "icpc_id": "379519"
   },
   {
-    "team_id": "41",
+    "id": "41",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -611,7 +611,7 @@
     "icpc_id": "384584"
   },
   {
-    "team_id": "42",
+    "id": "42",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -625,7 +625,7 @@
     ]
   },
   {
-    "team_id": "43",
+    "id": "43",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -640,7 +640,7 @@
     "icpc_id": "384802"
   },
   {
-    "team_id": "44",
+    "id": "44",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -655,7 +655,7 @@
     "icpc_id": "382506"
   },
   {
-    "team_id": "45",
+    "id": "45",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -669,7 +669,7 @@
     ]
   },
   {
-    "team_id": "46",
+    "id": "46",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -684,7 +684,7 @@
     "icpc_id": "383397"
   },
   {
-    "team_id": "47",
+    "id": "47",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -699,7 +699,7 @@
     "icpc_id": "383577"
   },
   {
-    "team_id": "48",
+    "id": "48",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -714,7 +714,7 @@
     "icpc_id": "380582"
   },
   {
-    "team_id": "49",
+    "id": "49",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -729,7 +729,7 @@
     "icpc_id": "381213"
   },
   {
-    "team_id": "50",
+    "id": "50",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -744,7 +744,7 @@
     "icpc_id": "377446"
   },
   {
-    "team_id": "51",
+    "id": "51",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -759,7 +759,7 @@
     "icpc_id": "380448"
   },
   {
-    "team_id": "52",
+    "id": "52",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -774,7 +774,7 @@
     "icpc_id": "376150"
   },
   {
-    "team_id": "53",
+    "id": "53",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -789,7 +789,7 @@
     "icpc_id": "383398"
   },
   {
-    "team_id": "54",
+    "id": "54",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -804,7 +804,7 @@
     "icpc_id": "380377"
   },
   {
-    "team_id": "55",
+    "id": "55",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -819,7 +819,7 @@
     "icpc_id": "384804"
   },
   {
-    "team_id": "56",
+    "id": "56",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -834,7 +834,7 @@
     "icpc_id": "382612"
   },
   {
-    "team_id": "57",
+    "id": "57",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -849,7 +849,7 @@
     "icpc_id": "380128"
   },
   {
-    "team_id": "58",
+    "id": "58",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -864,7 +864,7 @@
     "icpc_id": "392030"
   },
   {
-    "team_id": "59",
+    "id": "59",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -879,7 +879,7 @@
     "icpc_id": "390577"
   },
   {
-    "team_id": "60",
+    "id": "60",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -894,7 +894,7 @@
     "icpc_id": "380986"
   },
   {
-    "team_id": "61",
+    "id": "61",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -909,7 +909,7 @@
     "icpc_id": "383626"
   },
   {
-    "team_id": "62",
+    "id": "62",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -924,7 +924,7 @@
     "icpc_id": "377689"
   },
   {
-    "team_id": "63",
+    "id": "63",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -939,7 +939,7 @@
     "icpc_id": "384432"
   },
   {
-    "team_id": "64",
+    "id": "64",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -954,7 +954,7 @@
     "icpc_id": "379102"
   },
   {
-    "team_id": "65",
+    "id": "65",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -969,7 +969,7 @@
     "icpc_id": "384043"
   },
   {
-    "team_id": "66",
+    "id": "66",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -984,7 +984,7 @@
     "icpc_id": "378448"
   },
   {
-    "team_id": "67",
+    "id": "67",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -999,7 +999,7 @@
     "icpc_id": "381719"
   },
   {
-    "team_id": "68",
+    "id": "68",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -1014,7 +1014,7 @@
     "icpc_id": "381166"
   },
   {
-    "team_id": "69",
+    "id": "69",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -1029,7 +1029,7 @@
     "icpc_id": "380851"
   },
   {
-    "team_id": "70",
+    "id": "70",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -1044,7 +1044,7 @@
     "icpc_id": "382565"
   },
   {
-    "team_id": "71",
+    "id": "71",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -1059,7 +1059,7 @@
     "icpc_id": "378552"
   },
   {
-    "team_id": "72",
+    "id": "72",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -1074,7 +1074,7 @@
     "icpc_id": "384082"
   },
   {
-    "team_id": "73",
+    "id": "73",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -1089,7 +1089,7 @@
     "icpc_id": "385972"
   },
   {
-    "team_id": "74",
+    "id": "74",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -1104,7 +1104,7 @@
     "icpc_id": "391219"
   },
   {
-    "team_id": "75",
+    "id": "75",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -1119,7 +1119,7 @@
     "icpc_id": "383531"
   },
   {
-    "team_id": "76",
+    "id": "76",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -1134,7 +1134,7 @@
     "icpc_id": "384104"
   },
   {
-    "team_id": "77",
+    "id": "77",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -1149,7 +1149,7 @@
     "icpc_id": "380100"
   },
   {
-    "team_id": "78",
+    "id": "78",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -1164,7 +1164,7 @@
     "icpc_id": "385529"
   },
   {
-    "team_id": "79",
+    "id": "79",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -1179,7 +1179,7 @@
     "icpc_id": "383072"
   },
   {
-    "team_id": "80",
+    "id": "80",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -1194,7 +1194,7 @@
     "icpc_id": "381857"
   },
   {
-    "team_id": "81",
+    "id": "81",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -1208,7 +1208,7 @@
     ]
   },
   {
-    "team_id": "82",
+    "id": "82",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -1223,7 +1223,7 @@
     "icpc_id": "381005"
   },
   {
-    "team_id": "83",
+    "id": "83",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -1237,7 +1237,7 @@
     ]
   },
   {
-    "team_id": "84",
+    "id": "84",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -1252,7 +1252,7 @@
     "icpc_id": "377059"
   },
   {
-    "team_id": "85",
+    "id": "85",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -1267,7 +1267,7 @@
     "icpc_id": "380130"
   },
   {
-    "team_id": "86",
+    "id": "86",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -1282,7 +1282,7 @@
     "icpc_id": "379016"
   },
   {
-    "team_id": "87",
+    "id": "87",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -1297,7 +1297,7 @@
     "icpc_id": "382573"
   },
   {
-    "team_id": "88",
+    "id": "88",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -1312,7 +1312,7 @@
     "icpc_id": "382488"
   },
   {
-    "team_id": "89",
+    "id": "89",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -1327,7 +1327,7 @@
     "icpc_id": "379568"
   },
   {
-    "team_id": "90",
+    "id": "90",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -1342,7 +1342,7 @@
     "icpc_id": "382436"
   },
   {
-    "team_id": "91",
+    "id": "91",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -1357,7 +1357,7 @@
     "icpc_id": "390996"
   },
   {
-    "team_id": "92",
+    "id": "92",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -1372,7 +1372,7 @@
     "icpc_id": "381979"
   },
   {
-    "team_id": "93",
+    "id": "93",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -1387,7 +1387,7 @@
     "icpc_id": "381724"
   },
   {
-    "team_id": "94",
+    "id": "94",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -1402,7 +1402,7 @@
     "icpc_id": "377690"
   },
   {
-    "team_id": "95",
+    "id": "95",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -1417,7 +1417,7 @@
     "icpc_id": "381187"
   },
   {
-    "team_id": "96",
+    "id": "96",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -1432,7 +1432,7 @@
     "icpc_id": "392057"
   },
   {
-    "team_id": "97",
+    "id": "97",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -1447,7 +1447,7 @@
     "icpc_id": "378949"
   },
   {
-    "team_id": "98",
+    "id": "98",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -1462,7 +1462,7 @@
     "icpc_id": "381874"
   },
   {
-    "team_id": "99",
+    "id": "99",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -1477,7 +1477,7 @@
     "icpc_id": "382487"
   },
   {
-    "team_id": "100",
+    "id": "100",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -1492,7 +1492,7 @@
     "icpc_id": "381734"
   },
   {
-    "team_id": "101",
+    "id": "101",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -1507,7 +1507,7 @@
     "icpc_id": "380881"
   },
   {
-    "team_id": "102",
+    "id": "102",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -1522,7 +1522,7 @@
     "icpc_id": "380848"
   },
   {
-    "team_id": "103",
+    "id": "103",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -1537,7 +1537,7 @@
     "icpc_id": "382640"
   },
   {
-    "team_id": "104",
+    "id": "104",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -1552,7 +1552,7 @@
     "icpc_id": "383077"
   },
   {
-    "team_id": "105",
+    "id": "105",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -1567,7 +1567,7 @@
     "icpc_id": "381125"
   },
   {
-    "team_id": "106",
+    "id": "106",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -1582,7 +1582,7 @@
     "icpc_id": "380896"
   },
   {
-    "team_id": "107",
+    "id": "107",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -1597,7 +1597,7 @@
     "icpc_id": "384803"
   },
   {
-    "team_id": "108",
+    "id": "108",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -1612,7 +1612,7 @@
     "icpc_id": "382560"
   },
   {
-    "team_id": "109",
+    "id": "109",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -1627,7 +1627,7 @@
     "icpc_id": "378934"
   },
   {
-    "team_id": "110",
+    "id": "110",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -1642,7 +1642,7 @@
     "icpc_id": "382631"
   },
   {
-    "team_id": "111",
+    "id": "111",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -1657,7 +1657,7 @@
     "icpc_id": "384431"
   },
   {
-    "team_id": "112",
+    "id": "112",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -1672,7 +1672,7 @@
     "icpc_id": "380802"
   },
   {
-    "team_id": "113",
+    "id": "113",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -1687,7 +1687,7 @@
     "icpc_id": "382024"
   },
   {
-    "team_id": "114",
+    "id": "114",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -1702,7 +1702,7 @@
     "icpc_id": "390579"
   },
   {
-    "team_id": "115",
+    "id": "115",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -1717,7 +1717,7 @@
     "icpc_id": "379103"
   },
   {
-    "team_id": "116",
+    "id": "116",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -1732,7 +1732,7 @@
     "icpc_id": "386043"
   },
   {
-    "team_id": "117",
+    "id": "117",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -1747,7 +1747,7 @@
     "icpc_id": "381060"
   },
   {
-    "team_id": "118",
+    "id": "118",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -1762,7 +1762,7 @@
     "icpc_id": "381007"
   },
   {
-    "team_id": "119",
+    "id": "119",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -1777,7 +1777,7 @@
     "icpc_id": "387376"
   },
   {
-    "team_id": "120",
+    "id": "120",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -1792,7 +1792,7 @@
     "icpc_id": "380449"
   },
   {
-    "team_id": "121",
+    "id": "121",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -1807,7 +1807,7 @@
     "icpc_id": "380418"
   },
   {
-    "team_id": "122",
+    "id": "122",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -1822,7 +1822,7 @@
     "icpc_id": "378330"
   },
   {
-    "team_id": "123",
+    "id": "123",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -1837,7 +1837,7 @@
     "icpc_id": "380877"
   },
   {
-    "team_id": "124",
+    "id": "124",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -1852,7 +1852,7 @@
     "icpc_id": "381720"
   },
   {
-    "team_id": "125",
+    "id": "125",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -1867,7 +1867,7 @@
     "icpc_id": "388022"
   },
   {
-    "team_id": "126",
+    "id": "126",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -1882,7 +1882,7 @@
     "icpc_id": "384161"
   },
   {
-    "team_id": "127",
+    "id": "127",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -1897,7 +1897,7 @@
     "icpc_id": "380987"
   },
   {
-    "team_id": "128",
+    "id": "128",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -1912,7 +1912,7 @@
     "icpc_id": "381135"
   },
   {
-    "team_id": "129",
+    "id": "129",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -1927,7 +1927,7 @@
     "icpc_id": "384586"
   },
   {
-    "team_id": "130",
+    "id": "130",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -1942,7 +1942,7 @@
     "icpc_id": "379379"
   },
   {
-    "team_id": "131",
+    "id": "131",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -1957,7 +1957,7 @@
     "icpc_id": "382641"
   },
   {
-    "team_id": "132",
+    "id": "132",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -1972,7 +1972,7 @@
     "icpc_id": "383532"
   },
   {
-    "team_id": "133",
+    "id": "133",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -1986,7 +1986,7 @@
     ]
   },
   {
-    "team_id": "134",
+    "id": "134",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -2001,7 +2001,7 @@
     "icpc_id": "384702"
   },
   {
-    "team_id": "135",
+    "id": "135",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -2016,7 +2016,7 @@
     "icpc_id": "387533"
   },
   {
-    "team_id": "136",
+    "id": "136",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -2031,7 +2031,7 @@
     "icpc_id": "384083"
   },
   {
-    "team_id": "137",
+    "id": "137",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -2046,7 +2046,7 @@
     "icpc_id": "377032"
   },
   {
-    "team_id": "138",
+    "id": "138",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -2061,7 +2061,7 @@
     "icpc_id": "392567"
   },
   {
-    "team_id": "139",
+    "id": "139",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -2076,7 +2076,7 @@
     "icpc_id": "382007"
   },
   {
-    "team_id": "140",
+    "id": "140",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -2091,7 +2091,7 @@
     "icpc_id": "381167"
   },
   {
-    "team_id": "141",
+    "id": "141",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -2106,7 +2106,7 @@
     "icpc_id": "382035"
   },
   {
-    "team_id": "142",
+    "id": "142",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -2121,7 +2121,7 @@
     "icpc_id": "384701"
   },
   {
-    "team_id": "143",
+    "id": "143",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -2136,7 +2136,7 @@
     "icpc_id": "392848"
   },
   {
-    "team_id": "144",
+    "id": "144",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -2151,7 +2151,7 @@
     "icpc_id": "384430"
   },
   {
-    "team_id": "145",
+    "id": "145",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -2166,7 +2166,7 @@
     "icpc_id": "382572"
   },
   {
-    "team_id": "146",
+    "id": "146",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -2181,7 +2181,7 @@
     "icpc_id": "389837"
   },
   {
-    "team_id": "147",
+    "id": "147",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -2196,7 +2196,7 @@
     "icpc_id": "380801"
   },
   {
-    "team_id": "148",
+    "id": "148",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -2211,7 +2211,7 @@
     "icpc_id": "382664"
   },
   {
-    "team_id": "149",
+    "id": "149",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -2226,7 +2226,7 @@
     "icpc_id": "377033"
   },
   {
-    "team_id": "150",
+    "id": "150",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -2241,7 +2241,7 @@
     "icpc_id": "384162"
   },
   {
-    "team_id": "151",
+    "id": "151",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -2256,7 +2256,7 @@
     "icpc_id": "391731"
   },
   {
-    "team_id": "152",
+    "id": "152",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -2271,7 +2271,7 @@
     "icpc_id": "383404"
   },
   {
-    "team_id": "153",
+    "id": "153",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -2286,7 +2286,7 @@
     "icpc_id": "381911"
   },
   {
-    "team_id": "154",
+    "id": "154",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -2301,7 +2301,7 @@
     "icpc_id": "378834"
   },
   {
-    "team_id": "155",
+    "id": "155",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -2316,7 +2316,7 @@
     "icpc_id": "384599"
   },
   {
-    "team_id": "156",
+    "id": "156",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -2331,7 +2331,7 @@
     "icpc_id": "382507"
   },
   {
-    "team_id": "157",
+    "id": "157",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -2346,7 +2346,7 @@
     "icpc_id": "392133"
   },
   {
-    "team_id": "158",
+    "id": "158",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -2361,7 +2361,7 @@
     "icpc_id": "380005"
   },
   {
-    "team_id": "159",
+    "id": "159",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -2376,7 +2376,7 @@
     "icpc_id": "401242"
   },
   {
-    "team_id": "160",
+    "id": "160",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -2391,7 +2391,7 @@
     "icpc_id": "380882"
   },
   {
-    "team_id": "161",
+    "id": "161",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -2406,7 +2406,7 @@
     "icpc_id": "382762"
   },
   {
-    "team_id": "162",
+    "id": "162",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -2421,7 +2421,7 @@
     "icpc_id": "386230"
   },
   {
-    "team_id": "163",
+    "id": "163",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -2436,7 +2436,7 @@
     "icpc_id": "384065"
   },
   {
-    "team_id": "164",
+    "id": "164",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -2451,7 +2451,7 @@
     "icpc_id": "394349"
   },
   {
-    "team_id": "165",
+    "id": "165",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -2466,7 +2466,7 @@
     "icpc_id": "383315"
   },
   {
-    "team_id": "166",
+    "id": "166",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -2481,7 +2481,7 @@
     "icpc_id": "381851"
   },
   {
-    "team_id": "167",
+    "id": "167",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -2496,7 +2496,7 @@
     "icpc_id": "381845"
   },
   {
-    "team_id": "168",
+    "id": "168",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -2511,7 +2511,7 @@
     "icpc_id": "380982"
   },
   {
-    "team_id": "169",
+    "id": "169",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -2526,7 +2526,7 @@
     "icpc_id": "382535"
   },
   {
-    "team_id": "170",
+    "id": "170",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -2541,7 +2541,7 @@
     "icpc_id": "381741"
   },
   {
-    "team_id": "171",
+    "id": "171",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -2556,7 +2556,7 @@
     "icpc_id": "379885"
   },
   {
-    "team_id": "172",
+    "id": "172",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -2571,7 +2571,7 @@
     "icpc_id": "376224"
   },
   {
-    "team_id": "173",
+    "id": "173",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -2586,7 +2586,7 @@
     "icpc_id": "393722"
   },
   {
-    "team_id": "174",
+    "id": "174",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -2601,7 +2601,7 @@
     "icpc_id": "377159"
   },
   {
-    "team_id": "175",
+    "id": "175",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -2616,7 +2616,7 @@
     "icpc_id": "379955"
   },
   {
-    "team_id": "176",
+    "id": "176",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -2631,7 +2631,7 @@
     "icpc_id": "380107"
   },
   {
-    "team_id": "177",
+    "id": "177",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -2646,7 +2646,7 @@
     "icpc_id": "379886"
   },
   {
-    "team_id": "178",
+    "id": "178",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -2661,7 +2661,7 @@
     "icpc_id": "382037"
   },
   {
-    "team_id": "179",
+    "id": "179",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -2676,7 +2676,7 @@
     "icpc_id": "389846"
   },
   {
-    "team_id": "180",
+    "id": "180",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -2691,7 +2691,7 @@
     "icpc_id": "382383"
   },
   {
-    "team_id": "181",
+    "id": "181",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -2706,7 +2706,7 @@
     "icpc_id": "394342"
   },
   {
-    "team_id": "182",
+    "id": "182",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -2721,7 +2721,7 @@
     "icpc_id": "380878"
   },
   {
-    "team_id": "183",
+    "id": "183",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -2736,7 +2736,7 @@
     "icpc_id": "376863"
   },
   {
-    "team_id": "184",
+    "id": "184",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -2751,7 +2751,7 @@
     "icpc_id": "379443"
   },
   {
-    "team_id": "185",
+    "id": "185",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -2766,7 +2766,7 @@
     "icpc_id": "383190"
   },
   {
-    "team_id": "186",
+    "id": "186",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -2781,7 +2781,7 @@
     "icpc_id": "382051"
   },
   {
-    "team_id": "187",
+    "id": "187",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -2796,7 +2796,7 @@
     "icpc_id": "382508"
   },
   {
-    "team_id": "188",
+    "id": "188",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -2811,7 +2811,7 @@
     "icpc_id": "381224"
   },
   {
-    "team_id": "189",
+    "id": "189",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -2826,7 +2826,7 @@
     "icpc_id": "382764"
   },
   {
-    "team_id": "190",
+    "id": "190",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -2841,7 +2841,7 @@
     "icpc_id": "386231"
   },
   {
-    "team_id": "191",
+    "id": "191",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -2856,7 +2856,7 @@
     "icpc_id": "384269"
   },
   {
-    "team_id": "192",
+    "id": "192",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -2871,7 +2871,7 @@
     "icpc_id": "394242"
   },
   {
-    "team_id": "193",
+    "id": "193",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -2886,7 +2886,7 @@
     "icpc_id": "380378"
   },
   {
-    "team_id": "194",
+    "id": "194",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -2901,7 +2901,7 @@
     "icpc_id": "378003"
   },
   {
-    "team_id": "195",
+    "id": "195",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -2916,7 +2916,7 @@
     "icpc_id": "380084"
   },
   {
-    "team_id": "196",
+    "id": "196",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -2931,7 +2931,7 @@
     "icpc_id": "380584"
   },
   {
-    "team_id": "197",
+    "id": "197",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -2946,7 +2946,7 @@
     "icpc_id": "381895"
   },
   {
-    "team_id": "198",
+    "id": "198",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -2961,7 +2961,7 @@
     "icpc_id": "383601"
   },
   {
-    "team_id": "199",
+    "id": "199",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -2976,7 +2976,7 @@
     "icpc_id": "383503"
   },
   {
-    "team_id": "200",
+    "id": "200",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -2991,7 +2991,7 @@
     "icpc_id": "381681"
   },
   {
-    "team_id": "201",
+    "id": "201",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -3006,7 +3006,7 @@
     "icpc_id": "384600"
   },
   {
-    "team_id": "202",
+    "id": "202",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -3020,7 +3020,7 @@
     ]
   },
   {
-    "team_id": "203",
+    "id": "203",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -3035,7 +3035,7 @@
     "icpc_id": "377305"
   },
   {
-    "team_id": "204",
+    "id": "204",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -3050,7 +3050,7 @@
     "icpc_id": "379905"
   },
   {
-    "team_id": "205",
+    "id": "205",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -3065,7 +3065,7 @@
     "icpc_id": "381852"
   },
   {
-    "team_id": "206",
+    "id": "206",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -3080,7 +3080,7 @@
     "icpc_id": "383075"
   },
   {
-    "team_id": "207",
+    "id": "207",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -3095,7 +3095,7 @@
     "icpc_id": "376864"
   },
   {
-    "team_id": "208",
+    "id": "208",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -3110,7 +3110,7 @@
     "icpc_id": "384166"
   },
   {
-    "team_id": "209",
+    "id": "209",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -3125,7 +3125,7 @@
     "icpc_id": "383189"
   },
   {
-    "team_id": "210",
+    "id": "210",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -3140,7 +3140,7 @@
     "icpc_id": "383121"
   },
   {
-    "team_id": "211",
+    "id": "211",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -3155,7 +3155,7 @@
     "icpc_id": "382073"
   },
   {
-    "team_id": "212",
+    "id": "212",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -3170,7 +3170,7 @@
     "icpc_id": "388023"
   },
   {
-    "team_id": "213",
+    "id": "213",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -3185,7 +3185,7 @@
     "icpc_id": "383331"
   },
   {
-    "team_id": "214",
+    "id": "214",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -3200,7 +3200,7 @@
     "icpc_id": "382580"
   },
   {
-    "team_id": "215",
+    "id": "215",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -3215,7 +3215,7 @@
     "icpc_id": "384245"
   },
   {
-    "team_id": "216",
+    "id": "216",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -3230,7 +3230,7 @@
     "icpc_id": "382594"
   },
   {
-    "team_id": "217",
+    "id": "217",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -3245,7 +3245,7 @@
     "icpc_id": "387534"
   },
   {
-    "team_id": "218",
+    "id": "218",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -3260,7 +3260,7 @@
     "icpc_id": "381006"
   },
   {
-    "team_id": "219",
+    "id": "219",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -3275,7 +3275,7 @@
     "icpc_id": "381023"
   },
   {
-    "team_id": "220",
+    "id": "220",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -3290,7 +3290,7 @@
     "icpc_id": "384583"
   },
   {
-    "team_id": "221",
+    "id": "221",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -3305,7 +3305,7 @@
     "icpc_id": "401506"
   },
   {
-    "team_id": "222",
+    "id": "222",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -3320,7 +3320,7 @@
     "icpc_id": "384270"
   },
   {
-    "team_id": "223",
+    "id": "223",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -3335,7 +3335,7 @@
     "icpc_id": "380108"
   },
   {
-    "team_id": "224",
+    "id": "224",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -3350,7 +3350,7 @@
     "icpc_id": "378000"
   },
   {
-    "team_id": "225",
+    "id": "225",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -3365,7 +3365,7 @@
     "icpc_id": "380809"
   },
   {
-    "team_id": "226",
+    "id": "226",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -3380,7 +3380,7 @@
     "icpc_id": "388016"
   },
   {
-    "team_id": "227",
+    "id": "227",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -3395,7 +3395,7 @@
     "icpc_id": "389847"
   },
   {
-    "team_id": "228",
+    "id": "228",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -3410,7 +3410,7 @@
     "icpc_id": "377986"
   },
   {
-    "team_id": "229",
+    "id": "229",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -3425,7 +3425,7 @@
     "icpc_id": "381945"
   },
   {
-    "team_id": "230",
+    "id": "230",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -3439,7 +3439,7 @@
     ]
   },
   {
-    "team_id": "231",
+    "id": "231",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -3454,7 +3454,7 @@
     "icpc_id": "384703"
   },
   {
-    "team_id": "232",
+    "id": "232",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -3469,7 +3469,7 @@
     "icpc_id": "384712"
   },
   {
-    "team_id": "233",
+    "id": "233",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -3484,7 +3484,7 @@
     "icpc_id": "383098"
   },
   {
-    "team_id": "234",
+    "id": "234",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -3499,7 +3499,7 @@
     "icpc_id": "383438"
   },
   {
-    "team_id": "235",
+    "id": "235",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -3514,7 +3514,7 @@
     "icpc_id": "379169"
   },
   {
-    "team_id": "236",
+    "id": "236",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -3529,7 +3529,7 @@
     "icpc_id": "380840"
   },
   {
-    "team_id": "237",
+    "id": "237",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -3544,7 +3544,7 @@
     "icpc_id": "377165"
   },
   {
-    "team_id": "238",
+    "id": "238",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -3559,7 +3559,7 @@
     "icpc_id": "381846"
   },
   {
-    "team_id": "239",
+    "id": "239",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -3574,7 +3574,7 @@
     "icpc_id": "392210"
   },
   {
-    "team_id": "240",
+    "id": "240",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -3589,7 +3589,7 @@
     "icpc_id": "382679"
   },
   {
-    "team_id": "241",
+    "id": "241",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -3604,7 +3604,7 @@
     "icpc_id": "380110"
   },
   {
-    "team_id": "242",
+    "id": "242",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -3617,7 +3617,7 @@
     ]
   },
   {
-    "team_id": "243",
+    "id": "243",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -3632,7 +3632,7 @@
     "icpc_id": "380904"
   },
   {
-    "team_id": "244",
+    "id": "244",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -3647,7 +3647,7 @@
     "icpc_id": "389872"
   },
   {
-    "team_id": "245",
+    "id": "245",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -3662,7 +3662,7 @@
     "icpc_id": "392493"
   },
   {
-    "team_id": "246",
+    "id": "246",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -3677,7 +3677,7 @@
     "icpc_id": "382071"
   },
   {
-    "team_id": "247",
+    "id": "247",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -3692,7 +3692,7 @@
     "icpc_id": "393105"
   },
   {
-    "team_id": "248",
+    "id": "248",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -3707,7 +3707,7 @@
     "icpc_id": "382569"
   },
   {
-    "team_id": "249",
+    "id": "249",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -3722,7 +3722,7 @@
     "icpc_id": "382576"
   },
   {
-    "team_id": "250",
+    "id": "250",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -3737,7 +3737,7 @@
     "icpc_id": "384347"
   },
   {
-    "team_id": "251",
+    "id": "251",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -3752,7 +3752,7 @@
     "icpc_id": "389871"
   },
   {
-    "team_id": "252",
+    "id": "252",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -3767,7 +3767,7 @@
     "icpc_id": "381181"
   },
   {
-    "team_id": "253",
+    "id": "253",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -3782,7 +3782,7 @@
     "icpc_id": "392761"
   },
   {
-    "team_id": "254",
+    "id": "254",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -3797,7 +3797,7 @@
     "icpc_id": "384135"
   },
   {
-    "team_id": "255",
+    "id": "255",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -3812,7 +3812,7 @@
     "icpc_id": "381972"
   },
   {
-    "team_id": "256",
+    "id": "256",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -3827,7 +3827,7 @@
     "icpc_id": "381130"
   },
   {
-    "team_id": "257",
+    "id": "257",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -3842,7 +3842,7 @@
     "icpc_id": "382613"
   },
   {
-    "team_id": "258",
+    "id": "258",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -3857,7 +3857,7 @@
     "icpc_id": "379139"
   },
   {
-    "team_id": "259",
+    "id": "259",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -3872,7 +3872,7 @@
     "icpc_id": "381051"
   },
   {
-    "team_id": "260",
+    "id": "260",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -3887,7 +3887,7 @@
     "icpc_id": "382663"
   },
   {
-    "team_id": "261",
+    "id": "261",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -3902,7 +3902,7 @@
     "icpc_id": "382087"
   },
   {
-    "team_id": "262",
+    "id": "262",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -3917,7 +3917,7 @@
     "icpc_id": "382763"
   },
   {
-    "team_id": "263",
+    "id": "263",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -3932,7 +3932,7 @@
     "icpc_id": "382683"
   },
   {
-    "team_id": "264",
+    "id": "264",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -3947,7 +3947,7 @@
     "icpc_id": "383600"
   },
   {
-    "team_id": "265",
+    "id": "265",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -3962,7 +3962,7 @@
     "icpc_id": "381124"
   },
   {
-    "team_id": "266",
+    "id": "266",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -3977,7 +3977,7 @@
     "icpc_id": "379985"
   },
   {
-    "team_id": "267",
+    "id": "267",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -3992,7 +3992,7 @@
     "icpc_id": "380077"
   },
   {
-    "team_id": "268",
+    "id": "268",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -4007,7 +4007,7 @@
     "icpc_id": "383439"
   },
   {
-    "team_id": "269",
+    "id": "269",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -4022,7 +4022,7 @@
     "icpc_id": "377994"
   },
   {
-    "team_id": "270",
+    "id": "270",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -4037,7 +4037,7 @@
     "icpc_id": "380938"
   },
   {
-    "team_id": "271",
+    "id": "271",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -4052,7 +4052,7 @@
     "icpc_id": "383318"
   },
   {
-    "team_id": "272",
+    "id": "272",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -4067,7 +4067,7 @@
     "icpc_id": "380583"
   },
   {
-    "team_id": "273",
+    "id": "273",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -4082,7 +4082,7 @@
     "icpc_id": "378948"
   },
   {
-    "team_id": "274",
+    "id": "274",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -4097,7 +4097,7 @@
     "icpc_id": "379906"
   },
   {
-    "team_id": "275",
+    "id": "275",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -4111,7 +4111,7 @@
     ]
   },
   {
-    "team_id": "276",
+    "id": "276",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -4126,7 +4126,7 @@
     "icpc_id": "380841"
   },
   {
-    "team_id": "277",
+    "id": "277",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -4141,7 +4141,7 @@
     "icpc_id": "386357"
   },
   {
-    "team_id": "278",
+    "id": "278",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -4156,7 +4156,7 @@
     "icpc_id": "393727"
   },
   {
-    "team_id": "279",
+    "id": "279",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -4171,7 +4171,7 @@
     "icpc_id": "383533"
   },
   {
-    "team_id": "280",
+    "id": "280",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -4186,7 +4186,7 @@
     "icpc_id": "390578"
   },
   {
-    "team_id": "281",
+    "id": "281",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -4201,7 +4201,7 @@
     "icpc_id": "378833"
   },
   {
-    "team_id": "282",
+    "id": "282",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -4216,7 +4216,7 @@
     "icpc_id": "382072"
   },
   {
-    "team_id": "283",
+    "id": "283",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -4231,7 +4231,7 @@
     "icpc_id": "384030"
   },
   {
-    "team_id": "284",
+    "id": "284",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -4246,7 +4246,7 @@
     "icpc_id": "392466"
   },
   {
-    "team_id": "285",
+    "id": "285",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -4261,7 +4261,7 @@
     "icpc_id": "381157"
   },
   {
-    "team_id": "286",
+    "id": "286",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -4276,7 +4276,7 @@
     "icpc_id": "380047"
   },
   {
-    "team_id": "287",
+    "id": "287",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {
@@ -4290,7 +4290,7 @@
     ]
   },
   {
-    "team_id": "288",
+    "id": "288",
     "name": {
       "fallback_lang": "zh-CN",
       "texts": {

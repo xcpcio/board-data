@@ -1,6 +1,6 @@
 [
   {
-    "team_id": "B30",
+    "id": "B30",
     "name": "羊羊羊",
     "organization": "北京交通大学",
     "members": [
@@ -14,7 +14,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "A07",
+    "id": "A07",
     "name": "重生之我是北邮菜狗",
     "organization": "北京邮电大学",
     "members": [
@@ -27,7 +27,7 @@
     "girl": false
   },
   {
-    "team_id": "A04",
+    "id": "A04",
     "name": "东北大学_毒",
     "organization": "东北大学",
     "members": [
@@ -41,7 +41,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "A08",
+    "id": "A08",
     "name": "XCPC腐乳，出列！",
     "organization": "东北大学秦皇岛分校",
     "members": [
@@ -55,7 +55,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "E35",
+    "id": "E35",
     "name": "uuz 可爱",
     "organization": "河北工业大学",
     "members": [
@@ -69,7 +69,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "A06",
+    "id": "A06",
     "name": "风追夜白",
     "organization": "北京交通大学",
     "members": [
@@ -83,7 +83,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "F44",
+    "id": "F44",
     "name": "王源法把龙举",
     "organization": "燕山大学",
     "members": [
@@ -97,7 +97,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "F17",
+    "id": "F17",
     "name": "小饼卷大葱",
     "organization": "东北大学秦皇岛分校",
     "members": [
@@ -111,7 +111,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "G10",
+    "id": "G10",
     "name": "泰裤辣腊",
     "organization": "东北大学秦皇岛分校",
     "members": [
@@ -125,7 +125,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "G22",
+    "id": "G22",
     "name": "云帆一三人成行",
     "organization": "河北大学",
     "members": [
@@ -139,7 +139,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "B08",
+    "id": "B08",
     "name": "为什么不看题？为什么要看题？",
     "organization": "闽南师范大学",
     "members": [
@@ -153,7 +153,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "A15",
+    "id": "A15",
     "name": "未命名",
     "organization": "东北大学秦皇岛分校",
     "members": [
@@ -167,7 +167,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "A03",
+    "id": "A03",
     "name": "黎明之光",
     "organization": "河北师范大学",
     "members": [
@@ -181,7 +181,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "B33",
+    "id": "B33",
     "name": "东北大学_三人成行",
     "organization": "东北大学",
     "members": [
@@ -195,7 +195,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "A21",
+    "id": "A21",
     "name": "先打他一块铁",
     "organization": "河北工业大学",
     "members": [
@@ -209,7 +209,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "D09",
+    "id": "D09",
     "name": "ZTYC",
     "organization": "东北大学秦皇岛分校",
     "members": [
@@ -223,7 +223,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "E40",
+    "id": "E40",
     "name": "叶惠美",
     "organization": "河北师范大学",
     "members": [
@@ -237,7 +237,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "C19",
+    "id": "C19",
     "name": "范特西",
     "organization": "河北师范大学",
     "members": [
@@ -251,7 +251,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "F09",
+    "id": "F09",
     "name": "小黑子蒸虾饺",
     "organization": "东北大学秦皇岛分校",
     "members": [
@@ -265,7 +265,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "F35",
+    "id": "F35",
     "name": "光子灵枪·繁星飞耀",
     "organization": "华北理工大学",
     "members": [
@@ -279,7 +279,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "C13",
+    "id": "C13",
     "name": "重启征途",
     "organization": "河北经贸大学",
     "members": [
@@ -293,7 +293,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "F19",
+    "id": "F19",
     "name": "云帆三无产阶级先锋队",
     "organization": "河北大学",
     "members": [
@@ -307,7 +307,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "F40",
+    "id": "F40",
     "name": "想与写与蛙",
     "organization": "中国民航大学",
     "members": [
@@ -321,7 +321,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "B24",
+    "id": "B24",
     "name": "金色飞贼",
     "organization": "中国人民警察大学",
     "members": [
@@ -335,7 +335,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "F42",
+    "id": "F42",
     "name": "铁牌自动机",
     "organization": "东北大学秦皇岛分校",
     "members": [
@@ -349,7 +349,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "B04",
+    "id": "B04",
     "name": "NOEPU",
     "organization": "华北电力大学（保定）",
     "members": [
@@ -363,7 +363,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "G12",
+    "id": "G12",
     "name": "若能化作星座",
     "organization": "燕山大学",
     "members": [
@@ -377,7 +377,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "B06",
+    "id": "B06",
     "name": "键上翻花",
     "organization": "河北师范大学",
     "members": [
@@ -391,7 +391,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "A22",
+    "id": "A22",
     "name": "直觉理性",
     "organization": "东北大学秦皇岛分校",
     "members": [
@@ -405,7 +405,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "F05",
+    "id": "F05",
     "name": "本队已升级为星穹打铁道队",
     "organization": "燕山大学",
     "members": [
@@ -419,7 +419,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "G32",
+    "id": "G32",
     "name": "我心永恒~",
     "organization": "中国人民警察大学",
     "members": [
@@ -433,7 +433,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "F28",
+    "id": "F28",
     "name": "嘉然今天玩星穹铁道",
     "organization": "东北大学秦皇岛分校",
     "members": [
@@ -447,7 +447,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "F25",
+    "id": "F25",
     "name": "Explosions！",
     "organization": "河北农业大学",
     "members": [
@@ -461,7 +461,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "C06",
+    "id": "C06",
     "name": "属鼠也想队",
     "organization": "东北大学秦皇岛分校",
     "members": [
@@ -475,7 +475,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "B34",
+    "id": "B34",
     "name": "这次不能白给了",
     "organization": "东北大学秦皇岛分校",
     "members": [
@@ -489,7 +489,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "D23",
+    "id": "D23",
     "name": "八度空间",
     "organization": "河北师范大学",
     "members": [
@@ -503,7 +503,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "C22",
+    "id": "C22",
     "name": "广告位招租",
     "organization": "华北电力大学（保定）",
     "members": [
@@ -517,7 +517,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "G06",
+    "id": "G06",
     "name": "对什么队",
     "organization": "燕山大学",
     "members": [
@@ -531,7 +531,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "C27",
+    "id": "C27",
     "name": "嘉德罗斯",
     "organization": "石家庄铁道大学",
     "members": [
@@ -545,7 +545,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "B01",
+    "id": "B01",
     "name": "JAY",
     "organization": "河北师范大学",
     "members": [
@@ -559,7 +559,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "G18",
+    "id": "G18",
     "name": "签到题都不会我不急谁急",
     "organization": "燕山大学",
     "members": [
@@ -573,7 +573,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "C18",
+    "id": "C18",
     "name": "家人们谁懂啊",
     "organization": "河北农业大学",
     "members": [
@@ -587,7 +587,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "F13",
+    "id": "F13",
     "name": "计科好就业",
     "organization": "中国传媒大学",
     "members": [
@@ -601,7 +601,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "C30",
+    "id": "C30",
     "name": "叫什么无所谓对不队",
     "organization": "东北大学秦皇岛分校",
     "members": [
@@ -615,7 +615,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "E23",
+    "id": "E23",
     "name": "Rurirat速来拯救我的数理基",
     "organization": "燕山大学",
     "members": [
@@ -629,7 +629,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "A32",
+    "id": "A32",
     "name": "啊对对对你说的都队",
     "organization": "东北大学秦皇岛分校",
     "members": [
@@ -643,7 +643,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "E38",
+    "id": "E38",
     "name": "重生",
     "organization": "河北科技师范学院",
     "members": [
@@ -656,7 +656,7 @@
     "girl": false
   },
   {
-    "team_id": "F14",
+    "id": "F14",
     "name": "山水有情",
     "organization": "中国人民警察大学",
     "members": [
@@ -670,7 +670,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "G19",
+    "id": "G19",
     "name": "打铁还需自身硬",
     "organization": "中国民航大学",
     "members": [
@@ -685,7 +685,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "A18",
+    "id": "A18",
     "name": "矩阵先锋队",
     "organization": "河北地质大学",
     "members": [
@@ -699,7 +699,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "C08",
+    "id": "C08",
     "name": "全都做队",
     "organization": "河北工业大学",
     "members": [
@@ -713,7 +713,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "G33",
+    "id": "G33",
     "name": "云帆二想喝罗老师煮的咖啡队",
     "organization": "河北大学",
     "members": [
@@ -727,7 +727,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "F43",
+    "id": "F43",
     "name": "七里香",
     "organization": "河北师范大学",
     "members": [
@@ -741,7 +741,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "E17",
+    "id": "E17",
     "name": "塔山上的三角恋",
     "organization": "燕山大学",
     "members": [
@@ -755,7 +755,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "E16",
+    "id": "E16",
     "name": "云程发轫",
     "organization": "河北师范大学",
     "members": [
@@ -769,7 +769,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "D16",
+    "id": "D16",
     "name": "大展宏图",
     "organization": "东北大学秦皇岛分校",
     "members": [
@@ -783,7 +783,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "E04",
+    "id": "E04",
     "name": "到了秦皇岛吃什么",
     "organization": "河北农业大学",
     "members": [
@@ -797,7 +797,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "G27",
+    "id": "G27",
     "name": "铃芽户缔",
     "organization": "河北师范大学",
     "members": [
@@ -811,7 +811,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "F26",
+    "id": "F26",
     "name": "云帆五在这么冷的天~",
     "organization": "河北大学",
     "members": [
@@ -825,7 +825,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "F41",
+    "id": "F41",
     "name": "妈妈省的",
     "organization": "中国人民警察大学",
     "members": [
@@ -839,7 +839,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "F20",
+    "id": "F20",
     "name": "一把钝了的刀",
     "organization": "河北工业大学",
     "members": [
@@ -853,7 +853,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "G25",
+    "id": "G25",
     "name": "农大往事",
     "organization": "河北农业大学",
     "members": [
@@ -867,7 +867,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "G36",
+    "id": "G36",
     "name": "11月的肖邦",
     "organization": "河北师范大学",
     "members": [
@@ -881,7 +881,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "D05",
+    "id": "D05",
     "name": "Ac Win",
     "organization": "燕山大学",
     "members": [
@@ -895,7 +895,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "F32",
+    "id": "F32",
     "name": "只因你太酷啦队",
     "organization": "华北电力大学（保定）",
     "members": [
@@ -909,7 +909,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "D10",
+    "id": "D10",
     "name": "肖申克的救赎队",
     "organization": "中国人民警察大学",
     "members": [
@@ -923,7 +923,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "A34",
+    "id": "A34",
     "name": "四小时下班",
     "organization": "河北民族师范学院",
     "members": [
@@ -937,7 +937,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "B23",
+    "id": "B23",
     "name": "蜥蜴饭队",
     "organization": "中国传媒大学",
     "members": [
@@ -951,7 +951,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "E06",
+    "id": "E06",
     "name": "芝士雪豹",
     "organization": "东北大学秦皇岛分校",
     "members": [
@@ -965,7 +965,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "G15",
+    "id": "G15",
     "name": "都是高手",
     "organization": "华北理工大学",
     "members": [
@@ -979,7 +979,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "F33",
+    "id": "F33",
     "name": "九天揽月",
     "organization": "河北师范大学",
     "members": [
@@ -993,7 +993,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "C12",
+    "id": "C12",
     "name": "TTL",
     "organization": "河北金融学院",
     "members": [
@@ -1007,7 +1007,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "G34",
+    "id": "G34",
     "name": "小趴菜",
     "organization": "河北建筑工程学院",
     "members": [
@@ -1021,7 +1021,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "E15",
+    "id": "E15",
     "name": "重生之汪汪队",
     "organization": "石家庄学院",
     "members": [
@@ -1035,7 +1035,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "B10",
+    "id": "B10",
     "name": "破浪队",
     "organization": "石家庄铁道大学",
     "members": [
@@ -1049,7 +1049,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "D27",
+    "id": "D27",
     "name": "嘤嘤嘤的小土豆",
     "organization": "河北农业大学",
     "members": [
@@ -1063,7 +1063,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "B35",
+    "id": "B35",
     "name": "三生万物",
     "organization": "防灾科技学院",
     "members": [
@@ -1077,7 +1077,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "B15",
+    "id": "B15",
     "name": "老墨我想吃鱼了",
     "organization": "燕山大学",
     "members": [
@@ -1091,7 +1091,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "E24",
+    "id": "E24",
     "name": "白杨1队",
     "organization": "中国传媒大学",
     "members": [
@@ -1105,7 +1105,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "F31",
+    "id": "F31",
     "name": "海底小纵队",
     "organization": "衡水学院",
     "members": [
@@ -1119,7 +1119,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "C01",
+    "id": "C01",
     "name": "三只大趴菜",
     "organization": "邯郸学院",
     "members": [
@@ -1133,7 +1133,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "B12",
+    "id": "B12",
     "name": "进秦打铁",
     "organization": "石家庄学院",
     "members": [
@@ -1147,7 +1147,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "F39",
+    "id": "F39",
     "name": "交个朋友",
     "organization": "燕山大学",
     "members": [
@@ -1161,7 +1161,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "B25",
+    "id": "B25",
     "name": "踏宇摘星",
     "organization": "河北师范大学",
     "members": [
@@ -1175,7 +1175,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "B07",
+    "id": "B07",
     "name": "三只小鹿飞走咯",
     "organization": "华北理工大学",
     "members": [
@@ -1189,7 +1189,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "F34",
+    "id": "F34",
     "name": "取名太困难了（",
     "organization": "华北科技学院",
     "members": [
@@ -1203,7 +1203,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "F29",
+    "id": "F29",
     "name": "摩羯座",
     "organization": "河北师范大学",
     "members": [
@@ -1217,7 +1217,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "D26",
+    "id": "D26",
     "name": "都可以",
     "organization": "河北工业大学",
     "members": [
@@ -1231,7 +1231,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "E09",
+    "id": "E09",
     "name": "破晓一队",
     "organization": "河北大学",
     "members": [
@@ -1245,7 +1245,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "A30",
+    "id": "A30",
     "name": "请君入栈",
     "organization": "河北农业大学",
     "members": [
@@ -1259,7 +1259,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "B26",
+    "id": "B26",
     "name": "保院三剑客",
     "organization": "保定学院",
     "members": [
@@ -1273,7 +1273,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "E08",
+    "id": "E08",
     "name": "wrong不要紧 信仰中国红",
     "organization": "衡水学院",
     "members": [
@@ -1287,7 +1287,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "B18",
+    "id": "B18",
     "name": "AC不过不吃饭",
     "organization": "天津商业大学",
     "members": [
@@ -1301,7 +1301,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "E05",
+    "id": "E05",
     "name": "指尖破晓",
     "organization": "河北师范大学",
     "members": [
@@ -1315,7 +1315,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "C05",
+    "id": "C05",
     "name": "暴力搜索队",
     "organization": "河北地质大学",
     "members": [
@@ -1329,7 +1329,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "E01",
+    "id": "E01",
     "name": "重生之我又是菜狗",
     "organization": "河北科技师范学院",
     "members": [
@@ -1343,7 +1343,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "B17",
+    "id": "B17",
     "name": "大聪明不相信眼泪",
     "organization": "天津工业大学",
     "members": [
@@ -1357,7 +1357,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "D31",
+    "id": "D31",
     "name": "面向样例",
     "organization": "河北经贸大学",
     "members": [
@@ -1371,7 +1371,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "A11",
+    "id": "A11",
     "name": "混世魔王",
     "organization": "河北农业大学",
     "members": [
@@ -1385,7 +1385,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "G30",
+    "id": "G30",
     "name": "第七班",
     "organization": "燕京理工学院",
     "members": [
@@ -1399,7 +1399,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "D08",
+    "id": "D08",
     "name": "旺仔小分队",
     "organization": "中国传媒大学",
     "members": [
@@ -1413,7 +1413,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "E39",
+    "id": "E39",
     "name": "coding自然成",
     "organization": "河北农业大学",
     "members": [
@@ -1427,7 +1427,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "D30",
+    "id": "D30",
     "name": "光之队",
     "organization": "河北金融学院",
     "members": [
@@ -1441,7 +1441,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "E10",
+    "id": "E10",
     "name": "TLEWARE",
     "organization": "华北电力大学（保定）",
     "members": [
@@ -1455,7 +1455,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "G02",
+    "id": "G02",
     "name": "云帆四秦皇岛两日游",
     "organization": "河北大学",
     "members": [
@@ -1469,7 +1469,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "E28",
+    "id": "E28",
     "name": "三元一次方程组",
     "organization": "东北大学秦皇岛分校",
     "members": [
@@ -1483,7 +1483,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "A20",
+    "id": "A20",
     "name": "算法如诗 ",
     "organization": "河北师范大学",
     "members": [
@@ -1497,7 +1497,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "E32",
+    "id": "E32",
     "name": "喵喵队摸大鱼",
     "organization": "河北大学",
     "members": [
@@ -1511,7 +1511,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "E25",
+    "id": "E25",
     "name": "杠上开花",
     "organization": "中国人民警察大学",
     "members": [
@@ -1525,7 +1525,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "G24",
+    "id": "G24",
     "name": "青春码农少年不会梦到icpc金牌队",
     "organization": "河北科技师范学院",
     "members": [
@@ -1539,7 +1539,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "G39",
+    "id": "G39",
     "name": "你说的对，但是hcpc",
     "organization": "燕山大学",
     "members": [
@@ -1553,7 +1553,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "G14",
+    "id": "G14",
     "name": "知识，与你分享",
     "organization": "华北科技学院",
     "members": [
@@ -1567,7 +1567,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "E31",
+    "id": "E31",
     "name": "沧溟踏浪",
     "organization": "河北师范大学",
     "members": [
@@ -1581,7 +1581,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "D11",
+    "id": "D11",
     "name": "听取WA声一片",
     "organization": "保定学院",
     "members": [
@@ -1595,7 +1595,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "C29",
+    "id": "C29",
     "name": "天生伊队",
     "organization": "石家庄学院",
     "members": [
@@ -1609,7 +1609,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "F30",
+    "id": "F30",
     "name": "勇勇勇勇勇",
     "organization": "河北师范大学附属民族学院",
     "members": [
@@ -1623,7 +1623,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "G37",
+    "id": "G37",
     "name": "嘎嘎队",
     "organization": "东北大学秦皇岛分校",
     "members": [
@@ -1637,7 +1637,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "G11",
+    "id": "G11",
     "name": "依然范特西",
     "organization": "河北师范大学",
     "members": [
@@ -1651,7 +1651,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "E42",
+    "id": "E42",
     "name": "黑客三小白",
     "organization": "衡水学院",
     "members": [
@@ -1665,7 +1665,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "A09",
+    "id": "A09",
     "name": "谁懂啊家人们一题也不会",
     "organization": "沧州交通学院",
     "members": [
@@ -1679,7 +1679,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "C17",
+    "id": "C17",
     "name": "从容应队",
     "organization": "河北民族师范学院",
     "members": [
@@ -1693,7 +1693,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "D13",
+    "id": "D13",
     "name": "金色闪光",
     "organization": "北华航天工业学院",
     "members": [
@@ -1707,7 +1707,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "F27",
+    "id": "F27",
     "name": "浑元形意",
     "organization": "河北农业大学",
     "members": [
@@ -1721,7 +1721,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "C25",
+    "id": "C25",
     "name": "重生之我们是jianglyfansfans",
     "organization": "华北理工大学",
     "members": [
@@ -1735,7 +1735,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "B29",
+    "id": "B29",
     "name": "啊对对对队",
     "organization": "北华航天工业学院",
     "members": [
@@ -1749,7 +1749,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "B16",
+    "id": "B16",
     "name": "我们嗜帝盗犇愤牢弑人",
     "organization": "唐山学院",
     "members": [
@@ -1763,7 +1763,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "B32",
+    "id": "B32",
     "name": "钊哥说的队",
     "organization": "沧州师范学院",
     "members": [
@@ -1777,7 +1777,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "C16",
+    "id": "C16",
     "name": "香菜奶茶不加冰",
     "organization": "河北科技学院",
     "members": [
@@ -1791,7 +1791,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "A33",
+    "id": "A33",
     "name": "出题太难是你的不队",
     "organization": "河北科技学院",
     "members": [
@@ -1805,7 +1805,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "E03",
+    "id": "E03",
     "name": "红鲤鱼与绿鲤鱼与驴",
     "organization": "河北民族师范学院",
     "members": [
@@ -1819,7 +1819,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "G04",
+    "id": "G04",
     "name": "跨时代",
     "organization": "河北师范大学",
     "members": [
@@ -1833,7 +1833,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "E33",
+    "id": "E33",
     "name": "在小小的花园里面挖呀挖呀挖",
     "organization": "河北东方学院",
     "members": [
@@ -1847,7 +1847,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "D21",
+    "id": "D21",
     "name": "你这题保熟吗",
     "organization": "河北大学",
     "members": [
@@ -1861,7 +1861,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "A26",
+    "id": "A26",
     "name": "听取wa声一片",
     "organization": "河北建筑工程学院",
     "members": [
@@ -1875,7 +1875,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "G09",
+    "id": "G09",
     "name": "0x7fffffff",
     "organization": "河北农业大学现代科技学院",
     "members": [
@@ -1889,7 +1889,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "F24",
+    "id": "F24",
     "name": "河北垫底king",
     "organization": "河北科技师范学院",
     "members": [
@@ -1903,7 +1903,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "C21",
+    "id": "C21",
     "name": "你写的答案都不队",
     "organization": "衡水学院",
     "members": [
@@ -1917,7 +1917,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "F08",
+    "id": "F08",
     "name": "格兰芬多小队",
     "organization": "唐山师范学院",
     "members": [
@@ -1931,7 +1931,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "E37",
+    "id": "E37",
     "name": "花园宝宝",
     "organization": "河北建筑工程学院",
     "members": [
@@ -1945,7 +1945,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "A05",
+    "id": "A05",
     "name": "八阿哥之家",
     "organization": "北华航天工业学院",
     "members": [
@@ -1959,7 +1959,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "F22",
+    "id": "F22",
     "name": "amagi",
     "organization": "东北大学秦皇岛分校",
     "members": [
@@ -1973,7 +1973,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "F23",
+    "id": "F23",
     "name": "未来队",
     "organization": "河北建筑工程学院",
     "members": [
@@ -1987,7 +1987,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "D24",
+    "id": "D24",
     "name": "cj编码小组",
     "organization": "河北地质大学",
     "members": [
@@ -2001,7 +2001,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "G40",
+    "id": "G40",
     "name": "周本三缺一",
     "organization": "中国人民警察大学",
     "members": [
@@ -2015,7 +2015,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "F12",
+    "id": "F12",
     "name": "东秦夕阳红旅游团",
     "organization": "燕山大学",
     "members": [
@@ -2029,7 +2029,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "D17",
+    "id": "D17",
     "name": "TXC战队",
     "organization": "防灾科技学院",
     "members": [
@@ -2043,7 +2043,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "C02",
+    "id": "C02",
     "name": "就队",
     "organization": "河北北方学院",
     "members": [
@@ -2057,7 +2057,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "E41",
+    "id": "E41",
     "name": "感觉就很队",
     "organization": "河北师范大学附属民族学院",
     "members": [
@@ -2071,7 +2071,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "E19",
+    "id": "E19",
     "name": "码到成功",
     "organization": "唐山师范学院",
     "members": [
@@ -2085,7 +2085,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "D07",
+    "id": "D07",
     "name": "不上榜就不改名",
     "organization": "张家口学院",
     "members": [
@@ -2099,7 +2099,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "B19",
+    "id": "B19",
     "name": "浪队",
     "organization": "邢台学院",
     "members": [
@@ -2113,7 +2113,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "B03",
+    "id": "B03",
     "name": "所以爱会消失对不队",
     "organization": "衡水学院",
     "members": [
@@ -2127,7 +2127,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "G28",
+    "id": "G28",
     "name": "云游四海胡吃海塞队",
     "organization": "华北科技学院",
     "members": [
@@ -2141,7 +2141,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "G31",
+    "id": "G31",
     "name": "这事一个WonderfulAnswer",
     "organization": "燕山大学",
     "members": [
@@ -2155,7 +2155,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "E43",
+    "id": "E43",
     "name": "争取报销队",
     "organization": "华北电力大学（保定）",
     "members": [
@@ -2169,7 +2169,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "D25",
+    "id": "D25",
     "name": "直上云霄",
     "organization": "河北工程技术学院",
     "members": [
@@ -2183,7 +2183,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "F04",
+    "id": "F04",
     "name": "WA真是一件美逝",
     "organization": "石家庄铁道大学四方学院",
     "members": [
@@ -2197,7 +2197,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "A35",
+    "id": "A35",
     "name": "重生之我是tourist",
     "organization": "河北农业大学",
     "members": [
@@ -2211,7 +2211,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "E22",
+    "id": "E22",
     "name": "我也不知道对不队",
     "organization": "东北大学秦皇岛分校",
     "members": [
@@ -2225,7 +2225,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "D12",
+    "id": "D12",
     "name": "闹闹闹",
     "organization": "保定职业技术学院",
     "members": [
@@ -2239,7 +2239,7 @@
     "vocational": 1
   },
   {
-    "team_id": "B14",
+    "id": "B14",
     "name": "你们写的都不",
     "organization": "唐山师范学院",
     "members": [
@@ -2253,7 +2253,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "D06",
+    "id": "D06",
     "name": "战上云霄",
     "organization": "河北师范大学",
     "members": [
@@ -2267,7 +2267,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "E29",
+    "id": "E29",
     "name": "DP闪电独角兽",
     "organization": "防灾科技学院",
     "members": [
@@ -2281,7 +2281,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "C04",
+    "id": "C04",
     "name": "还没想好呢",
     "organization": "河北大学",
     "members": [
@@ -2295,7 +2295,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "B21",
+    "id": "B21",
     "name": "风雨无阻队",
     "organization": "燕山大学",
     "members": [
@@ -2309,7 +2309,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "A12",
+    "id": "A12",
     "name": "用栈or",
     "organization": "防灾科技学院",
     "members": [
@@ -2323,7 +2323,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "C14",
+    "id": "C14",
     "name": "写不对根本写不队",
     "organization": "河北经贸大学经济管理学院",
     "members": [
@@ -2337,7 +2337,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "F10",
+    "id": "F10",
     "name": "一码当先",
     "organization": "邢台学院",
     "members": [
@@ -2351,7 +2351,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "F06",
+    "id": "F06",
     "name": "燃爆cpu",
     "organization": "石家庄学院",
     "members": [
@@ -2365,7 +2365,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "G38",
+    "id": "G38",
     "name": "汇华凝心队",
     "organization": "河北师范大学汇华学院",
     "members": [
@@ -2379,7 +2379,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "F37",
+    "id": "F37",
     "name": "粉红小马宝莉队",
     "organization": "唐山师范学院",
     "members": [
@@ -2393,7 +2393,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "C07",
+    "id": "C07",
     "name": "超级海战队",
     "organization": "河北工程技术学院",
     "members": [
@@ -2407,7 +2407,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "E30",
+    "id": "E30",
     "name": "微笑的坚果墙",
     "organization": "邯郸学院",
     "members": [
@@ -2421,7 +2421,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "G13",
+    "id": "G13",
     "name": "汇华摆烂队",
     "organization": "河北师范大学汇华学院",
     "members": [
@@ -2435,7 +2435,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "F02",
+    "id": "F02",
     "name": "谦虚勤奋好学",
     "organization": "华北理工大学",
     "members": [
@@ -2449,7 +2449,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "B22",
+    "id": "B22",
     "name": "好事成双",
     "organization": "张家口学院",
     "members": [
@@ -2463,7 +2463,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "D18",
+    "id": "D18",
     "name": "如来佛组",
     "organization": "邯郸学院",
     "members": [
@@ -2477,7 +2477,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "A29",
+    "id": "A29",
     "name": "一键Ac",
     "organization": "河北经贸大学经济管理学院",
     "members": [
@@ -2491,7 +2491,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "A01",
+    "id": "A01",
     "name": "bug小天敌",
     "organization": "保定学院",
     "members": [
@@ -2505,7 +2505,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "A02",
+    "id": "A02",
     "name": "我们做的都队",
     "organization": "保定职业技术学院",
     "members": [
@@ -2519,7 +2519,7 @@
     "vocational": 1
   },
   {
-    "team_id": "F11",
+    "id": "F11",
     "name": "超能陆战队",
     "organization": "燕京理工学院",
     "members": [
@@ -2533,7 +2533,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "C23",
+    "id": "C23",
     "name": "全对全队",
     "organization": "燕山大学",
     "members": [
@@ -2547,7 +2547,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "B28",
+    "id": "B28",
     "name": "代码粉碎机",
     "organization": "河北大学",
     "members": [
@@ -2561,7 +2561,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "A24",
+    "id": "A24",
     "name": "无所谓队",
     "organization": "河北建材职业技术学院",
     "members": [
@@ -2575,7 +2575,7 @@
     "vocational": 1
   },
   {
-    "team_id": "A17",
+    "id": "A17",
     "name": "不摆烂人",
     "organization": "河北大学",
     "members": [
@@ -2589,7 +2589,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "B13",
+    "id": "B13",
     "name": "超越梦想",
     "organization": "唐山工业职业技术学院",
     "members": [
@@ -2603,7 +2603,7 @@
     "vocational": 1
   },
   {
-    "team_id": "E34",
+    "id": "E34",
     "name": "蒸蒸日上",
     "organization": "河北工程技术学院",
     "members": [
@@ -2617,7 +2617,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "G20",
+    "id": "G20",
     "name": "主打一个混队",
     "organization": "中国人民警察大学",
     "members": [
@@ -2631,7 +2631,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "C03",
+    "id": "C03",
     "name": "佛系摸鱼队",
     "organization": "河北传媒学院",
     "members": [
@@ -2645,7 +2645,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "E26",
+    "id": "E26",
     "name": "脸给我气嚼绿",
     "organization": "保定学院",
     "members": [
@@ -2659,7 +2659,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "B05",
+    "id": "B05",
     "name": "啊对对队",
     "organization": "华北科技学院",
     "members": [
@@ -2673,7 +2673,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "E11",
+    "id": "E11",
     "name": "不斗城东",
     "organization": "华北科技学院",
     "members": [
@@ -2687,7 +2687,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "E12",
+    "id": "E12",
     "name": "我的女装ACMer不可能这么可爱",
     "organization": "华北理工大学",
     "members": [
@@ -2701,7 +2701,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "G29",
+    "id": "G29",
     "name": "电脑里有一款开放模块编译器",
     "organization": "唐山师范学院",
     "members": [
@@ -2715,7 +2715,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "G01",
+    "id": "G01",
     "name": "奋斗者",
     "organization": "邯郸学院",
     "members": [
@@ -2729,7 +2729,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "C20",
+    "id": "C20",
     "name": "永恒队",
     "organization": "河北水利电力学院",
     "members": [
@@ -2743,7 +2743,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "B27",
+    "id": "B27",
     "name": "爱门",
     "organization": "保定职业技术学院",
     "members": [
@@ -2757,7 +2757,7 @@
     "vocational": 1
   },
   {
-    "team_id": "C28",
+    "id": "C28",
     "name": "三零幺队",
     "organization": "石家庄铁道大学四方学院",
     "members": [
@@ -2771,7 +2771,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "E36",
+    "id": "E36",
     "name": "蔡徐坤篮球队",
     "organization": "河北环境工程学院",
     "members": [
@@ -2785,7 +2785,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "G08",
+    "id": "G08",
     "name": "高瞻远组",
     "organization": "河北农业大学",
     "members": [
@@ -2799,7 +2799,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "G35",
+    "id": "G35",
     "name": "奇思妙想小队",
     "organization": "河北农业大学",
     "members": [
@@ -2813,7 +2813,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "F18",
+    "id": "F18",
     "name": "仨人儿甘兰河北省",
     "organization": "邯郸学院",
     "members": [
@@ -2827,7 +2827,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "C09",
+    "id": "C09",
     "name": "长大了我要当算法人",
     "organization": "河北环境工程学院",
     "members": [
@@ -2841,7 +2841,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "C10",
+    "id": "C10",
     "name": "冰与火之歌队",
     "organization": "河北建材职业技术学院",
     "members": [
@@ -2855,7 +2855,7 @@
     "vocational": 1
   },
   {
-    "team_id": "G26",
+    "id": "G26",
     "name": "泡泡鱼",
     "organization": "燕山大学里仁学院",
     "members": [
@@ -2869,7 +2869,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "D15",
+    "id": "D15",
     "name": "锐少说的队",
     "organization": "沧州师范学院",
     "members": [
@@ -2883,7 +2883,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "A10",
+    "id": "A10",
     "name": "云帆带的队",
     "organization": "沧州师范学院",
     "members": [
@@ -2897,7 +2897,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "D22",
+    "id": "D22",
     "name": "在农大的花园里挖呀挖呀挖",
     "organization": "河北农业大学",
     "members": [
@@ -2911,7 +2911,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "A28",
+    "id": "A28",
     "name": "小灰机",
     "organization": "河北经贸大学",
     "members": [
@@ -2925,7 +2925,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "D04",
+    "id": "D04",
     "name": "攀登者",
     "organization": "燕京理工学院",
     "members": [
@@ -2939,7 +2939,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "F01",
+    "id": "F01",
     "name": "你说的不太队",
     "organization": "河北大学",
     "members": [
@@ -2953,7 +2953,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "E13",
+    "id": "E13",
     "name": "我们写的都队",
     "organization": "秦皇岛职业技术学院",
     "members": [
@@ -2967,7 +2967,7 @@
     "vocational": 1
   },
   {
-    "team_id": "A31",
+    "id": "A31",
     "name": "不太聪明的小鬼",
     "organization": "河北科技师范学院",
     "members": [
@@ -2981,7 +2981,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "B20",
+    "id": "B20",
     "name": "猫猫今天要AC",
     "organization": "燕京理工学院",
     "members": [
@@ -2995,7 +2995,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "C26",
+    "id": "C26",
     "name": "嘎嘎冲小队",
     "organization": "秦皇岛职业技术学院",
     "members": [
@@ -3009,7 +3009,7 @@
     "vocational": 1
   },
   {
-    "team_id": "B02",
+    "id": "B02",
     "name": "水院争先队",
     "organization": "河北水利电力学院",
     "members": [
@@ -3023,7 +3023,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "E20",
+    "id": "E20",
     "name": "所以爱会消失对不队",
     "organization": "邢台学院",
     "members": [
@@ -3037,7 +3037,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "G16",
+    "id": "G16",
     "name": "暴力答题队",
     "organization": "唐山师范学院",
     "members": [
@@ -3051,7 +3051,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "C24",
+    "id": "C24",
     "name": "广告位招租",
     "organization": "华北科技学院",
     "members": [
@@ -3065,7 +3065,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "A14",
+    "id": "A14",
     "name": "一路向北",
     "organization": "河北北方学院",
     "members": [
@@ -3079,7 +3079,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "D29",
+    "id": "D29",
     "name": "黎明",
     "organization": "河北建筑工程学院",
     "members": [
@@ -3094,7 +3094,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "F07",
+    "id": "F07",
     "name": "勇拓队",
     "organization": "唐山工业职业技术学院",
     "members": [
@@ -3108,7 +3108,7 @@
     "vocational": 1
   },
   {
-    "team_id": "A27",
+    "id": "A27",
     "name": "黄金剧场",
     "organization": "河北金融学院",
     "members": [
@@ -3122,7 +3122,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "E07",
+    "id": "E07",
     "name": "阳光开朗三男孩",
     "organization": "河北水利电力学院",
     "members": [
@@ -3136,7 +3136,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "G41",
+    "id": "G41",
     "name": "山山而川，纵笔江山",
     "organization": "沧州交通学院",
     "members": [
@@ -3150,7 +3150,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "A13",
+    "id": "A13",
     "name": "代码战士",
     "organization": "邯郸学院",
     "members": [
@@ -3164,7 +3164,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "C15",
+    "id": "C15",
     "name": "对不",
     "organization": "河北科技师范学院",
     "members": [
@@ -3178,7 +3178,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "C11",
+    "id": "C11",
     "name": "绿叶队",
     "organization": "河北建筑工程学院",
     "members": [
@@ -3192,7 +3192,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "G23",
+    "id": "G23",
     "name": "Hello world",
     "organization": "河北建筑工程学院",
     "members": [
@@ -3206,7 +3206,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "E02",
+    "id": "E02",
     "name": "世末歌者",
     "organization": "河北科技学院",
     "members": [
@@ -3220,7 +3220,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "F21",
+    "id": "F21",
     "name": "起名想了两年半",
     "organization": "河北环境工程学院",
     "members": [
@@ -3234,7 +3234,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "D01",
+    "id": "D01",
     "name": "智联",
     "organization": "唐山工业职业技术学院",
     "members": [
@@ -3248,7 +3248,7 @@
     "vocational": 1
   },
   {
-    "team_id": "F38",
+    "id": "F38",
     "name": "我的朋友苗雅薇小姐",
     "organization": "燕京理工学院",
     "members": [
@@ -3263,7 +3263,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "G05",
+    "id": "G05",
     "name": "奋勇争先",
     "organization": "河北建筑工程学院",
     "members": [
@@ -3277,7 +3277,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "F03",
+    "id": "F03",
     "name": "菩提老组",
     "organization": "秦皇岛职业技术学院",
     "members": [
@@ -3291,7 +3291,7 @@
     "vocational": 1
   },
   {
-    "team_id": "A16",
+    "id": "A16",
     "name": "看不懂英文队",
     "organization": "河北传媒学院",
     "members": [
@@ -3305,7 +3305,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "G42",
+    "id": "G42",
     "name": "小小酱油队",
     "organization": "NEUQer训练营",
     "members": [
@@ -3318,7 +3318,7 @@
     "girl": false
   },
   {
-    "team_id": "A25",
+    "id": "A25",
     "name": "重生",
     "organization": "河北大学",
     "members": [
@@ -3332,7 +3332,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "E27",
+    "id": "E27",
     "name": "无言以",
     "organization": "沧州交通学院",
     "members": [
@@ -3346,7 +3346,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "D28",
+    "id": "D28",
     "name": "天韵队",
     "organization": "河北环境工程学院",
     "members": [
@@ -3360,7 +3360,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "D20",
+    "id": "D20",
     "name": "河传3队",
     "organization": "河北传媒学院",
     "members": [
@@ -3374,7 +3374,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "F16",
+    "id": "F16",
     "name": "码力全开",
     "organization": "沧州交通学院",
     "members": [
@@ -3388,7 +3388,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "B11",
+    "id": "B11",
     "name": "三匠无亮",
     "organization": "石家庄铁道大学四方学院",
     "members": [
@@ -3402,7 +3402,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "E14",
+    "id": "E14",
     "name": "火箭队",
     "organization": "石家庄铁道大学四方学院",
     "members": [
@@ -3416,7 +3416,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "G21",
+    "id": "G21",
     "name": "编啥都队",
     "organization": "东北大学秦皇岛分校",
     "members": [
@@ -3430,7 +3430,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "F15",
+    "id": "F15",
     "name": "AI小分队",
     "organization": "保定学院",
     "members": [
@@ -3444,7 +3444,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "D32",
+    "id": "D32",
     "name": "守护发际线",
     "organization": "河北经贸大学经济管理学院",
     "members": [
@@ -3458,7 +3458,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "E44",
+    "id": "E44",
     "name": "从爆零开始的acm生活",
     "organization": "华北科技学院",
     "members": [
@@ -3472,7 +3472,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "G17",
+    "id": "G17",
     "name": "开卷有益",
     "organization": "燕京理工学院",
     "members": [
@@ -3486,7 +3486,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "G03",
+    "id": "G03",
     "name": "平凡队",
     "organization": "河北环境工程学院",
     "members": [
@@ -3500,7 +3500,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "D03",
+    "id": "D03",
     "name": "梦之队",
     "organization": "邢台学院",
     "members": [
@@ -3514,7 +3514,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "A23",
+    "id": "A23",
     "name": "程序猿",
     "organization": "河北环境工程学院",
     "members": [
@@ -3528,7 +3528,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "B09",
+    "id": "B09",
     "name": "立大功汪汪队",
     "organization": "秦皇岛职业技术学院",
     "members": [
@@ -3542,7 +3542,7 @@
     "vocational": 1
   },
   {
-    "team_id": "D19",
+    "id": "D19",
     "name": "激流队",
     "organization": "河北北方学院",
     "members": [
@@ -3556,7 +3556,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "E18",
+    "id": "E18",
     "name": "海底小纵队",
     "organization": "唐山工业职业技术学院",
     "members": [
@@ -3570,7 +3570,7 @@
     "vocational": 1
   },
   {
-    "team_id": "A19",
+    "id": "A19",
     "name": "超能陆战队",
     "organization": "河北工程技术学院",
     "members": [
@@ -3584,7 +3584,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "F36",
+    "id": "F36",
     "name": "请为程序添砖Java队",
     "organization": "唐山工业职业技术学院",
     "members": [
@@ -3598,7 +3598,7 @@
     "vocational": 1
   },
   {
-    "team_id": "G07",
+    "id": "G07",
     "name": "才不外溜",
     "organization": "河北科技师范学院",
     "members": [
@@ -3612,7 +3612,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "B31",
+    "id": "B31",
     "name": "明石",
     "organization": "沧州交通学院",
     "members": [
@@ -3626,7 +3626,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "E21",
+    "id": "E21",
     "name": "还没秃就队",
     "organization": "燕京理工学院",
     "members": [
@@ -3640,7 +3640,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "D14",
+    "id": "D14",
     "name": "全都做",
     "organization": "沧州交通学院",
     "members": [
@@ -3654,7 +3654,7 @@
     "undergraduate": 1
   },
   {
-    "team_id": "D02",
+    "id": "D02",
     "name": "呆到自然疯",
     "organization": "唐山师范学院",
     "members": [

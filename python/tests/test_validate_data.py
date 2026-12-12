@@ -24,7 +24,7 @@ def test_accepts_known_legacy_team_fields(tmp_path):
         "team.json",
         [
             {
-                "team_id": "t1",
+                "id": "t1",
                 "team_name": "Team 1",
                 "official": 1,
                 "unofficial": 0,
@@ -36,6 +36,15 @@ def test_accepts_known_legacy_team_fields(tmp_path):
     )
 
     assert collect_file_issues(path, Teams, None) == []
+
+
+def test_rejects_legacy_team_id_field(tmp_path):
+    path = write_json(tmp_path, "team.json", [{"team_id": "t1"}])
+
+    issues = collect_file_issues(path, Teams, None)
+
+    assert locations(issues) == ["[0].team_id"]
+    assert 'unknown field "team_id"' in issues[0].message
 
 
 def test_rejects_unknown_team_field(tmp_path):
