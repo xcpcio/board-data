@@ -2,10 +2,30 @@ import json
 import sys
 from pathlib import Path
 
+import pytest
+
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
 from validate_data import collect_file_issues
 from xcpcio.types import Contest, Organizations, Submissions, Teams
+
+GROUP_FLAGS = (
+    "official",
+    "unofficial",
+    "girl",
+    "undergraduate",
+    "vocational",
+    "junior",
+    "xiangtan",
+    "jiangsu",
+    "invite",
+    "group_a",
+    "group_b",
+    "xx",
+    "highschool",
+    "gaozhi",
+    "girls",
+)
 
 
 def write_json(tmp_path: Path, name: str, data) -> Path:
@@ -26,11 +46,8 @@ def test_accepts_known_legacy_team_fields(tmp_path):
             {
                 "id": "t1",
                 "team_name": "Team 1",
-                "official": 1,
-                "unofficial": 0,
-                "girl": 1,
                 "coaches": "Coach",
-                "undergraduate": 1,
+                "group": ["official", "girl", "undergraduate"],
             }
         ],
     )
@@ -54,6 +71,26 @@ def test_rejects_legacy_coach_field(tmp_path):
 
     assert locations(issues) == ["[0].coach"]
     assert 'did you mean "coaches"' in issues[0].message
+
+
+def test_accepts_group_values(tmp_path):
+    path = write_json(
+        tmp_path,
+        "team.json",
+        [{"id": "t1", "group": ["official", "girl", "undergraduate"]}],
+    )
+
+    assert collect_file_issues(path, Teams, None) == []
+
+
+@pytest.mark.parametrize("flag", GROUP_FLAGS)
+def test_rejects_legacy_group_flags(tmp_path, flag):
+    path = write_json(tmp_path, "team.json", [{"id": "t1", flag: 1}])
+
+    issues = collect_file_issues(path, Teams, None)
+
+    assert locations(issues) == [f"[0].{flag}"]
+    assert f'unknown field "{flag}"' in issues[0].message
 
 
 def test_rejects_unknown_team_field(tmp_path):

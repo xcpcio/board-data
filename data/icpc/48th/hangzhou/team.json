@@ -9,9 +9,9 @@
       "Surenjamts Tsedevsuren"
     ],
     "coaches": "Byambasuren,Ivanov",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "948407"
   },
   {
@@ -24,9 +24,9 @@
       "胡柯青"
     ],
     "coaches": "王环",
-    "official": false,
-    "unofficial": true,
-    "girl": false
+    "group": [
+      "unofficial"
+    ]
   },
   {
     "id": "2023-icpc-hz-3-team",
@@ -38,9 +38,9 @@
       "胡明道"
     ],
     "coaches": "周健",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "947167"
   },
   {
@@ -53,9 +53,9 @@
       "翟智伟"
     ],
     "coaches": "王喜凤",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "953691"
   },
   {
@@ -68,9 +68,9 @@
       "郑元兴"
     ],
     "coaches": "李源",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "951404"
   },
   {
@@ -83,9 +83,9 @@
       "闫昕"
     ],
     "coaches": "张勤健",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "913758"
   },
   {
@@ -98,9 +98,9 @@
       "钱易"
     ],
     "coaches": "罗国杰",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "913755"
   },
   {
@@ -113,9 +113,9 @@
       "肖千与"
     ],
     "coaches": "罗国杰",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "913756"
   },
   {
@@ -128,9 +128,9 @@
       "陈潇然"
     ],
     "coaches": "张勤健",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "913860"
   },
   {
@@ -143,9 +143,9 @@
       "黄湛"
     ],
     "coaches": "李晓东",
-    "official": true,
-    "unofficial": false,
-    "girl": false
+    "group": [
+      "official"
+    ]
   },
   {
     "id": "2023-icpc-hz-11-team",
@@ -157,9 +157,9 @@
       "管丹辰"
     ],
     "coaches": "高红雨",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "944839"
   },
   {
@@ -172,9 +172,9 @@
       "金炼凯"
     ],
     "coaches": "宋友",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "945630"
   },
   {
@@ -187,9 +187,9 @@
       "黄伟宁"
     ],
     "coaches": "宋友",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "946717"
   },
   {
@@ -202,9 +202,9 @@
       "王宇龙"
     ],
     "coaches": "宋友",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "945629"
   },
   {
@@ -217,9 +217,9 @@
       "蒋槟阳"
     ],
     "coaches": "宋友",
-    "official": true,
-    "unofficial": false,
-    "girl": false
+    "group": [
+      "official"
+    ]
   },
   {
     "id": "2023-icpc-hz-16-team",
@@ -231,9 +231,9 @@
       "黄东琦"
     ],
     "coaches": "刘勇",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "948401"
   },
   {
@@ -246,9 +246,9 @@
       "邱若昕"
     ],
     "coaches": "刘勇",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "948062"
   },
   {
@@ -261,9 +261,9 @@
       "齐思恺"
     ],
     "coaches": "钱丽萍",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "953702"
   },
   {
@@ -276,9 +276,9 @@
       "郭昱哲"
     ],
     "coaches": "许华婷,黄华",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "931512"
   },
   {
@@ -291,9 +291,9 @@
       "荣翰佶"
     ],
     "coaches": "许华婷,黄华",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "931513"
   },
   {
@@ -306,9 +306,9 @@
       "陈可致"
     ],
     "coaches": "许华婷,黄华",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "952154"
   },
   {
@@ -321,9 +321,9 @@
       "陈铎友"
     ],
     "coaches": "洪源",
-    "official": true,
-    "unofficial": false,
-    "girl": false
+    "group": [
+      "official"
+    ]
   },
   {
     "id": "2023-icpc-hz-23-team",
@@ -335,9 +335,9 @@
       "黄子越"
     ],
     "coaches": "付莹",
-    "official": true,
-    "unofficial": false,
-    "girl": false
+    "group": [
+      "official"
+    ]
   },
   {
     "id": "2023-icpc-hz-24-team",
@@ -349,9 +349,9 @@
       "盛明磊"
     ],
     "coaches": "史继筠",
-    "official": true,
-    "unofficial": false,
-    "girl": false
+    "group": [
+      "official"
+    ]
   },
   {
     "id": "2023-icpc-hz-25-team",
@@ -363,9 +363,9 @@
       "李坚辉"
     ],
     "coaches": "史继筠",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "953515"
   },
   {
@@ -378,9 +378,9 @@
       "邹知秋"
     ],
     "coaches": "林永钢",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "953514"
   },
   {
@@ -393,9 +393,9 @@
       "肖正阳"
     ],
     "coaches": "何春香",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "917017"
   },
   {
@@ -408,9 +408,9 @@
       "谢若扬"
     ],
     "coaches": "徐艳艳",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "919796"
   },
   {
@@ -423,9 +423,9 @@
       "高延子鹏"
     ],
     "coaches": "徐鹏飞",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "941840"
   },
   {
@@ -438,9 +438,9 @@
       "高健勇"
     ],
     "coaches": "叶梦杰",
-    "official": true,
-    "unofficial": false,
-    "girl": false
+    "group": [
+      "official"
+    ]
   },
   {
     "id": "2023-icpc-hz-31-team",
@@ -452,9 +452,9 @@
       "金成厚"
     ],
     "coaches": "牟永敏",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "953821"
   },
   {
@@ -467,9 +467,9 @@
       "黄旭"
     ],
     "coaches": "杨亚",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "952203"
   },
   {
@@ -482,9 +482,9 @@
       "蔡禹煊"
     ],
     "coaches": "杨亚",
-    "official": false,
-    "unofficial": true,
-    "girl": false
+    "group": [
+      "unofficial"
+    ]
   },
   {
     "id": "2023-icpc-hz-34-team",
@@ -496,9 +496,9 @@
       "王冀恒"
     ],
     "coaches": "杨亚",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "952202"
   },
   {
@@ -511,9 +511,9 @@
       "谢骞"
     ],
     "coaches": "杨亚",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "952204"
   },
   {
@@ -526,9 +526,9 @@
       "陆苏皖"
     ],
     "coaches": "聂盼红",
-    "official": true,
-    "unofficial": false,
-    "girl": false
+    "group": [
+      "official"
+    ]
   },
   {
     "id": "2023-icpc-hz-37-team",
@@ -540,9 +540,9 @@
       "黄虹樱"
     ],
     "coaches": "张修军",
-    "official": true,
-    "unofficial": false,
-    "girl": false
+    "group": [
+      "official"
+    ]
   },
   {
     "id": "2023-icpc-hz-38-team",
@@ -554,9 +554,9 @@
       "耿梓益"
     ],
     "coaches": "田霖",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "948012"
   },
   {
@@ -569,9 +569,9 @@
       "陈嘉怡"
     ],
     "coaches": "李军",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "929856"
   },
   {
@@ -584,9 +584,9 @@
       "柴俊杰"
     ],
     "coaches": "刘强",
-    "official": false,
-    "unofficial": true,
-    "girl": false
+    "group": [
+      "unofficial"
+    ]
   },
   {
     "id": "2023-icpc-hz-41-team",
@@ -598,9 +598,9 @@
       "胡鑫"
     ],
     "coaches": "刘强",
-    "official": false,
-    "unofficial": true,
-    "girl": false
+    "group": [
+      "unofficial"
+    ]
   },
   {
     "id": "2023-icpc-hz-42-team",
@@ -612,9 +612,9 @@
       "李河俊"
     ],
     "coaches": "刘强",
-    "official": false,
-    "unofficial": true,
-    "girl": false
+    "group": [
+      "unofficial"
+    ]
   },
   {
     "id": "2023-icpc-hz-43-team",
@@ -626,9 +626,9 @@
       "马孜藤"
     ],
     "coaches": "廖德钦",
-    "official": true,
-    "unofficial": false,
-    "girl": false
+    "group": [
+      "official"
+    ]
   },
   {
     "id": "2023-icpc-hz-44-team",
@@ -640,9 +640,9 @@
       "高云"
     ],
     "coaches": "李佳",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "953799"
   },
   {
@@ -655,9 +655,9 @@
       "鲁永卓"
     ],
     "coaches": "李佳",
-    "official": true,
-    "unofficial": false,
-    "girl": false
+    "group": [
+      "official"
+    ]
   },
   {
     "id": "2023-icpc-hz-46-team",
@@ -669,9 +669,9 @@
       "许骏扬"
     ],
     "coaches": "兰鑫",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "953801"
   },
   {
@@ -684,9 +684,9 @@
       "李洪宇"
     ],
     "coaches": "陈彬",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "952175"
   },
   {
@@ -699,9 +699,9 @@
       "陈俊曦"
     ],
     "coaches": "王桂平",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "936120"
   },
   {
@@ -714,9 +714,9 @@
       "王涛"
     ],
     "coaches": "焦晓军",
-    "official": true,
-    "unofficial": false,
-    "girl": false
+    "group": [
+      "official"
+    ]
   },
   {
     "id": "2023-icpc-hz-50-team",
@@ -728,9 +728,9 @@
       "许润峰"
     ],
     "coaches": "黄继平",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "944312"
   },
   {
@@ -743,9 +743,9 @@
       "林地波"
     ],
     "coaches": "甘玲",
-    "official": true,
-    "unofficial": false,
-    "girl": false
+    "group": [
+      "official"
+    ]
   },
   {
     "id": "2023-icpc-hz-52-team",
@@ -757,9 +757,9 @@
       "黄禹铭"
     ],
     "coaches": "邱少明",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "952264"
   },
   {
@@ -772,9 +772,9 @@
       "赵一鹏"
     ],
     "coaches": "陆坤",
-    "official": true,
-    "unofficial": false,
-    "girl": false
+    "group": [
+      "official"
+    ]
   },
   {
     "id": "2023-icpc-hz-54-team",
@@ -786,9 +786,9 @@
       "马硕达"
     ],
     "coaches": "梁冰",
-    "official": true,
-    "unofficial": false,
-    "girl": false
+    "group": [
+      "official"
+    ]
   },
   {
     "id": "2023-icpc-hz-55-team",
@@ -800,9 +800,9 @@
       "陈嘉佑"
     ],
     "coaches": "焦力宾",
-    "official": true,
-    "unofficial": false,
-    "girl": false
+    "group": [
+      "official"
+    ]
   },
   {
     "id": "2023-icpc-hz-56-team",
@@ -814,9 +814,9 @@
       "程智涛"
     ],
     "coaches": "汪小平",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "947892"
   },
   {
@@ -829,9 +829,9 @@
       "陈奕可"
     ],
     "coaches": "杨鹏",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "947890"
   },
   {
@@ -844,9 +844,9 @@
       "魏祥翰"
     ],
     "coaches": "汪小平",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "947891"
   },
   {
@@ -859,9 +859,9 @@
       "徐以恒"
     ],
     "coaches": "吴磊",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "947893"
   },
   {
@@ -874,9 +874,9 @@
       "齐浩均"
     ],
     "coaches": "吴舜歆",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "951800"
   },
   {
@@ -889,9 +889,9 @@
       "韩重"
     ],
     "coaches": "刘小锋",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "946243"
   },
   {
@@ -904,9 +904,9 @@
       "邹宇轩"
     ],
     "coaches": "刘小锋",
-    "official": true,
-    "unofficial": false,
-    "girl": false
+    "group": [
+      "official"
+    ]
   },
   {
     "id": "2023-icpc-hz-63-team",
@@ -918,9 +918,9 @@
       "陈少皇"
     ],
     "coaches": "刘小锋",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "942593"
   },
   {
@@ -933,9 +933,9 @@
       "贺康"
     ],
     "coaches": "刘小锋",
-    "official": true,
-    "unofficial": false,
-    "girl": false
+    "group": [
+      "official"
+    ]
   },
   {
     "id": "2023-icpc-hz-65-team",
@@ -947,9 +947,9 @@
       "董淑睿"
     ],
     "coaches": "王和兴",
-    "official": true,
-    "unofficial": false,
-    "girl": false
+    "group": [
+      "official"
+    ]
   },
   {
     "id": "2023-icpc-hz-66-team",
@@ -961,9 +961,9 @@
       "阎硕"
     ],
     "coaches": "王艳",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "946813"
   },
   {
@@ -976,9 +976,9 @@
       "贺金龙"
     ],
     "coaches": "周治国",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "934476"
   },
   {
@@ -991,9 +991,9 @@
       "黄海"
     ],
     "coaches": "陈传祥",
-    "official": true,
-    "unofficial": false,
-    "girl": false
+    "group": [
+      "official"
+    ]
   },
   {
     "id": "2023-icpc-hz-69-team",
@@ -1005,9 +1005,9 @@
       "黄城帆"
     ],
     "coaches": "黄永锋",
-    "official": true,
-    "unofficial": false,
-    "girl": false
+    "group": [
+      "official"
+    ]
   },
   {
     "id": "2023-icpc-hz-70-team",
@@ -1019,9 +1019,9 @@
       "郭旭阳"
     ],
     "coaches": "黄永锋",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "952258"
   },
   {
@@ -1034,9 +1034,9 @@
       "董政"
     ],
     "coaches": "徐洪珍",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "936810"
   },
   {
@@ -1049,9 +1049,9 @@
       "陈乐扬"
     ],
     "coaches": "倪庆剑",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "944776"
   },
   {
@@ -1064,9 +1064,9 @@
       "王俊迪"
     ],
     "coaches": "倪庆剑",
-    "official": true,
-    "unofficial": false,
-    "girl": false
+    "group": [
+      "official"
+    ]
   },
   {
     "id": "2023-icpc-hz-74-team",
@@ -1078,9 +1078,9 @@
       "王续丰"
     ],
     "coaches": "倪庆剑",
-    "official": true,
-    "unofficial": false,
-    "girl": false
+    "group": [
+      "official"
+    ]
   },
   {
     "id": "2023-icpc-hz-75-team",
@@ -1092,9 +1092,9 @@
       "陶旦华"
     ],
     "coaches": "倪庆剑",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "944775"
   },
   {
@@ -1107,9 +1107,9 @@
       "黄佳鋐"
     ],
     "coaches": "钟勇",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "942107"
   },
   {
@@ -1122,9 +1122,9 @@
       "李超 "
     ],
     "coaches": "许雪林",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "919566"
   },
   {
@@ -1137,9 +1137,9 @@
       "陈有锴"
     ],
     "coaches": "刘必雄",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "946638"
   },
   {
@@ -1152,9 +1152,9 @@
       "林骅"
     ],
     "coaches": "肖如良",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "906266"
   },
   {
@@ -1167,9 +1167,9 @@
       "林奕鑫"
     ],
     "coaches": "傅仰耿",
-    "official": true,
-    "unofficial": false,
-    "girl": false
+    "group": [
+      "official"
+    ]
   },
   {
     "id": "2023-icpc-hz-81-team",
@@ -1181,9 +1181,9 @@
       "陈宇"
     ],
     "coaches": "傅仰耿",
-    "official": true,
-    "unofficial": false,
-    "girl": false
+    "group": [
+      "official"
+    ]
   },
   {
     "id": "2023-icpc-hz-82-team",
@@ -1195,9 +1195,9 @@
       "蔡长波"
     ],
     "coaches": "傅仰耿",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "950921"
   },
   {
@@ -1210,9 +1210,9 @@
       "王奕然"
     ],
     "coaches": "傅仰耿",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "950918"
   },
   {
@@ -1225,9 +1225,9 @@
       "陈博宇"
     ],
     "coaches": "王茂华",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "936307"
   },
   {
@@ -1240,9 +1240,9 @@
       "陈佳鹏"
     ],
     "coaches": "孙未未",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "954543"
   },
   {
@@ -1255,9 +1255,9 @@
       "罗意明"
     ],
     "coaches": "孙未未",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "954545"
   },
   {
@@ -1270,9 +1270,9 @@
       "张润哲"
     ],
     "coaches": "孙未未",
-    "official": true,
-    "unofficial": false,
-    "girl": false
+    "group": [
+      "official"
+    ]
   },
   {
     "id": "2023-icpc-hz-88-team",
@@ -1284,9 +1284,9 @@
       "黄洛天"
     ],
     "coaches": "时庆钰",
-    "official": false,
-    "unofficial": true,
-    "girl": false
+    "group": [
+      "unofficial"
+    ]
   },
   {
     "id": "2023-icpc-hz-89-team",
@@ -1296,9 +1296,9 @@
       "杜瑜皓"
     ],
     "coaches": "杜瑜皓",
-    "official": false,
-    "unofficial": true,
-    "girl": false
+    "group": [
+      "unofficial"
+    ]
   },
   {
     "id": "2023-icpc-hz-90-team",
@@ -1310,9 +1310,9 @@
       "钟迪"
     ],
     "coaches": "孙宣东",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "950053"
   },
   {
@@ -1325,9 +1325,9 @@
       "梁展榕"
     ],
     "coaches": "孙宣东",
-    "official": true,
-    "unofficial": false,
-    "girl": false
+    "group": [
+      "official"
+    ]
   },
   {
     "id": "2023-icpc-hz-92-team",
@@ -1339,9 +1339,9 @@
       "黄文朗"
     ],
     "coaches": "孙宣东",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "950054"
   },
   {
@@ -1354,9 +1354,9 @@
       "黄浩天"
     ],
     "coaches": "李泓澍",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "914422"
   },
   {
@@ -1369,9 +1369,9 @@
       "黄宇凡"
     ],
     "coaches": "刘兰",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "949398"
   },
   {
@@ -1384,9 +1384,9 @@
       "陈嘉亿"
     ],
     "coaches": "万德焕",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "950915"
   },
   {
@@ -1399,9 +1399,9 @@
       "邱泽敏"
     ],
     "coaches": "陈茂彬",
-    "official": false,
-    "unofficial": true,
-    "girl": false
+    "group": [
+      "unofficial"
+    ]
   },
   {
     "id": "2023-icpc-hz-97-team",
@@ -1413,9 +1413,9 @@
       "陈惠琼"
     ],
     "coaches": "郑琪",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "952427"
   },
   {
@@ -1428,9 +1428,9 @@
       "陈松盛"
     ],
     "coaches": "詹锋",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "946888"
   },
   {
@@ -1443,9 +1443,9 @@
       "柯俊宇"
     ],
     "coaches": "丘凯伦",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "940955"
   },
   {
@@ -1458,9 +1458,9 @@
       "谢艺瀚"
     ],
     "coaches": "赵睿",
-    "official": true,
-    "unofficial": false,
-    "girl": false
+    "group": [
+      "official"
+    ]
   },
   {
     "id": "2023-icpc-hz-101-team",
@@ -1472,9 +1472,9 @@
       "谭翰煨"
     ],
     "coaches": "高宇宁",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "947296"
   },
   {
@@ -1487,9 +1487,9 @@
       "魏廷锋"
     ],
     "coaches": "张鉴新",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "913378"
   },
   {
@@ -1502,9 +1502,9 @@
       "高嘉阳"
     ],
     "coaches": "徐晶",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "936651"
   },
   {
@@ -1517,9 +1517,9 @@
       "蒋文涛"
     ],
     "coaches": "王子民",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "953726"
   },
   {
@@ -1532,9 +1532,9 @@
       "蒋卓彧"
     ],
     "coaches": "尹良泽",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "951505"
   },
   {
@@ -1547,9 +1547,9 @@
       "苏弘烨"
     ],
     "coaches": "尹良泽",
-    "official": true,
-    "unofficial": false,
-    "girl": false
+    "group": [
+      "official"
+    ]
   },
   {
     "id": "2023-icpc-hz-107-team",
@@ -1561,9 +1561,9 @@
       "王亦凡"
     ],
     "coaches": "国林",
-    "official": true,
-    "unofficial": false,
-    "girl": false
+    "group": [
+      "official"
+    ]
   },
   {
     "id": "2023-icpc-hz-108-team",
@@ -1575,9 +1575,9 @@
       "赵新凯"
     ],
     "coaches": "国林",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "958405"
   },
   {
@@ -1590,9 +1590,9 @@
       "张良正"
     ],
     "coaches": "国林",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "941024"
   },
   {
@@ -1605,9 +1605,9 @@
       "邱思宇"
     ],
     "coaches": "孙大烈",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "914941"
   },
   {
@@ -1620,9 +1620,9 @@
       "陈思阳"
     ],
     "coaches": "孙大烈",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "914942"
   },
   {
@@ -1635,9 +1635,9 @@
       "谢书泱"
     ],
     "coaches": "孙大烈",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "914940"
   },
   {
@@ -1650,9 +1650,9 @@
       "骆天赐"
     ],
     "coaches": "唐琳琳",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "947182"
   },
   {
@@ -1665,9 +1665,9 @@
       "高俊垚"
     ],
     "coaches": "唐琳琳",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "947183"
   },
   {
@@ -1680,9 +1680,9 @@
       "潘思成"
     ],
     "coaches": "唐琳琳",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "947193"
   },
   {
@@ -1695,9 +1695,9 @@
       "禚周浩然"
     ],
     "coaches": "董开坤",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "953419"
   },
   {
@@ -1710,9 +1710,9 @@
       "许展翔"
     ],
     "coaches": "董开坤",
-    "official": true,
-    "unofficial": false,
-    "girl": false
+    "group": [
+      "official"
+    ]
   },
   {
     "id": "2023-icpc-hz-118-team",
@@ -1724,9 +1724,9 @@
       "顾红卫"
     ],
     "coaches": "金恩海",
-    "official": true,
-    "unofficial": false,
-    "girl": false
+    "group": [
+      "official"
+    ]
   },
   {
     "id": "2023-icpc-hz-119-team",
@@ -1738,9 +1738,9 @@
       "牛梓旭"
     ],
     "coaches": "叶飞",
-    "official": true,
-    "unofficial": false,
-    "girl": false
+    "group": [
+      "official"
+    ]
   },
   {
     "id": "2023-icpc-hz-120-team",
@@ -1752,9 +1752,9 @@
       "陈圻昇"
     ],
     "coaches": "金恩海",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "914595"
   },
   {
@@ -1767,9 +1767,9 @@
       "董哲朋"
     ],
     "coaches": "唐博海",
-    "official": true,
-    "unofficial": false,
-    "girl": false
+    "group": [
+      "official"
+    ]
   },
   {
     "id": "2023-icpc-hz-122-team",
@@ -1781,9 +1781,9 @@
       "黄子岩"
     ],
     "coaches": "黄志刚",
-    "official": false,
-    "unofficial": true,
-    "girl": false
+    "group": [
+      "unofficial"
+    ]
   },
   {
     "id": "2023-icpc-hz-123-team",
@@ -1795,9 +1795,9 @@
       "范斯喆"
     ],
     "coaches": "黄志刚",
-    "official": false,
-    "unofficial": true,
-    "girl": false
+    "group": [
+      "unofficial"
+    ]
   },
   {
     "id": "2023-icpc-hz-124-team",
@@ -1809,9 +1809,9 @@
       "沈福麟"
     ],
     "coaches": "黄志刚",
-    "official": false,
-    "unofficial": true,
-    "girl": false
+    "group": [
+      "unofficial"
+    ]
   },
   {
     "id": "2023-icpc-hz-125-team",
@@ -1823,9 +1823,9 @@
       "王喆"
     ],
     "coaches": "黄志刚",
-    "official": false,
-    "unofficial": true,
-    "girl": false
+    "group": [
+      "unofficial"
+    ]
   },
   {
     "id": "2023-icpc-hz-126-team",
@@ -1837,9 +1837,9 @@
       "胡瑞一"
     ],
     "coaches": "黎才茂",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "941417"
   },
   {
@@ -1852,9 +1852,9 @@
       "陈荧荧"
     ],
     "coaches": "田小霞",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "953493"
   },
   {
@@ -1867,9 +1867,9 @@
       "白子余"
     ],
     "coaches": "吴鹏",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "953398"
   },
   {
@@ -1882,9 +1882,9 @@
       "陈昕阳"
     ],
     "coaches": "李建",
-    "official": false,
-    "unofficial": true,
-    "girl": false
+    "group": [
+      "unofficial"
+    ]
   },
   {
     "id": "2023-icpc-hz-130-team",
@@ -1896,9 +1896,9 @@
       "徐司丞"
     ],
     "coaches": "李建",
-    "official": false,
-    "unofficial": true,
-    "girl": false
+    "group": [
+      "unofficial"
+    ]
   },
   {
     "id": "2023-icpc-hz-131-team",
@@ -1910,9 +1910,9 @@
       "章启莘"
     ],
     "coaches": "李建",
-    "official": false,
-    "unofficial": true,
-    "girl": false
+    "group": [
+      "unofficial"
+    ]
   },
   {
     "id": "2023-icpc-hz-132-team",
@@ -1924,9 +1924,9 @@
       "陈铭凯"
     ],
     "coaches": "李建",
-    "official": false,
-    "unofficial": true,
-    "girl": false
+    "group": [
+      "unofficial"
+    ]
   },
   {
     "id": "2023-icpc-hz-133-team",
@@ -1938,9 +1938,9 @@
       "陈姿颖"
     ],
     "coaches": "刘春英",
-    "official": true,
-    "unofficial": false,
-    "girl": false
+    "group": [
+      "official"
+    ]
   },
   {
     "id": "2023-icpc-hz-134-team",
@@ -1952,9 +1952,9 @@
       "黄光升"
     ],
     "coaches": "刘春英",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "906229"
   },
   {
@@ -1967,9 +1967,9 @@
       "赵政和"
     ],
     "coaches": "刘春英",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "906234"
   },
   {
@@ -1982,9 +1982,9 @@
       "徐熙来"
     ],
     "coaches": "刘春英",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "906228"
   },
   {
@@ -1997,9 +1997,9 @@
       "鲍鼎丞"
     ],
     "coaches": "李钧",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "921515"
   },
   {
@@ -2012,9 +2012,9 @@
       "柳徐吉"
     ],
     "coaches": "李钧",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "921284"
   },
   {
@@ -2027,9 +2027,9 @@
       "戴泽耀"
     ],
     "coaches": "单振宇",
-    "official": false,
-    "unofficial": true,
-    "girl": false
+    "group": [
+      "unofficial"
+    ]
   },
   {
     "id": "2023-icpc-hz-140-team",
@@ -2041,9 +2041,9 @@
       "童春琦"
     ],
     "coaches": "单振宇",
-    "official": false,
-    "unofficial": true,
-    "girl": false
+    "group": [
+      "unofficial"
+    ]
   },
   {
     "id": "2023-icpc-hz-141-team",
@@ -2055,9 +2055,9 @@
       "蔡宇欣"
     ],
     "coaches": "单振宇",
-    "official": false,
-    "unofficial": true,
-    "girl": false
+    "group": [
+      "unofficial"
+    ]
   },
   {
     "id": "2023-icpc-hz-142-team",
@@ -2069,9 +2069,9 @@
       "陈科舟"
     ],
     "coaches": "单振宇",
-    "official": false,
-    "unofficial": true,
-    "girl": false
+    "group": [
+      "unofficial"
+    ]
   },
   {
     "id": "2023-icpc-hz-143-team",
@@ -2083,9 +2083,9 @@
       "胡筝"
     ],
     "coaches": "徐先友",
-    "official": false,
-    "unofficial": true,
-    "girl": false
+    "group": [
+      "unofficial"
+    ]
   },
   {
     "id": "2023-icpc-hz-144-team",
@@ -2097,9 +2097,9 @@
       "黄思远"
     ],
     "coaches": "徐先友",
-    "official": false,
-    "unofficial": true,
-    "girl": false
+    "group": [
+      "unofficial"
+    ]
   },
   {
     "id": "2023-icpc-hz-145-team",
@@ -2111,9 +2111,9 @@
       "沈吉滪"
     ],
     "coaches": "徐先友",
-    "official": false,
-    "unofficial": true,
-    "girl": false
+    "group": [
+      "unofficial"
+    ]
   },
   {
     "id": "2023-icpc-hz-146-team",
@@ -2125,9 +2125,9 @@
       "章弥炫"
     ],
     "coaches": "徐先友",
-    "official": false,
-    "unofficial": true,
-    "girl": false
+    "group": [
+      "unofficial"
+    ]
   },
   {
     "id": "2023-icpc-hz-147-team",
@@ -2139,9 +2139,9 @@
       "桂阳熠"
     ],
     "coaches": "李建",
-    "official": false,
-    "unofficial": true,
-    "girl": false
+    "group": [
+      "unofficial"
+    ]
   },
   {
     "id": "2023-icpc-hz-148-team",
@@ -2153,9 +2153,9 @@
       "韩昆桦"
     ],
     "coaches": "曹力",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "953120"
   },
   {
@@ -2168,9 +2168,9 @@
       "胡菽颖"
     ],
     "coaches": "吕俊伟",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "935025"
   },
   {
@@ -2183,9 +2183,9 @@
       "王星力"
     ],
     "coaches": "胡春玲",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "936794"
   },
   {
@@ -2198,9 +2198,9 @@
       "高泽文"
     ],
     "coaches": "石陆魁",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "953497"
   },
   {
@@ -2213,9 +2213,9 @@
       "陈哲良"
     ],
     "coaches": "张培欣",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "939759"
   },
   {
@@ -2228,9 +2228,9 @@
       "黄兆彬"
     ],
     "coaches": "朱云",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "918018"
   },
   {
@@ -2243,9 +2243,9 @@
       "程崇正"
     ],
     "coaches": "王建林",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "948052"
   },
   {
@@ -2258,9 +2258,9 @@
       "黄鹏宇"
     ],
     "coaches": "李磊",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "953884"
   },
   {
@@ -2273,9 +2273,9 @@
       "马庆凯"
     ],
     "coaches": "王建芳",
-    "official": true,
-    "unofficial": false,
-    "girl": false
+    "group": [
+      "official"
+    ]
   },
   {
     "id": "2023-icpc-hz-157-team",
@@ -2287,9 +2287,9 @@
       "隋永奇"
     ],
     "coaches": "尚俊平",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "952665"
   },
   {
@@ -2302,9 +2302,9 @@
       "杨阳"
     ],
     "coaches": "金虎",
-    "official": true,
-    "unofficial": false,
-    "girl": false
+    "group": [
+      "official"
+    ]
   },
   {
     "id": "2023-icpc-hz-159-team",
@@ -2316,9 +2316,9 @@
       "翁佳杭"
     ],
     "coaches": "王海军",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "936422"
   },
   {
@@ -2331,9 +2331,9 @@
       "陈奕澄"
     ],
     "coaches": "徐承志",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "936418"
   },
   {
@@ -2346,9 +2346,9 @@
       "管帅林"
     ],
     "coaches": "廖枝平",
-    "official": true,
-    "unofficial": false,
-    "girl": false
+    "group": [
+      "official"
+    ]
   },
   {
     "id": "2023-icpc-hz-162-team",
@@ -2360,9 +2360,9 @@
       "林新晨"
     ],
     "coaches": "吴昊",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "945040"
   },
   {
@@ -2375,9 +2375,9 @@
       "苏杰"
     ],
     "coaches": "吴昊",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "950823"
   },
   {
@@ -2390,9 +2390,9 @@
       "项嘉森"
     ],
     "coaches": "向德生",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "946748"
   },
   {
@@ -2405,9 +2405,9 @@
       "陈睿轩"
     ],
     "coaches": "潘理",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "952527"
   },
   {
@@ -2420,9 +2420,9 @@
       "高天宇"
     ],
     "coaches": "潘理",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "952666"
   },
   {
@@ -2435,9 +2435,9 @@
       "黄常申"
     ],
     "coaches": "乔波",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "936801"
   },
   {
@@ -2450,9 +2450,9 @@
       "马嘉豪"
     ],
     "coaches": "罗讯",
-    "official": true,
-    "unofficial": false,
-    "girl": false
+    "group": [
+      "official"
+    ]
   },
   {
     "id": "2023-icpc-hz-169-team",
@@ -2464,9 +2464,9 @@
       "高锋"
     ],
     "coaches": "屠添翼",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "948016"
   },
   {
@@ -2479,9 +2479,9 @@
       "周子豪"
     ],
     "coaches": "刘伟",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "950844"
   },
   {
@@ -2494,9 +2494,9 @@
       "王胜钊"
     ],
     "coaches": "计培良",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "947127"
   },
   {
@@ -2509,9 +2509,9 @@
       "陈密"
     ],
     "coaches": "阎红灿",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "948038"
   },
   {
@@ -2524,9 +2524,9 @@
       "胡文波"
     ],
     "coaches": "罗勇军",
-    "official": true,
-    "unofficial": false,
-    "girl": false
+    "group": [
+      "official"
+    ]
   },
   {
     "id": "2023-icpc-hz-174-team",
@@ -2538,9 +2538,9 @@
       "邹宇"
     ],
     "coaches": "罗勇军",
-    "official": false,
-    "unofficial": true,
-    "girl": false
+    "group": [
+      "unofficial"
+    ]
   },
   {
     "id": "2023-icpc-hz-175-team",
@@ -2552,9 +2552,9 @@
       "谢书骁"
     ],
     "coaches": "肖春芸",
-    "official": true,
-    "unofficial": false,
-    "girl": false
+    "group": [
+      "official"
+    ]
   },
   {
     "id": "2023-icpc-hz-176-team",
@@ -2566,9 +2566,9 @@
       "李俊辰"
     ],
     "coaches": "肖春芸",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "941290"
   },
   {
@@ -2581,9 +2581,9 @@
       "罗持"
     ],
     "coaches": "肖春芸",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "927941"
   },
   {
@@ -2596,9 +2596,9 @@
       "许青阳"
     ],
     "coaches": "杜育根",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "950914"
   },
   {
@@ -2611,9 +2611,9 @@
       "陈漫璟"
     ],
     "coaches": "冼楚华",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "953438"
   },
   {
@@ -2626,9 +2626,9 @@
       "王乐然"
     ],
     "coaches": "冼楚华",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "953439"
   },
   {
@@ -2641,9 +2641,9 @@
       "钟宇超"
     ],
     "coaches": "冼楚华",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "950977"
   },
   {
@@ -2656,9 +2656,9 @@
       "梁嘉俊"
     ],
     "coaches": "黄栋",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "951803"
   },
   {
@@ -2671,9 +2671,9 @@
       "陈育瀚"
     ],
     "coaches": "梁军",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "958401"
   },
   {
@@ -2686,9 +2686,9 @@
       "陈泽勇"
     ],
     "coaches": "陈寅",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "952157"
   },
   {
@@ -2701,9 +2701,9 @@
       "黄鸿彬"
     ],
     "coaches": "罗伟",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "923277"
   },
   {
@@ -2716,9 +2716,9 @@
       "蒋仕彪"
     ],
     "coaches": "郑立铭",
-    "official": false,
-    "unofficial": true,
-    "girl": false
+    "group": [
+      "unofficial"
+    ]
   },
   {
     "id": "2023-icpc-hz-187-team",
@@ -2730,9 +2730,9 @@
       "黄子益"
     ],
     "coaches": "何琨",
-    "official": true,
-    "unofficial": false,
-    "girl": false
+    "group": [
+      "official"
+    ]
   },
   {
     "id": "2023-icpc-hz-188-team",
@@ -2744,9 +2744,9 @@
       "邱卓珩"
     ],
     "coaches": "何琨",
-    "official": true,
-    "unofficial": false,
-    "girl": false
+    "group": [
+      "official"
+    ]
   },
   {
     "id": "2023-icpc-hz-189-team",
@@ -2758,9 +2758,9 @@
       "李根"
     ],
     "coaches": "何琨",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "948390"
   },
   {
@@ -2773,9 +2773,9 @@
       "黄浚源"
     ],
     "coaches": "何琨",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "948393"
   },
   {
@@ -2788,9 +2788,9 @@
       "邱前瑞"
     ],
     "coaches": "章英",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "935684"
   },
   {
@@ -2803,9 +2803,9 @@
       "蒋国华"
     ],
     "coaches": "叶俊民",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "918078"
   },
   {
@@ -2818,9 +2818,9 @@
       "陈程"
     ],
     "coaches": "叶俊民",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "953855"
   },
   {
@@ -2833,9 +2833,9 @@
       "龙文浩"
     ],
     "coaches": "廖纪勇",
-    "official": true,
-    "unofficial": false,
-    "girl": false
+    "group": [
+      "official"
+    ]
   },
   {
     "id": "2023-icpc-hz-195-team",
@@ -2847,9 +2847,9 @@
       "张恒"
     ],
     "coaches": "刘利",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "947135"
   },
   {
@@ -2862,9 +2862,9 @@
       "涂嘉一"
     ],
     "coaches": "郭东伟",
-    "official": true,
-    "unofficial": false,
-    "girl": false
+    "group": [
+      "official"
+    ]
   },
   {
     "id": "2023-icpc-hz-197-team",
@@ -2876,9 +2876,9 @@
       "邱天"
     ],
     "coaches": "刘淼",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "948329"
   },
   {
@@ -2891,9 +2891,9 @@
       "陈俊甫"
     ],
     "coaches": "李强",
-    "official": true,
-    "unofficial": false,
-    "girl": false
+    "group": [
+      "official"
+    ]
   },
   {
     "id": "2023-icpc-hz-199-team",
@@ -2905,9 +2905,9 @@
       "魏褚鹏"
     ],
     "coaches": "黄伟",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "955631"
   },
   {
@@ -2920,9 +2920,9 @@
       "蔡万杰"
     ],
     "coaches": "郑翠玲",
-    "official": true,
-    "unofficial": false,
-    "girl": false
+    "group": [
+      "official"
+    ]
   },
   {
     "id": "2023-icpc-hz-201-team",
@@ -2934,9 +2934,9 @@
       "陈伟"
     ],
     "coaches": "田箫",
-    "official": true,
-    "unofficial": false,
-    "girl": false
+    "group": [
+      "official"
+    ]
   },
   {
     "id": "2023-icpc-hz-202-team",
@@ -2948,9 +2948,9 @@
       "韦金亮"
     ],
     "coaches": "蒋彦",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "919795"
   },
   {
@@ -2963,9 +2963,9 @@
       "麦骏"
     ],
     "coaches": "张震",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "936896"
   },
   {
@@ -2978,9 +2978,9 @@
       "莫祖祥"
     ],
     "coaches": "蔡秋雯",
-    "official": true,
-    "unofficial": false,
-    "girl": false
+    "group": [
+      "official"
+    ]
   },
   {
     "id": "2023-icpc-hz-205-team",
@@ -2992,9 +2992,9 @@
       "林荫"
     ],
     "coaches": "陈滨,,,张素兰",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "920255"
   },
   {
@@ -3007,9 +3007,9 @@
       "颜朝杰"
     ],
     "coaches": "陈广明",
-    "official": true,
-    "unofficial": false,
-    "girl": false
+    "group": [
+      "official"
+    ]
   },
   {
     "id": "2023-icpc-hz-207-team",
@@ -3021,9 +3021,9 @@
       "蒋佳良"
     ],
     "coaches": "蒋敏",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "952265"
   },
   {
@@ -3036,9 +3036,9 @@
       "赵安杰"
     ],
     "coaches": "潘雨青",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "952292"
   },
   {
@@ -3051,9 +3051,9 @@
       "陈则鹏"
     ],
     "coaches": "陈爱国",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "957151"
   },
   {
@@ -3066,9 +3066,9 @@
       "黄亦诚"
     ],
     "coaches": "蒋剑",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "952151"
   },
   {
@@ -3081,9 +3081,9 @@
       "邱欣健"
     ],
     "coaches": "杨书新",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "920124"
   },
   {
@@ -3096,9 +3096,9 @@
       "潘仕翰"
     ],
     "coaches": "熊焕亮",
-    "official": true,
-    "unofficial": false,
-    "girl": false
+    "group": [
+      "official"
+    ]
   },
   {
     "id": "2023-icpc-hz-213-team",
@@ -3110,9 +3110,9 @@
       "陈绿海"
     ],
     "coaches": "李海燕",
-    "official": true,
-    "unofficial": false,
-    "girl": false
+    "group": [
+      "official"
+    ]
   },
   {
     "id": "2023-icpc-hz-214-team",
@@ -3124,9 +3124,9 @@
       "颜玮琦"
     ],
     "coaches": "卢家兴",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "919270"
   },
   {
@@ -3139,9 +3139,9 @@
       "陈佳润"
     ],
     "coaches": "毛丹怡",
-    "official": false,
-    "unofficial": true,
-    "girl": false
+    "group": [
+      "unofficial"
+    ]
   },
   {
     "id": "2023-icpc-hz-216-team",
@@ -3153,9 +3153,9 @@
       "项灏洋"
     ],
     "coaches": "毛丹怡",
-    "official": false,
-    "unofficial": true,
-    "girl": false
+    "group": [
+      "unofficial"
+    ]
   },
   {
     "id": "2023-icpc-hz-217-team",
@@ -3167,9 +3167,9 @@
       "袁天骏"
     ],
     "coaches": "龙江",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "953863"
   },
   {
@@ -3182,9 +3182,9 @@
       "马良"
     ],
     "coaches": "马俊",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "953029"
   },
   {
@@ -3197,9 +3197,9 @@
       "王若譞"
     ],
     "coaches": "马俊",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "949130"
   },
   {
@@ -3212,9 +3212,9 @@
       "苏海东"
     ],
     "coaches": "杨骏",
-    "official": true,
-    "unofficial": false,
-    "girl": false
+    "group": [
+      "official"
+    ]
   },
   {
     "id": "2023-icpc-hz-221-team",
@@ -3226,9 +3226,9 @@
       "雷震宇"
     ],
     "coaches": "曲大鹏",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "953319"
   },
   {
@@ -3241,9 +3241,9 @@
       "魏新杰"
     ],
     "coaches": "赵传申",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "959901"
   },
   {
@@ -3256,9 +3256,9 @@
       "黄斌强"
     ],
     "coaches": "曾志宏",
-    "official": true,
-    "unofficial": false,
-    "girl": false
+    "group": [
+      "official"
+    ]
   },
   {
     "id": "2023-icpc-hz-224-team",
@@ -3270,9 +3270,9 @@
       "陈新阳"
     ],
     "coaches": "张小峰",
-    "official": true,
-    "unofficial": false,
-    "girl": false
+    "group": [
+      "official"
+    ]
   },
   {
     "id": "2023-icpc-hz-225-team",
@@ -3284,9 +3284,9 @@
       "郭雷"
     ],
     "coaches": "黄再祥",
-    "official": true,
-    "unofficial": false,
-    "girl": false
+    "group": [
+      "official"
+    ]
   },
   {
     "id": "2023-icpc-hz-226-team",
@@ -3298,9 +3298,9 @@
       "赵赟"
     ],
     "coaches": "于海雯",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "937219"
   },
   {
@@ -3313,9 +3313,9 @@
       "熊廷杨"
     ],
     "coaches": "段文影",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "936453"
   },
   {
@@ -3328,9 +3328,9 @@
       "黄心磊"
     ],
     "coaches": "杨丰玉",
-    "official": true,
-    "unofficial": false,
-    "girl": false
+    "group": [
+      "official"
+    ]
   },
   {
     "id": "2023-icpc-hz-229-team",
@@ -3342,9 +3342,9 @@
       "李政通"
     ],
     "coaches": "刘谦",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "937808"
   },
   {
@@ -3357,9 +3357,9 @@
       "洪朝阳"
     ],
     "coaches": "唐博",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "936868"
   },
   {
@@ -3372,9 +3372,9 @@
       "汪汇"
     ],
     "coaches": "唐博",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "936869"
   },
   {
@@ -3387,9 +3387,9 @@
       "陈峦"
     ],
     "coaches": "唐博",
-    "official": true,
-    "unofficial": false,
-    "girl": false
+    "group": [
+      "official"
+    ]
   },
   {
     "id": "2023-icpc-hz-233-team",
@@ -3401,9 +3401,9 @@
       "羊新旺"
     ],
     "coaches": "刘杰",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "932298"
   },
   {
@@ -3416,9 +3416,9 @@
       "贺卓宇"
     ],
     "coaches": "马骏",
-    "official": true,
-    "unofficial": false,
-    "girl": false
+    "group": [
+      "official"
+    ]
   },
   {
     "id": "2023-icpc-hz-235-team",
@@ -3430,9 +3430,9 @@
       "陈弘毅"
     ],
     "coaches": "马骏",
-    "official": true,
-    "unofficial": false,
-    "girl": false
+    "group": [
+      "official"
+    ]
   },
   {
     "id": "2023-icpc-hz-236-team",
@@ -3444,9 +3444,9 @@
       "黄文睿"
     ],
     "coaches": "马骏",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "952196"
   },
   {
@@ -3459,9 +3459,9 @@
       "陈梓睿"
     ],
     "coaches": "马骏",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "952199"
   },
   {
@@ -3474,9 +3474,9 @@
       "钱致宁"
     ],
     "coaches": "刘斌",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "941692"
   },
   {
@@ -3489,9 +3489,9 @@
       "高锐"
     ],
     "coaches": "邹春然",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "953986"
   },
   {
@@ -3504,9 +3504,9 @@
       "黄耘青"
     ],
     "coaches": "邹春然",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "953989"
   },
   {
@@ -3519,9 +3519,9 @@
       "陈泓谙"
     ],
     "coaches": "邹春然",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "953988"
   },
   {
@@ -3534,9 +3534,9 @@
       "滕林"
     ],
     "coaches": "邹春然",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "953987"
   },
   {
@@ -3549,9 +3549,9 @@
       "王一萌"
     ],
     "coaches": "余立功",
-    "official": true,
-    "unofficial": false,
-    "girl": false
+    "group": [
+      "official"
+    ]
   },
   {
     "id": "2023-icpc-hz-244-team",
@@ -3563,9 +3563,9 @@
       "陈涣焕"
     ],
     "coaches": "余立功",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "950420"
   },
   {
@@ -3578,9 +3578,9 @@
       "郭佳樊"
     ],
     "coaches": "余立功",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "950424"
   },
   {
@@ -3593,9 +3593,9 @@
       "马诗航"
     ],
     "coaches": "张严",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "936417"
   },
   {
@@ -3608,9 +3608,9 @@
       "陆扬帆"
     ],
     "coaches": "王琼",
-    "official": true,
-    "unofficial": false,
-    "girl": false
+    "group": [
+      "official"
+    ]
   },
   {
     "id": "2023-icpc-hz-248-team",
@@ -3622,9 +3622,9 @@
       "管润达"
     ],
     "coaches": "宋彪",
-    "official": true,
-    "unofficial": false,
-    "girl": false
+    "group": [
+      "official"
+    ]
   },
   {
     "id": "2023-icpc-hz-249-team",
@@ -3636,9 +3636,9 @@
       "秦睿智"
     ],
     "coaches": "郑关胜",
-    "official": true,
-    "unofficial": false,
-    "girl": false
+    "group": [
+      "official"
+    ]
   },
   {
     "id": "2023-icpc-hz-250-team",
@@ -3650,9 +3650,9 @@
       "陈宇"
     ],
     "coaches": "陈志",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "953582"
   },
   {
@@ -3665,9 +3665,9 @@
       "韩炜"
     ],
     "coaches": "陈志",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "953585"
   },
   {
@@ -3680,9 +3680,9 @@
       "陶陆天"
     ],
     "coaches": "陈志",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "953583"
   },
   {
@@ -3695,9 +3695,9 @@
       "陈华柯焱"
     ],
     "coaches": "陈志",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "953584"
   },
   {
@@ -3710,9 +3710,9 @@
       "陈天意"
     ],
     "coaches": "梁雅丽",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "953500"
   },
   {
@@ -3725,9 +3725,9 @@
       "陈冠修"
     ],
     "coaches": "刘晓光",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "919529"
   },
   {
@@ -3740,9 +3740,9 @@
       "郭军凯"
     ],
     "coaches": "刘晓光",
-    "official": true,
-    "unofficial": false,
-    "girl": false
+    "group": [
+      "official"
+    ]
   },
   {
     "id": "2023-icpc-hz-257-team",
@@ -3754,9 +3754,9 @@
       "马琦"
     ],
     "coaches": "刘晓光",
-    "official": true,
-    "unofficial": false,
-    "girl": false
+    "group": [
+      "official"
+    ]
   },
   {
     "id": "2023-icpc-hz-258-team",
@@ -3768,9 +3768,9 @@
       "陆玺州"
     ],
     "coaches": "陈翔",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "953785"
   },
   {
@@ -3783,9 +3783,9 @@
       "韩忆"
     ],
     "coaches": "兰义华",
-    "official": true,
-    "unofficial": false,
-    "girl": false
+    "group": [
+      "official"
+    ]
   },
   {
     "id": "2023-icpc-hz-260-team",
@@ -3797,9 +3797,9 @@
       "高琪"
     ],
     "coaches": "孟繁军",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "961933"
   },
   {
@@ -3812,9 +3812,9 @@
       "舒炜琳"
     ],
     "coaches": "蔡尚真",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "937082"
   },
   {
@@ -3827,9 +3827,9 @@
       "陈一波"
     ],
     "coaches": "陈叶芳",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "953520"
   },
   {
@@ -3842,9 +3842,9 @@
       "赖诗亮"
     ],
     "coaches": "陈叶芳",
-    "official": false,
-    "unofficial": true,
-    "girl": false
+    "group": [
+      "unofficial"
+    ]
   },
   {
     "id": "2023-icpc-hz-264-team",
@@ -3856,9 +3856,9 @@
       "蒋轶波"
     ],
     "coaches": "陈叶芳",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "950056"
   },
   {
@@ -3871,9 +3871,9 @@
       "耿龙斌"
     ],
     "coaches": "宣江华",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "946655"
   },
   {
@@ -3886,9 +3886,9 @@
       "房俊哲"
     ],
     "coaches": "符水波",
-    "official": false,
-    "unofficial": true,
-    "girl": false
+    "group": [
+      "unofficial"
+    ]
   },
   {
     "id": "2023-icpc-hz-267-team",
@@ -3900,9 +3900,9 @@
       "邱祺皓"
     ],
     "coaches": "符水波",
-    "official": false,
-    "unofficial": true,
-    "girl": false
+    "group": [
+      "unofficial"
+    ]
   },
   {
     "id": "2023-icpc-hz-268-team",
@@ -3914,9 +3914,9 @@
       "郑熠"
     ],
     "coaches": "符水波",
-    "official": false,
-    "unofficial": true,
-    "girl": false
+    "group": [
+      "unofficial"
+    ]
   },
   {
     "id": "2023-icpc-hz-269-team",
@@ -3928,9 +3928,9 @@
       "陈科朋"
     ],
     "coaches": "陈磊",
-    "official": true,
-    "unofficial": false,
-    "girl": false
+    "group": [
+      "official"
+    ]
   },
   {
     "id": "2023-icpc-hz-270-team",
@@ -3942,9 +3942,9 @@
       "林鑫淼"
     ],
     "coaches": "王清楚",
-    "official": false,
-    "unofficial": true,
-    "girl": false
+    "group": [
+      "unofficial"
+    ]
   },
   {
     "id": "2023-icpc-hz-271-team",
@@ -3956,9 +3956,9 @@
       "赵佶鑫"
     ],
     "coaches": "吴敏敏",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "950249"
   },
   {
@@ -3971,9 +3971,9 @@
       "陈依婷"
     ],
     "coaches": "鹿文鹏",
-    "official": true,
-    "unofficial": false,
-    "girl": false
+    "group": [
+      "official"
+    ]
   },
   {
     "id": "2023-icpc-hz-273-team",
@@ -3985,9 +3985,9 @@
       "郑博维"
     ],
     "coaches": "鹿文鹏",
-    "official": true,
-    "unofficial": false,
-    "girl": false
+    "group": [
+      "official"
+    ]
   },
   {
     "id": "2023-icpc-hz-274-team",
@@ -3999,9 +3999,9 @@
       "魏文泽"
     ],
     "coaches": "鹿文鹏",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "952924"
   },
   {
@@ -4014,9 +4014,9 @@
       "白骏"
     ],
     "coaches": "杜祥军",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "951009"
   },
   {
@@ -4029,9 +4029,9 @@
       "高英翔"
     ],
     "coaches": "张瑞全",
-    "official": true,
-    "unofficial": false,
-    "girl": false
+    "group": [
+      "official"
+    ]
   },
   {
     "id": "2023-icpc-hz-277-team",
@@ -4043,9 +4043,9 @@
       "高鑫"
     ],
     "coaches": "吴万春",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "947226"
   },
   {
@@ -4058,9 +4058,9 @@
       "穆帅宇"
     ],
     "coaches": "王静",
-    "official": true,
-    "unofficial": false,
-    "girl": false
+    "group": [
+      "official"
+    ]
   },
   {
     "id": "2023-icpc-hz-279-team",
@@ -4072,9 +4072,9 @@
       "韩豫葳"
     ],
     "coaches": "邬晓钧",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "906398"
   },
   {
@@ -4087,9 +4087,9 @@
       "顾万钧"
     ],
     "coaches": "邬晓钧",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "906401"
   },
   {
@@ -4102,9 +4102,9 @@
       "谭淇心"
     ],
     "coaches": "邬晓钧",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "906399"
   },
   {
@@ -4117,9 +4117,9 @@
       "许庭强"
     ],
     "coaches": "邬晓钧",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "906400"
   },
   {
@@ -4132,9 +4132,9 @@
       "陈福栊"
     ],
     "coaches": "陈佳泉",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "945015"
   },
   {
@@ -4147,9 +4147,9 @@
       "高文昊"
     ],
     "coaches": "闫超",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "953453"
   },
   {
@@ -4162,9 +4162,9 @@
       "董家豪"
     ],
     "coaches": "汪云海",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "951338"
   },
   {
@@ -4177,9 +4177,9 @@
       "詹靖杰"
     ],
     "coaches": "汪云海",
-    "official": true,
-    "unofficial": false,
-    "girl": false
+    "group": [
+      "official"
+    ]
   },
   {
     "id": "2023-icpc-hz-287-team",
@@ -4191,9 +4191,9 @@
       "童慎豪"
     ],
     "coaches": "鹿旭东",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "935036"
   },
   {
@@ -4206,9 +4206,9 @@
       "陈子载"
     ],
     "coaches": "鹿旭东",
-    "official": true,
-    "unofficial": false,
-    "girl": false
+    "group": [
+      "official"
+    ]
   },
   {
     "id": "2023-icpc-hz-289-team",
@@ -4220,9 +4220,9 @@
       "张胜熙"
     ],
     "coaches": "张亚涛",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "930005"
   },
   {
@@ -4235,9 +4235,9 @@
       "李志强"
     ],
     "coaches": "郑春光",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "957644"
   },
   {
@@ -4250,9 +4250,9 @@
       "马建宇"
     ],
     "coaches": "刘毅",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "941358"
   },
   {
@@ -4265,9 +4265,9 @@
       "许维杰"
     ],
     "coaches": "吴振寰",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "946752"
   },
   {
@@ -4280,9 +4280,9 @@
       "王震"
     ],
     "coaches": "张先伟",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "953388"
   },
   {
@@ -4295,9 +4295,9 @@
       "黑乃骁"
     ],
     "coaches": "杨福强",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "946796"
   },
   {
@@ -4310,9 +4310,9 @@
       "王晓迪"
     ],
     "coaches": "李圣涛",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "937973"
   },
   {
@@ -4325,9 +4325,9 @@
       "葛建琦"
     ],
     "coaches": "吕舒",
-    "official": true,
-    "unofficial": false,
-    "girl": false
+    "group": [
+      "official"
+    ]
   },
   {
     "id": "2023-icpc-hz-297-team",
@@ -4339,9 +4339,9 @@
       "郭士纳"
     ],
     "coaches": "郭子超",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "938108"
   },
   {
@@ -4354,9 +4354,9 @@
       "雷文轩"
     ],
     "coaches": "沈俊",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "953394"
   },
   {
@@ -4369,9 +4369,9 @@
       "李舒怀"
     ],
     "coaches": "沈俊",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "952180"
   },
   {
@@ -4384,9 +4384,9 @@
       "黎思源"
     ],
     "coaches": "李卫民",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "952179"
   },
   {
@@ -4399,9 +4399,9 @@
       "连昊宇"
     ],
     "coaches": "沈俊",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "952178"
   },
   {
@@ -4414,9 +4414,9 @@
       "胡涛"
     ],
     "coaches": "沈学东",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "957066"
   },
   {
@@ -4429,9 +4429,9 @@
       "魏钰鑫"
     ],
     "coaches": "周卫祥",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "936301"
   },
   {
@@ -4444,9 +4444,9 @@
       "林暄远"
     ],
     "coaches": "于庆梅",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "944323"
   },
   {
@@ -4459,9 +4459,9 @@
       "范晓泽"
     ],
     "coaches": "余勇",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "936943"
   },
   {
@@ -4474,9 +4474,9 @@
       "李青峰"
     ],
     "coaches": "俞勇",
-    "official": true,
-    "unofficial": false,
-    "girl": false
+    "group": [
+      "official"
+    ]
   },
   {
     "id": "2023-icpc-hz-307-team",
@@ -4488,9 +4488,9 @@
       "赵鹏宏"
     ],
     "coaches": "余勇",
-    "official": true,
-    "unofficial": false,
-    "girl": false
+    "group": [
+      "official"
+    ]
   },
   {
     "id": "2023-icpc-hz-308-team",
@@ -4502,9 +4502,9 @@
       "杨宗翰"
     ],
     "coaches": "俞勇",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "936941"
   },
   {
@@ -4517,9 +4517,9 @@
       "钱靖"
     ],
     "coaches": "杨思蓓",
-    "official": true,
-    "unofficial": false,
-    "girl": false
+    "group": [
+      "official"
+    ]
   },
   {
     "id": "2023-icpc-hz-310-team",
@@ -4531,9 +4531,9 @@
       "董柯演"
     ],
     "coaches": "周春樵",
-    "official": true,
-    "unofficial": false,
-    "girl": false
+    "group": [
+      "official"
+    ]
   },
   {
     "id": "2023-icpc-hz-311-team",
@@ -4545,9 +4545,9 @@
       "林日清"
     ],
     "coaches": "饶浩",
-    "official": true,
-    "unofficial": false,
-    "girl": false
+    "group": [
+      "official"
+    ]
   },
   {
     "id": "2023-icpc-hz-312-team",
@@ -4559,9 +4559,9 @@
       "郑柏成"
     ],
     "coaches": "黄龙军",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "936419"
   },
   {
@@ -4574,9 +4574,9 @@
       "张益恒"
     ],
     "coaches": "杨婷",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "947918"
   },
   {
@@ -4589,9 +4589,9 @@
       "陈舒怡"
     ],
     "coaches": "杨婷",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "947923"
   },
   {
@@ -4603,9 +4603,9 @@
       "荣钰洁"
     ],
     "coaches": "宋若鹏",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "948698"
   },
   {
@@ -4618,9 +4618,9 @@
       "陈婷"
     ],
     "coaches": "秦建斌",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "918007"
   },
   {
@@ -4633,9 +4633,9 @@
       "龙睿志"
     ],
     "coaches": "秦建斌",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "918006"
   },
   {
@@ -4648,9 +4648,9 @@
       "王荟斐"
     ],
     "coaches": "秦建斌",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "918005"
   },
   {
@@ -4663,9 +4663,9 @@
       "郑博瀚"
     ],
     "coaches": "秦建斌",
-    "official": false,
-    "unofficial": true,
-    "girl": false
+    "group": [
+      "unofficial"
+    ]
   },
   {
     "id": "2023-icpc-hz-320-team",
@@ -4677,9 +4677,9 @@
       "黄瑛琪"
     ],
     "coaches": "郭云镝",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "946611"
   },
   {
@@ -4692,9 +4692,9 @@
       "王新铭"
     ],
     "coaches": "王军",
-    "official": true,
-    "unofficial": false,
-    "girl": false
+    "group": [
+      "official"
+    ]
   },
   {
     "id": "2023-icpc-hz-322-team",
@@ -4706,9 +4706,9 @@
       "申世铎"
     ],
     "coaches": "沙金",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "942672"
   },
   {
@@ -4721,9 +4721,9 @@
       "黄云垄"
     ],
     "coaches": "左劼",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "952757"
   },
   {
@@ -4736,9 +4736,9 @@
       "王鹏超"
     ],
     "coaches": "左劼",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "952790"
   },
   {
@@ -4751,9 +4751,9 @@
       "钟诚"
     ],
     "coaches": "左劼",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "952791"
   },
   {
@@ -4766,9 +4766,9 @@
       "郑智文"
     ],
     "coaches": "朱晓旭",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "951637"
   },
   {
@@ -4781,9 +4781,9 @@
       "陈灵波"
     ],
     "coaches": "朱晓旭",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "951638"
   },
   {
@@ -4796,9 +4796,9 @@
       "简嘉瑶"
     ],
     "coaches": "朱晓旭",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "951639"
   },
   {
@@ -4811,9 +4811,9 @@
       "韩守坤"
     ],
     "coaches": "程成",
-    "official": true,
-    "unofficial": false,
-    "girl": false
+    "group": [
+      "official"
+    ]
   },
   {
     "id": "2023-icpc-hz-330-team",
@@ -4825,9 +4825,9 @@
       "陈景钧"
     ],
     "coaches": "胡永良",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "946623"
   },
   {
@@ -4840,9 +4840,9 @@
       "陆嘉"
     ],
     "coaches": "陈荣钦",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "946632"
   },
   {
@@ -4855,9 +4855,9 @@
       "许星宇"
     ],
     "coaches": "林福平",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "918043"
   },
   {
@@ -4870,9 +4870,9 @@
       "陈晟骞"
     ],
     "coaches": "于瑞国",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "952592"
   },
   {
@@ -4885,9 +4885,9 @@
       "蒋锐"
     ],
     "coaches": "于瑞国",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "952593"
   },
   {
@@ -4900,9 +4900,9 @@
       "陈市"
     ],
     "coaches": "于瑞国",
-    "official": true,
-    "unofficial": false,
-    "girl": false
+    "group": [
+      "official"
+    ]
   },
   {
     "id": "2023-icpc-hz-336-team",
@@ -4914,9 +4914,9 @@
       "白佳明"
     ],
     "coaches": "张洪豪",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "916462"
   },
   {
@@ -4929,9 +4929,9 @@
       "翟钧麟"
     ],
     "coaches": "余雅君",
-    "official": false,
-    "unofficial": true,
-    "girl": false
+    "group": [
+      "unofficial"
+    ]
   },
   {
     "id": "2023-icpc-hz-338-team",
@@ -4943,9 +4943,9 @@
       "黄天轶"
     ],
     "coaches": "余雅君",
-    "official": false,
-    "unofficial": true,
-    "girl": false
+    "group": [
+      "unofficial"
+    ]
   },
   {
     "id": "2023-icpc-hz-339-team",
@@ -4957,9 +4957,9 @@
       "朱泽凯"
     ],
     "coaches": "叶晨",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "952927"
   },
   {
@@ -4972,9 +4972,9 @@
       "张乐天"
     ],
     "coaches": "叶晨",
-    "official": true,
-    "unofficial": false,
-    "girl": false
+    "group": [
+      "official"
+    ]
   },
   {
     "id": "2023-icpc-hz-341-team",
@@ -4986,9 +4986,9 @@
       "汪清濯"
     ],
     "coaches": "叶晨",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "952929"
   },
   {
@@ -5001,9 +5001,9 @@
       "徐力杰"
     ],
     "coaches": "王磊",
-    "official": true,
-    "unofficial": false,
-    "girl": false
+    "group": [
+      "official"
+    ]
   },
   {
     "id": "2023-icpc-hz-343-team",
@@ -5015,9 +5015,9 @@
       "莫皓翔"
     ],
     "coaches": "胡明晓",
-    "official": true,
-    "unofficial": false,
-    "girl": false
+    "group": [
+      "official"
+    ]
   },
   {
     "id": "2023-icpc-hz-344-team",
@@ -5029,9 +5029,9 @@
       "黄力垚"
     ],
     "coaches": "胡明晓",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "953389"
   },
   {
@@ -5044,9 +5044,9 @@
       "杨德曙"
     ],
     "coaches": "胡明晓",
-    "official": true,
-    "unofficial": false,
-    "girl": false
+    "group": [
+      "official"
+    ]
   },
   {
     "id": "2023-icpc-hz-346-team",
@@ -5058,9 +5058,9 @@
       "谷嘉良"
     ],
     "coaches": "董文勇",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "948545"
   },
   {
@@ -5073,9 +5073,9 @@
       "赵天毅"
     ],
     "coaches": "董文永",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "953529"
   },
   {
@@ -5088,9 +5088,9 @@
       "黄子君"
     ],
     "coaches": "董文永",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "953526"
   },
   {
@@ -5103,9 +5103,9 @@
       "徐威"
     ],
     "coaches": "陈灯",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "952526"
   },
   {
@@ -5118,9 +5118,9 @@
       "樊景文"
     ],
     "coaches": "李顺新",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "918473"
   },
   {
@@ -5133,9 +5133,9 @@
       "陈华思源"
     ],
     "coaches": "赵冬冬",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "942401"
   },
   {
@@ -5148,9 +5148,9 @@
       "胡书诚"
     ],
     "coaches": "赵冬冬",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "942167"
   },
   {
@@ -5163,9 +5163,9 @@
       "闫卢昊"
     ],
     "coaches": "赵冬冬",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "942166"
   },
   {
@@ -5178,9 +5178,9 @@
       "魏翔"
     ],
     "coaches": "曲成璋",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "944573"
   },
   {
@@ -5193,9 +5193,9 @@
       "黄凯佳"
     ],
     "coaches": "林文水",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "951835"
   },
   {
@@ -5208,9 +5208,9 @@
       "邹品聪"
     ],
     "coaches": "林文水",
-    "official": true,
-    "unofficial": false,
-    "girl": false
+    "group": [
+      "official"
+    ]
   },
   {
     "id": "2023-icpc-hz-357-team",
@@ -5222,9 +5222,9 @@
       "黄振豪"
     ],
     "coaches": "郭一晶",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "936079"
   },
   {
@@ -5237,9 +5237,9 @@
       "黄鸿"
     ],
     "coaches": "谢彦麒",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "955933"
   },
   {
@@ -5252,9 +5252,9 @@
       "陈俊丞"
     ],
     "coaches": "万波",
-    "official": true,
-    "unofficial": false,
-    "girl": false
+    "group": [
+      "official"
+    ]
   },
   {
     "id": "2023-icpc-hz-360-team",
@@ -5266,9 +5266,9 @@
       "黄旭"
     ],
     "coaches": "张淑平",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "929995"
   },
   {
@@ -5281,9 +5281,9 @@
       "张益伟"
     ],
     "coaches": "万波",
-    "official": true,
-    "unofficial": false,
-    "girl": false
+    "group": [
+      "official"
+    ]
   },
   {
     "id": "2023-icpc-hz-362-team",
@@ -5295,9 +5295,9 @@
       "赵人毅"
     ],
     "coaches": "张淑平",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "930310"
   },
   {
@@ -5310,9 +5310,9 @@
       "黄万平"
     ],
     "coaches": "王龙翔",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "927966"
   },
   {
@@ -5325,9 +5325,9 @@
       "许孜诚"
     ],
     "coaches": "王龙翔",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "927960"
   },
   {
@@ -5340,9 +5340,9 @@
       "胡扬帆"
     ],
     "coaches": "王龙翔",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "927962"
   },
   {
@@ -5355,9 +5355,9 @@
       "贺睿杰"
     ],
     "coaches": "王龙翔",
-    "official": true,
-    "unofficial": false,
-    "girl": false
+    "group": [
+      "official"
+    ]
   },
   {
     "id": "2023-icpc-hz-367-team",
@@ -5369,9 +5369,9 @@
       "马铭源"
     ],
     "coaches": "赵金伟",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "939326"
   },
   {
@@ -5384,9 +5384,9 @@
       "贾若非"
     ],
     "coaches": "孟伟君",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "939458"
   },
   {
@@ -5399,9 +5399,9 @@
       "郭子威"
     ],
     "coaches": "杨建锋",
-    "official": true,
-    "unofficial": false,
-    "girl": false
+    "group": [
+      "official"
+    ]
   },
   {
     "id": "2023-icpc-hz-370-team",
@@ -5413,9 +5413,9 @@
       "郝春博"
     ],
     "coaches": "刘君瑞",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "950930"
   },
   {
@@ -5428,9 +5428,9 @@
       "马修远"
     ],
     "coaches": "王冀",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "950929"
   },
   {
@@ -5443,9 +5443,9 @@
       "邹嘉豪"
     ],
     "coaches": "张世周",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "950931"
   },
   {
@@ -5458,9 +5458,9 @@
       "罗强"
     ],
     "coaches": "张秀伟",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "950932"
   },
   {
@@ -5473,9 +5473,9 @@
       "贺浩轩"
     ],
     "coaches": "耿耀君",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "949688"
   },
   {
@@ -5488,9 +5488,9 @@
       "黄恩典"
     ],
     "coaches": "张晓煜",
-    "official": true,
-    "unofficial": false,
-    "girl": false
+    "group": [
+      "official"
+    ]
   },
   {
     "id": "2023-icpc-hz-376-team",
@@ -5502,9 +5502,9 @@
       "贾熠飞"
     ],
     "coaches": "周广成",
-    "official": true,
-    "unofficial": false,
-    "girl": false
+    "group": [
+      "official"
+    ]
   },
   {
     "id": "2023-icpc-hz-377-team",
@@ -5516,9 +5516,9 @@
       "王俊超"
     ],
     "coaches": "陈智",
-    "official": true,
-    "unofficial": false,
-    "girl": false
+    "group": [
+      "official"
+    ]
   },
   {
     "id": "2023-icpc-hz-378-team",
@@ -5530,9 +5530,9 @@
       "马博涵"
     ],
     "coaches": "韩先锋",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "936897"
   },
   {
@@ -5545,9 +5545,9 @@
       "陈凯南"
     ],
     "coaches": "喻琇瑛",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "953841"
   },
   {
@@ -5560,9 +5560,9 @@
       "马杰成"
     ],
     "coaches": "喻琇瑛",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "953840"
   },
   {
@@ -5575,9 +5575,9 @@
       "林嘉俊"
     ],
     "coaches": "喻琇瑛",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "953530"
   },
   {
@@ -5590,9 +5590,9 @@
       "游克峰"
     ],
     "coaches": "杨春明",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "946174"
   },
   {
@@ -5605,9 +5605,9 @@
       "黄锡恩"
     ],
     "coaches": "杨春明",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "956355"
   },
   {
@@ -5620,9 +5620,9 @@
       "龚科宇"
     ],
     "coaches": "周绪川",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "906789"
   },
   {
@@ -5635,9 +5635,9 @@
       "李虹"
     ],
     "coaches": "谢季峰",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "951077"
   },
   {
@@ -5650,9 +5650,9 @@
       "高义雄"
     ],
     "coaches": "邱俊乔",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "947934"
   },
   {
@@ -5665,9 +5665,9 @@
       "Taimas Korganbayev"
     ],
     "coaches": "饶哲凡",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "949490"
   },
   {
@@ -5680,9 +5680,9 @@
       "赵若森"
     ],
     "coaches": "方一向",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "953727"
   },
   {
@@ -5695,9 +5695,9 @@
       "邵辰航"
     ],
     "coaches": "方一向",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "953730"
   },
   {
@@ -5710,9 +5710,9 @@
       "郭青硕"
     ],
     "coaches": "吕皓明",
-    "official": false,
-    "unofficial": true,
-    "girl": false
+    "group": [
+      "unofficial"
+    ]
   },
   {
     "id": "2023-icpc-hz-391-team",
@@ -5724,9 +5724,9 @@
       "黃梓謙"
     ],
     "coaches": "麥偉豪",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "953690"
   },
   {
@@ -5739,9 +5739,9 @@
       "謝昶豪"
     ],
     "coaches": "麥偉豪",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "953689"
   },
   {
@@ -5754,9 +5754,9 @@
       "鍾懷哲"
     ],
     "coaches": "麦伟豪",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "952372"
   },
   {
@@ -5769,9 +5769,9 @@
       "魏志高"
     ],
     "coaches": "谢勇",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "936379"
   },
   {
@@ -5784,9 +5784,9 @@
       "贺正高"
     ],
     "coaches": "谢勇",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "936378"
   },
   {
@@ -5799,9 +5799,9 @@
       "韩锦豪"
     ],
     "coaches": "田生伟",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "957263"
   },
   {
@@ -5814,9 +5814,9 @@
       "欧力铭"
     ],
     "coaches": "田生伟",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "950381"
   },
   {
@@ -5829,9 +5829,9 @@
       "赵旨政"
     ],
     "coaches": "赵鹏泽",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "950942"
   },
   {
@@ -5844,9 +5844,9 @@
       "王玉浩"
     ],
     "coaches": "卢云宏",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "941396"
   },
   {
@@ -5859,9 +5859,9 @@
       "陈诗翰"
     ],
     "coaches": "王灿",
-    "official": false,
-    "unofficial": true,
-    "girl": false
+    "group": [
+      "unofficial"
+    ]
   },
   {
     "id": "2023-icpc-hz-401-team",
@@ -5873,9 +5873,9 @@
       "高凌豪"
     ],
     "coaches": "刘金卓",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "952955"
   },
   {
@@ -5888,9 +5888,9 @@
       "郑程浩"
     ],
     "coaches": "荆树旭",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "936646"
   },
   {
@@ -5903,9 +5903,9 @@
       "郎震"
     ],
     "coaches": "王睿",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "953849"
   },
   {
@@ -5918,9 +5918,9 @@
       "辜湘利"
     ],
     "coaches": "邓广慧",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "939701"
   },
   {
@@ -5933,9 +5933,9 @@
       "谢信基"
     ],
     "coaches": "钟鏸",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "936393"
   },
   {
@@ -5948,9 +5948,9 @@
       "高翔历"
     ],
     "coaches": "柯海丰",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "952541"
   },
   {
@@ -5963,9 +5963,9 @@
       "鲁俊杰"
     ],
     "coaches": "柯海丰",
-    "official": true,
-    "unofficial": false,
-    "girl": false
+    "group": [
+      "official"
+    ]
   },
   {
     "id": "2023-icpc-hz-408-team",
@@ -5977,9 +5977,9 @@
       "沈昕哲"
     ],
     "coaches": "柯海丰",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "952307"
   },
   {
@@ -5992,9 +5992,9 @@
       "杨宇轩"
     ],
     "coaches": "柯海丰",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "952308"
   },
   {
@@ -6007,9 +6007,9 @@
       "黄炘"
     ],
     "coaches": "郭新友",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "937481"
   },
   {
@@ -6022,9 +6022,9 @@
       "胡铭"
     ],
     "coaches": "郭新友",
-    "official": true,
-    "unofficial": false,
-    "girl": false
+    "group": [
+      "official"
+    ]
   },
   {
     "id": "2023-icpc-hz-412-team",
@@ -6036,9 +6036,9 @@
       "朱新宇"
     ],
     "coaches": "陈琰宏",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "951605"
   },
   {
@@ -6051,9 +6051,9 @@
       "陈启亮"
     ],
     "coaches": "陈琰宏",
-    "official": true,
-    "unofficial": false,
-    "girl": false
+    "group": [
+      "official"
+    ]
   },
   {
     "id": "2023-icpc-hz-414-team",
@@ -6065,9 +6065,9 @@
       "王恩宇"
     ],
     "coaches": "胡毓励",
-    "official": true,
-    "unofficial": false,
-    "girl": false
+    "group": [
+      "official"
+    ]
   },
   {
     "id": "2023-icpc-hz-415-team",
@@ -6079,9 +6079,9 @@
       "李力超"
     ],
     "coaches": "胡毓励",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "948425"
   },
   {
@@ -6094,9 +6094,9 @@
       "袁嘉"
     ],
     "coaches": "朱旭东",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "952240"
   },
   {
@@ -6109,9 +6109,9 @@
       "邓嘉赫"
     ],
     "coaches": "李浩腾",
-    "official": true,
-    "unofficial": false,
-    "girl": false
+    "group": [
+      "official"
+    ]
   },
   {
     "id": "2023-icpc-hz-418-team",
@@ -6123,9 +6123,9 @@
       "陈信言"
     ],
     "coaches": "韩珊珊",
-    "official": true,
-    "unofficial": false,
-    "girl": false
+    "group": [
+      "official"
+    ]
   },
   {
     "id": "2023-icpc-hz-419-team",
@@ -6137,9 +6137,9 @@
       "陈泓睿"
     ],
     "coaches": "侯向辉",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "955284"
   },
   {
@@ -6152,9 +6152,9 @@
       "赵恺捷"
     ],
     "coaches": "侯向辉",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "940449"
   },
   {
@@ -6167,9 +6167,9 @@
       "郭歆雨"
     ],
     "coaches": "王春平",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "940450"
   },
   {
@@ -6182,9 +6182,9 @@
       "黄行健"
     ],
     "coaches": "袁鹤",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "955763"
   },
   {
@@ -6197,9 +6197,9 @@
       "麦文鹏"
     ],
     "coaches": "陆东城",
-    "official": true,
-    "unofficial": false,
-    "girl": false
+    "group": [
+      "official"
+    ]
   },
   {
     "id": "2023-icpc-hz-424-team",
@@ -6211,9 +6211,9 @@
       "洪志伦"
     ],
     "coaches": "邹会来",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "944739"
   },
   {
@@ -6226,9 +6226,9 @@
       "黄建恒"
     ],
     "coaches": "毛丹怡",
-    "official": false,
-    "unofficial": true,
-    "girl": false
+    "group": [
+      "unofficial"
+    ]
   },
   {
     "id": "2023-icpc-hz-426-team",
@@ -6240,9 +6240,9 @@
       "金汝霖"
     ],
     "coaches": "黄振业",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "951272"
   },
   {
@@ -6255,9 +6255,9 @@
       "陈仁宁"
     ],
     "coaches": "楼满芳",
-    "official": true,
-    "unofficial": false,
-    "girl": false
+    "group": [
+      "official"
+    ]
   },
   {
     "id": "2023-icpc-hz-428-team",
@@ -6269,9 +6269,9 @@
       "项锦鹏"
     ],
     "coaches": "马杨珲",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "939857"
   },
   {
@@ -6284,9 +6284,9 @@
       "陶俊"
     ],
     "coaches": "金建勋",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "939862"
   },
   {
@@ -6299,9 +6299,9 @@
       "陈宏毅"
     ],
     "coaches": "叶海荣",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "952191"
   },
   {
@@ -6314,9 +6314,9 @@
       "干佳立"
     ],
     "coaches": "叶海荣",
-    "official": true,
-    "unofficial": false,
-    "girl": false
+    "group": [
+      "official"
+    ]
   },
   {
     "id": "2023-icpc-hz-432-team",
@@ -6328,9 +6328,9 @@
       "章心阳"
     ],
     "coaches": "童孟军",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "958996"
   },
   {
@@ -6343,9 +6343,9 @@
       "金沈扬"
     ],
     "coaches": "王国英",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "918055"
   },
   {
@@ -6358,9 +6358,9 @@
       "黄炫榕"
     ],
     "coaches": "王国英",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "948606"
   },
   {
@@ -6373,9 +6373,9 @@
       "朱新捷"
     ],
     "coaches": "刘福泉",
-    "official": true,
-    "unofficial": false,
-    "girl": false
+    "group": [
+      "official"
+    ]
   },
   {
     "id": "2023-icpc-hz-436-team",
@@ -6387,9 +6387,9 @@
       "郑可"
     ],
     "coaches": "于娟",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "913852"
   },
   {
@@ -6402,9 +6402,9 @@
       "陈炯荣"
     ],
     "coaches": "彭浩",
-    "official": true,
-    "unofficial": false,
-    "girl": false
+    "group": [
+      "official"
+    ]
   },
   {
     "id": "2023-icpc-hz-438-team",
@@ -6416,9 +6416,9 @@
       "朱晨峰"
     ],
     "coaches": "邱晟",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "913853"
   },
   {
@@ -6431,9 +6431,9 @@
       "郑依佳"
     ],
     "coaches": "郑忠龙",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "913850"
   },
   {
@@ -6446,9 +6446,9 @@
       "蒋杨泽"
     ],
     "coaches": "柴本成",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "952194"
   },
   {
@@ -6461,9 +6461,9 @@
       "竺夏"
     ],
     "coaches": "张延红",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "952195"
   },
   {
@@ -6476,9 +6476,9 @@
       "徐诚翰"
     ],
     "coaches": "张弛",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "952241"
   },
   {
@@ -6491,9 +6491,9 @@
       "贺佳"
     ],
     "coaches": "罗杰",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "958167"
   },
   {
@@ -6506,9 +6506,9 @@
       "金理宏"
     ],
     "coaches": "罗杰",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "954497"
   },
   {
@@ -6521,9 +6521,9 @@
       "邱宇"
     ],
     "coaches": "吴云鹏",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "948122"
   },
   {
@@ -6536,9 +6536,9 @@
       "郑皓阳"
     ],
     "coaches": "李晔",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "952559"
   },
   {
@@ -6551,9 +6551,9 @@
       "王已卓"
     ],
     "coaches": "赵少林",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "953687"
   },
   {
@@ -6566,9 +6566,9 @@
       "蒋嬴兆"
     ],
     "coaches": "潘广贞",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "937121"
   },
   {
@@ -6581,9 +6581,9 @@
       "袁震"
     ],
     "coaches": "黄玮",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "940911"
   },
   {
@@ -6596,9 +6596,9 @@
       "焦铭扬"
     ],
     "coaches": "张玉清",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "953542"
   },
   {
@@ -6611,9 +6611,9 @@
       "陈佳豪"
     ],
     "coaches": "张玉清",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "953587"
   },
   {
@@ -6626,9 +6626,9 @@
       "王学海"
     ],
     "coaches": "张锋",
-    "official": true,
-    "unofficial": false,
-    "girl": false
+    "group": [
+      "official"
+    ]
   },
   {
     "id": "2023-icpc-hz-453-team",
@@ -6640,9 +6640,9 @@
       "许传銮"
     ],
     "coaches": "刘培顺",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "922262"
   },
   {
@@ -6655,9 +6655,9 @@
       "陈敏"
     ],
     "coaches": "陈晓竹",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "937680"
   },
   {
@@ -6670,9 +6670,9 @@
       "陈忠鹏"
     ],
     "coaches": "陈晓竹",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "937681"
   },
   {
@@ -6685,9 +6685,9 @@
       "郑景元"
     ],
     "coaches": "张晓莹",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "936761"
   },
   {
@@ -6700,9 +6700,9 @@
       "高雍涵"
     ],
     "coaches": "李春生",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "950913"
   },
   {
@@ -6715,9 +6715,9 @@
       "郭一航"
     ],
     "coaches": "李春生",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "950910"
   },
   {
@@ -6730,9 +6730,9 @@
       "陈骆鑫"
     ],
     "coaches": "李春生",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "950911"
   },
   {
@@ -6745,9 +6745,9 @@
       "陈卫星"
     ],
     "coaches": "李春生",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "950912"
   },
   {
@@ -6760,9 +6760,9 @@
       "石曜铭"
     ],
     "coaches": "孙晓明",
-    "official": true,
-    "unofficial": false,
-    "girl": false
+    "group": [
+      "official"
+    ]
   },
   {
     "id": "2023-icpc-hz-462-team",
@@ -6774,9 +6774,9 @@
       "黄铮舸"
     ],
     "coaches": "孙晓明",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "951801"
   },
   {
@@ -6789,9 +6789,9 @@
       "许天祺"
     ],
     "coaches": "孙晓明",
-    "official": true,
-    "unofficial": false,
-    "girl": false
+    "group": [
+      "official"
+    ]
   },
   {
     "id": "2023-icpc-hz-464-team",
@@ -6803,9 +6803,9 @@
       "钱晨"
     ],
     "coaches": "孙晓明",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "958664"
   },
   {
@@ -6818,9 +6818,9 @@
       "肖永烨"
     ],
     "coaches": "毕方明",
-    "official": true,
-    "unofficial": false,
-    "girl": false
+    "group": [
+      "official"
+    ]
   },
   {
     "id": "2023-icpc-hz-466-team",
@@ -6832,9 +6832,9 @@
       "雷杰淙"
     ],
     "coaches": "周法国",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "944024"
   },
   {
@@ -6847,9 +6847,9 @@
       "陆浩楠"
     ],
     "coaches": "范龙飞",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "951472"
   },
   {
@@ -6862,9 +6862,9 @@
       "陈孜治"
     ],
     "coaches": "马钦",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "953392"
   },
   {
@@ -6877,9 +6877,9 @@
       "陈礼邦"
     ],
     "coaches": "张世骐",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "953219"
   },
   {
@@ -6892,9 +6892,9 @@
       "肖金雪"
     ],
     "coaches": "范江波",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "937280"
   },
   {
@@ -6907,9 +6907,9 @@
       "娄永康"
     ],
     "coaches": "张学辉",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "947148"
   },
   {
@@ -6922,9 +6922,9 @@
       "马思博"
     ],
     "coaches": "冯启龙",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "940934"
   },
   {
@@ -6937,9 +6937,9 @@
       "黄博言"
     ],
     "coaches": "沈海澜",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "940931"
   },
   {
@@ -6952,9 +6952,9 @@
       "高雨涵"
     ],
     "coaches": "陈再良",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "940927"
   },
   {
@@ -6967,9 +6967,9 @@
       "高俊杰"
     ],
     "coaches": "刘卫平",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "936325"
   },
   {
@@ -6982,9 +6982,9 @@
       "连煜博"
     ],
     "coaches": "刘卫平",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "955397"
   },
   {
@@ -6997,9 +6997,9 @@
       "赵肖睿"
     ],
     "coaches": "张子臻",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "918735"
   },
   {
@@ -7012,9 +7012,9 @@
       "陈峻宇"
     ],
     "coaches": "张子臻",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "952216"
   },
   {
@@ -7027,9 +7027,9 @@
       "欧梓洋"
     ],
     "coaches": "万海",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "952209"
   },
   {
@@ -7042,9 +7042,9 @@
       "韩冠东"
     ],
     "coaches": "林瀚",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "947896"
   },
   {
@@ -7057,9 +7057,9 @@
       "费奕霖"
     ],
     "coaches": "徐龙琴",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "952540"
   },
   {
@@ -7072,9 +7072,9 @@
       "贾文婷"
     ],
     "coaches": "李骞",
-    "official": true,
-    "unofficial": false,
-    "girl": false,
+    "group": [
+      "official"
+    ],
     "icpc_id": "948326"
   },
   {
@@ -7086,8 +7086,8 @@
       "唐铭泽"
     ],
     "coaches": "单振宇",
-    "official": false,
-    "unofficial": true,
-    "girl": false
+    "group": [
+      "unofficial"
+    ]
   }
 ]

@@ -3,1139 +3,1469 @@
     "id": "1",
     "name": "NowOrNever",
     "organization": "清华大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "icpc_id": "197030"
   },
   {
     "id": "2",
     "name": "UESTC_Aspidochelone",
     "organization": "电子科技大学",
-    "official": 1
+    "group": [
+      "official"
+    ]
   },
   {
     "id": "3",
     "name": "SYSU_ArthasMenethil",
     "organization": "中山大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "icpc_id": "193849"
   },
   {
     "id": "4",
     "name": "latte",
     "organization": "北京师范大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "icpc_id": "193962"
   },
   {
     "id": "5",
     "name": "DarkHistory",
     "organization": "复旦大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "icpc_id": "193998"
   },
   {
     "id": "6",
     "name": "eternal reality",
     "organization": "浙江大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "icpc_id": "193361"
   },
   {
     "id": "7",
     "name": "SCUT_Iron Man",
     "organization": "华南理工大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "icpc_id": "194001"
   },
   {
     "id": "8",
     "name": "Transmutation",
     "organization": "浙江大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "icpc_id": "193362"
   },
   {
     "id": "9",
     "name": "Μήδεια",
     "organization": "南京大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "icpc_id": "193838"
   },
   {
     "id": "10",
     "name": "Radiance",
     "organization": "复旦大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "icpc_id": "193997"
   },
   {
     "id": "11",
     "name": "SYSU_IllidanStormrage",
     "organization": "中山大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "icpc_id": "193843"
   },
   {
     "id": "12",
     "name": "WingsofFreedom",
     "organization": "四川大学",
-    "official": 1
+    "group": [
+      "official"
+    ]
   },
   {
     "id": "13",
     "name": "Remainder",
     "organization": "复旦大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "icpc_id": "193999"
   },
   {
     "id": "14",
     "name": "NaN",
     "organization": "北京大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "icpc_id": "196602"
   },
   {
     "id": "15",
     "name": "Tri_integral",
     "organization": "北京邮电大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "icpc_id": "196824"
   },
   {
     "id": "16",
     "name": "dango",
     "organization": "北京邮电大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "icpc_id": "196823"
   },
   {
     "id": "17",
     "name": "Muses",
     "organization": "北京大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "icpc_id": "196604"
   },
   {
     "id": "18",
     "name": "daguodunluobo",
     "organization": "中国科学技术大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "icpc_id": "195766"
   },
   {
     "id": "19",
     "name": "SYSU_ChenStormstout",
     "organization": "中山大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "icpc_id": "193931"
   },
   {
     "id": "20",
     "name": "MewHootCoo",
     "organization": "北京大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "icpc_id": "196601"
   },
   {
     "id": "21",
     "name": "oblivious",
     "organization": "清华大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "icpc_id": "197031"
   },
   {
     "id": "22",
     "name": "Water",
     "organization": "南京理工大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "icpc_id": "194330"
   },
   {
     "id": "23",
     "name": "UESTC_A.J",
     "organization": "电子科技大学",
-    "official": 1
+    "group": [
+      "official"
+    ]
   },
   {
     "id": "24",
     "name": "Phasianus",
     "organization": "北京航空航天大学",
-    "official": 1
+    "group": [
+      "official"
+    ]
   },
   {
     "id": "25",
     "name": "old weak sick disabled",
     "organization": "陕西师范大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "icpc_id": "193233"
   },
   {
     "id": "26",
     "name": "FreeWaiting",
     "organization": "武汉大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "icpc_id": "197148"
   },
   {
     "id": "27",
     "name": "JLU_Archer",
     "organization": "吉林大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "icpc_id": "193039"
   },
   {
     "id": "28",
     "name": "Programonkey",
     "organization": "北京交通大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "icpc_id": "195742"
   },
   {
     "id": "29",
     "name": "xdu_Avalon",
     "organization": "西安电子科技大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "icpc_id": "193934"
   },
   {
     "id": "30",
     "name": "ALPC_Sesum",
     "organization": "国防科技大学",
-    "official": 1
+    "group": [
+      "official"
+    ]
   },
   {
     "id": "31",
     "name": "JLU_Throne",
     "organization": "吉林大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "icpc_id": "193043"
   },
   {
     "id": "32",
     "name": "SCUT_Railgun",
     "organization": "华南理工大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "icpc_id": "194002"
   },
   {
     "id": "33",
     "name": "成都七中一队",
     "organization": "成都七中",
-    "official": 1
+    "group": [
+      "official"
+    ]
   },
   {
     "id": "34",
     "name": "Railgun Force",
     "organization": "北京航空航天大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "icpc_id": "195075"
   },
   {
     "id": "35",
     "name": "HDU-Torrent",
     "organization": "杭州电子科技大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "icpc_id": "194066"
   },
   {
     "id": "36",
     "name": "Azwraith",
     "organization": "北京交通大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "icpc_id": "195738"
   },
   {
     "id": "37",
     "name": "tianjindui",
     "organization": "南开大学",
-    "official": 1
+    "group": [
+      "official"
+    ]
   },
   {
     "id": "38",
     "name": "Kingbase_Acme",
     "organization": "中国人民大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "icpc_id": "194110"
   },
   {
     "id": "39",
     "name": "HIT_Bigbabol",
     "organization": "哈尔滨工业大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "icpc_id": "196401"
   },
   {
     "id": "40",
     "name": "Bicycle",
     "organization": "华东师范大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "icpc_id": "193974"
   },
   {
     "id": "41",
     "name": "5872",
     "organization": "大连理工大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "icpc_id": "193285"
   },
   {
     "id": "42",
     "name": "FinalWorld",
     "organization": "北京大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "icpc_id": "196603"
   },
   {
     "id": "43",
     "name": "HIT_NeverSayNever",
     "organization": "哈尔滨工业大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "icpc_id": "196403"
   },
   {
     "id": "44",
     "name": "Mikasa",
     "organization": "湘潭大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "icpc_id": "197044"
   },
   {
     "id": "45",
     "name": "SCUT_ Dragon Breath",
     "organization": "华南理工大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "icpc_id": "194003"
   },
   {
     "id": "46",
     "name": "nightbird",
     "organization": "浙江工业大学",
-    "official": 1
+    "group": [
+      "official"
+    ]
   },
   {
     "id": "47",
     "name": "anonymous",
     "organization": "浙江大学城市学院",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "icpc_id": "196978"
   },
   {
     "id": "48",
     "name": "Minya Konka",
     "organization": "西南科技大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "icpc_id": "196375"
   },
   {
     "id": "49",
     "name": "GDUT_Tvvilight",
     "organization": "广东工业大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "icpc_id": "194376"
   },
   {
     "id": "50",
     "name": "成都七中二队",
     "organization": "成都七中",
-    "official": 1
+    "group": [
+      "official"
+    ]
   },
   {
     "id": "51",
     "name": "ALPC_Vision",
     "organization": "国防科技大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "icpc_id": "196570"
   },
   {
     "id": "52",
     "name": "Buddy System",
     "organization": "中国科学院大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "icpc_id": "194271"
   },
   {
     "id": "53",
     "name": "TJU_at_least_!CE",
     "organization": "天津大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "icpc_id": "193979"
   },
   {
     "id": "54",
     "name": "Kirara",
     "organization": "北京邮电大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "icpc_id": "196825"
   },
   {
     "id": "55",
     "name": "Phoenix",
     "organization": "南京航空航天大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "icpc_id": "195099"
   },
   {
     "id": "56",
     "name": "FreeArcanite",
     "organization": "武汉大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "icpc_id": "197149"
   },
   {
     "id": "57",
     "name": "FreeBase",
     "organization": "武汉大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "icpc_id": "197150"
   },
   {
     "id": "58",
     "name": "nefu_behappy",
     "organization": "东北林业大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "icpc_id": "193969"
   },
   {
     "id": "59",
     "name": "prolazy",
     "organization": "西南交通大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "icpc_id": "193484"
   },
   {
     "id": "60",
     "name": "small team",
     "organization": "浙江工业大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "icpc_id": "193800"
   },
   {
     "id": "61",
     "name": "Firework",
     "organization": "安徽大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "icpc_id": "195753"
   },
   {
     "id": "62",
     "name": "_(:3J <)_",
     "organization": "同济大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "icpc_id": "195767"
   },
   {
     "id": "63",
     "name": "Reload",
     "organization": "浙江大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "icpc_id": "193363"
   },
   {
     "id": "64",
     "name": "成都七中三队",
     "organization": "成都七中",
-    "official": 1
+    "group": [
+      "official"
+    ]
   },
   {
     "id": "65",
     "name": "Green ramp",
     "organization": "浙江财经大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "icpc_id": "195530"
   },
   {
     "id": "66",
     "name": "Vegetable Bird",
     "organization": "山东大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "icpc_id": "193910"
   },
   {
     "id": "67",
     "name": "Mojo jojo",
     "organization": "哈尔滨理工大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "icpc_id": "193290"
   },
   {
     "id": "68",
     "name": "HUST_team3",
     "organization": "华中科技大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "icpc_id": "193828"
   },
   {
     "id": "69",
     "name": "ALPC_Feline",
     "organization": "国防科技大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "icpc_id": "196571"
   },
   {
     "id": "70",
     "name": "WAhaha",
     "organization": "湖南大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "icpc_id": "196315"
   },
   {
     "id": "71",
     "name": "PI",
     "organization": "武汉科技大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "icpc_id": "196400"
   },
   {
     "id": "72",
     "name": "ACFun",
     "organization": "北京理工大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "icpc_id": "196795"
   },
   {
     "id": "73",
     "name": "HDU-Lamian",
     "organization": "杭州电子科技大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "icpc_id": "194068"
   },
   {
     "id": "74",
     "name": "HIT_Ares",
     "organization": "哈尔滨工业大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "icpc_id": "196402"
   },
   {
     "id": "75",
     "name": "cappu",
     "organization": "北京师范大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "icpc_id": "193963"
   },
   {
     "id": "76",
     "name": "FinalBattles",
     "organization": "哈尔滨工业大学(威海)",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "icpc_id": "195156"
   },
   {
     "id": "77",
     "name": "MIRACLE",
     "organization": "西安交通大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "icpc_id": "193832"
   },
   {
     "id": "78",
     "name": "StRcPy",
     "organization": "西安交通大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "icpc_id": "193831"
   },
   {
     "id": "79",
     "name": "shenshanlaoyao",
     "organization": "浙江理工大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "icpc_id": "196832"
   },
   {
     "id": "80",
     "name": "Sequoia",
     "organization": "大连理工大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "icpc_id": "194243"
   },
   {
     "id": "81",
     "name": "BetaSMV",
     "organization": "中国地质大学(武汉)",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "icpc_id": "195132"
   },
   {
     "id": "82",
     "name": "bfwstyle",
     "organization": "北京林业大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "icpc_id": "193707"
   },
   {
     "id": "83",
     "name": "Neusoft_Creater",
     "organization": "成都东软学院",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "icpc_id": "196013"
   },
   {
     "id": "84",
     "name": "ING",
     "organization": "浙江大学宁波理工学院",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "icpc_id": "193318"
   },
   {
     "id": "85",
     "name": "nothing but AC",
     "organization": "郑州大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "icpc_id": "193988"
   },
   {
     "id": "86",
     "name": "Forerunner",
     "organization": "哈尔滨商业大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "icpc_id": "193254"
   },
   {
     "id": "87",
     "name": "Delusion",
     "organization": "四川大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "icpc_id": "196051"
   },
   {
     "id": "88",
     "name": "Little Friends",
     "organization": "长春理工大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "icpc_id": "193916"
   },
   {
     "id": "89",
     "name": "doubi",
     "organization": "南京大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "icpc_id": "193839"
   },
   {
     "id": "90",
     "name": "Enter_",
     "organization": "西南民族大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "icpc_id": "196581"
   },
   {
     "id": "91",
     "name": "xdu_Zero",
     "organization": "西安电子科技大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "icpc_id": "193935"
   },
   {
     "id": "92",
     "name": "Coding Rabbits",
     "organization": "大连理工大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "icpc_id": "194242"
   },
   {
     "id": "93",
     "name": "SkyLine",
     "organization": "华中科技大学",
-    "official": 1
+    "group": [
+      "official"
+    ]
   },
   {
     "id": "94",
     "name": "King Arthur",
     "organization": "山东科技大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "icpc_id": "195145"
   },
   {
     "id": "95",
     "name": "UESTC_AheKao",
     "organization": "电子科技大学成都学院",
-    "official": 1
+    "group": [
+      "official"
+    ]
   },
   {
     "id": "96",
     "name": "tyro#",
     "organization": "北京信息科技大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "icpc_id": "193793"
   },
   {
     "id": "97",
     "name": "Kingbase_FMP",
     "organization": "中国人民大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "icpc_id": "197348"
   },
   {
     "id": "98",
     "name": "Kingbase_ACMerry",
     "organization": "中国人民大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "icpc_id": "194106"
   },
   {
     "id": "99",
     "name": "WDD",
     "organization": "西南交通大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "icpc_id": "193799"
   },
   {
     "id": "100",
     "name": "DoraAcDream",
     "organization": "湘潭大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "icpc_id": "197046"
   },
   {
     "id": "101",
     "name": "thermal",
     "organization": "东南大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "icpc_id": "193804"
   },
   {
     "id": "102",
     "name": "YXC-hyl",
     "organization": "宁波大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "icpc_id": "194039"
   },
   {
     "id": "103",
     "name": "BIT_popcorn",
     "organization": "北京理工大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "icpc_id": "194374"
   },
   {
     "id": "104",
     "name": "TJU_CoCo",
     "organization": "天津大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "icpc_id": "193981"
   },
   {
     "id": "105",
     "name": "SHU_Gorgeous",
     "organization": "上海大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "icpc_id": "194426"
   },
   {
     "id": "106",
     "name": "OUC_OptKernel",
     "organization": "中国海洋大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "icpc_id": "194176"
   },
   {
     "id": "107",
     "name": "NWPU_BLAZING",
     "organization": "西北工业大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "icpc_id": "195131"
   },
   {
     "id": "108",
     "name": "HTC",
     "organization": "西南科技大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "icpc_id": "198075"
   },
   {
     "id": "109",
     "name": "Kid1412",
     "organization": "四川大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "icpc_id": "196050"
   },
   {
     "id": "110",
     "name": "aclove_CXZ",
     "organization": "西南石油大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "icpc_id": "193812"
   },
   {
     "id": "111",
     "name": "Growing",
     "organization": "湖北民族学院",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "icpc_id": "193245"
   },
   {
     "id": "112",
     "name": "NEVERMORE",
     "organization": "重庆大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "icpc_id": "196507"
   },
   {
     "id": "113",
     "name": "Nikita",
     "organization": "西南民族大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "icpc_id": "196563"
   },
   {
     "id": "114",
     "name": "NKU_Execution",
     "organization": "南开大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "icpc_id": "195776"
   },
   {
     "id": "115",
     "name": "BOF",
     "organization": "华中农业大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "icpc_id": "193208"
   },
   {
     "id": "116",
     "name": "Shrimp",
     "organization": "西南交通大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "icpc_id": "198076"
   },
   {
     "id": "117",
     "name": "skygod",
     "organization": "福州大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "icpc_id": "194458"
   },
   {
     "id": "118",
     "name": "Alive",
     "organization": "南京理工大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "icpc_id": "195197"
   },
   {
     "id": "119",
     "name": "Dumbledore",
     "organization": "山东理工大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "icpc_id": "194224"
   },
   {
     "id": "120",
     "name": "Aurora",
     "organization": "成都信息工程学院",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "icpc_id": "193306"
   },
   {
     "id": "121",
     "name": "JinjideCoder",
     "organization": "郑州轻工业学院",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "icpc_id": "195472"
   },
   {
     "id": "122",
     "name": "Let me think twice",
     "organization": "中南大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "icpc_id": "194018"
   },
   {
     "id": "123",
     "name": "CounterAttack",
     "organization": "南京邮电大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "icpc_id": "194064"
   },
   {
     "id": "124",
     "name": "ZCMU-STR-CD",
     "organization": "浙江中医药大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "icpc_id": "193768"
   },
   {
     "id": "125",
     "name": "SCNU_Ace",
     "organization": "华南师范大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "icpc_id": "197315"
   },
   {
     "id": "126",
     "name": "BIT_Always-chaos",
     "organization": "北京理工大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "icpc_id": "194375"
   },
   {
     "id": "127",
     "name": "xscode",
     "organization": "华东理工大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "icpc_id": "194341"
   },
   {
     "id": "128",
     "name": "SCAU__CS_Accepter d",
     "organization": "华南农业大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "icpc_id": "195239"
   },
   {
     "id": "129",
     "name": "UncleFun",
     "organization": "湖南文理学院",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "icpc_id": "193971"
   },
   {
     "id": "130",
     "name": "wlw",
     "organization": "西南科技大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "icpc_id": "193967"
   },
   {
     "id": "131",
     "name": "NYIST_FBD",
     "organization": "南阳理工学院",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "icpc_id": "195363"
   },
   {
     "id": "132",
     "name": "HUST_team2",
     "organization": "华中科技大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "icpc_id": "193827"
   },
   {
     "id": "133",
     "name": "FZU_Artists",
     "organization": "福州大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "icpc_id": "194456"
   },
   {
     "id": "134",
     "name": "cdut",
     "organization": "成都理工大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "icpc_id": "196367"
   },
   {
     "id": "135",
     "name": "ACKnight",
     "organization": "福州大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "icpc_id": "194457"
   },
   {
     "id": "136",
     "name": "Black Lotus",
     "organization": "湘潭大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "icpc_id": "197045"
   },
   {
     "id": "137",
     "name": "Buaa_Goal",
     "organization": "北京航空航天大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "icpc_id": "195076"
   },
   {
     "id": "138",
     "name": "LZX",
     "organization": "湖南师范大学",
-    "official": 1
+    "group": [
+      "official"
+    ]
   },
   {
     "id": "139",
     "name": "SCAU__Titanium",
     "organization": "华南农业大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "icpc_id": "195238"
   },
   {
     "id": "140",
     "name": "newHope-11",
     "organization": "中国地质大学（北京）",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "icpc_id": "194368"
   },
   {
     "id": "141",
     "name": "TJU_Baozi",
     "organization": "天津大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "icpc_id": "193980"
   },
   {
     "id": "142",
     "name": "Vegetable Donkey",
     "organization": "山东大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "icpc_id": "193909"
   },
   {
     "id": "143",
     "name": "HDU-EST",
     "organization": "杭州电子科技大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "icpc_id": "194067"
   },
   {
     "id": "144",
     "name": "team11",
     "organization": "重庆大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "icpc_id": "196508"
   },
   {
     "id": "145",
     "name": "LSNU Spirit",
     "organization": "乐山师范学院",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "icpc_id": "193021"
   },
   {
     "id": "146",
     "name": "Thinking",
     "organization": "南京理工大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "icpc_id": "194439"
   },
   {
     "id": "147",
     "name": "Footman",
     "organization": "成都信息工程学院",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "icpc_id": "194192"
   },
   {
     "id": "148",
     "name": "HUST_team1",
     "organization": "华中科技大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "icpc_id": "193826"
   },
   {
     "id": "149",
     "name": "Neusoft_Dreamer",
     "organization": "成都东软学院",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "icpc_id": "196470"
   },
   {
     "id": "150",
     "name": "CQUPT_MountainTop",
     "organization": "重庆邮电大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "icpc_id": "193386"
   },
   {
     "id": "151",
     "name": "3stooges",
     "organization": "华东交通大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "icpc_id": "194113"
   },
   {
     "id": "152",
     "name": "Babel",
     "organization": "湖南大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "icpc_id": "196385"
   },
   {
     "id": "153",
     "name": "Back Track",
     "organization": "陕西师范大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "icpc_id": "193234"
   },
   {
     "id": "154",
     "name": "Dota2",
     "organization": "北京交通大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "icpc_id": "195739"
   },
   {
     "id": "155",
     "name": "HBUT1",
     "organization": "湖北工业大学",
-    "official": 1
+    "group": [
+      "official"
+    ]
   },
   {
     "id": "156",
     "name": "Bingo",
     "organization": "华东师范大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "icpc_id": "193975"
   },
   {
     "id": "157",
     "name": "M.Thunder",
     "organization": "云南大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "icpc_id": "194272"
   },
   {
     "id": "158",
     "name": "CHD_FLY2",
     "organization": "长安大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "icpc_id": "194264"
   },
   {
     "id": "159",
     "name": "Ice cream",
     "organization": "东北师范大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "icpc_id": "194421"
   },
   {
     "id": "160",
     "name": "StrongHeart",
     "organization": "福建农林大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "icpc_id": "198129"
   },
   {
     "id": "161",
     "name": "Fire",
     "organization": "东北师范大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "icpc_id": "194217"
   },
   {
     "id": "162",
     "name": "CHD_FLY1",
     "organization": "长安大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "icpc_id": "194263"
   },
   {
     "id": "163",
     "name": "Popcorn_",
     "organization": "西南民族大学",
-    "official": 1,
+    "group": [
+      "official"
+    ],
     "icpc_id": "196582"
   },
   {
     "id": "164",
     "name": "绵阳南山一队",
     "organization": "绵阳南山中学",
-    "official": 1
+    "group": [
+      "official"
+    ]
   },
   {
     "id": "165",
     "name": "成都七中四队",
     "organization": "成都七中",
-    "official": 1
+    "group": [
+      "official"
+    ]
   }
 ]
