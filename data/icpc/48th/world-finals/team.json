@@ -1,6 +1,6 @@
 [
   {
-    "team_id": "16",
+    "id": "16",
     "name": "Columbia University",
     "organization": "",
     "group": [
@@ -9,7 +9,7 @@
     "icpc_id": "991539"
   },
   {
-    "team_id": "57",
+    "id": "57",
     "name": "Massachusetts Institute of Technology",
     "organization": "",
     "group": [
@@ -18,7 +18,7 @@
     "icpc_id": "991540"
   },
   {
-    "team_id": "122",
+    "id": "122",
     "name": "University of Illinois at Urbana-Champaign",
     "organization": "",
     "group": [
@@ -27,7 +27,7 @@
     "icpc_id": "991541"
   },
   {
-    "team_id": "114",
+    "id": "114",
     "name": "The University of British Columbia",
     "organization": "",
     "group": [
@@ -36,7 +36,7 @@
     "icpc_id": "991542"
   },
   {
-    "team_id": "117",
+    "id": "117",
     "name": "University of California San Diego",
     "organization": "",
     "group": [
@@ -45,7 +45,7 @@
     "icpc_id": "991543"
   },
   {
-    "team_id": "124",
+    "id": "124",
     "name": "University of Maryland",
     "organization": "",
     "group": [
@@ -54,7 +54,7 @@
     "icpc_id": "991544"
   },
   {
-    "team_id": "88",
+    "id": "88",
     "name": "Stanford University",
     "organization": "",
     "group": [
@@ -63,7 +63,7 @@
     "icpc_id": "991545"
   },
   {
-    "team_id": "136",
+    "id": "136",
     "name": "University of Waterloo",
     "organization": "",
     "group": [
@@ -72,7 +72,7 @@
     "icpc_id": "991546"
   },
   {
-    "team_id": "116",
+    "id": "116",
     "name": "University of California Irvine",
     "organization": "",
     "group": [
@@ -81,7 +81,7 @@
     "icpc_id": "991547"
   },
   {
-    "team_id": "115",
+    "id": "115",
     "name": "University of California, Berkeley",
     "organization": "",
     "group": [
@@ -90,7 +90,7 @@
     "icpc_id": "991548"
   },
   {
-    "team_id": "76",
+    "id": "76",
     "name": "Rutgers University",
     "organization": "",
     "group": [
@@ -99,7 +99,7 @@
     "icpc_id": "991549"
   },
   {
-    "team_id": "135",
+    "id": "135",
     "name": "University of Washington",
     "organization": "",
     "group": [
@@ -108,7 +108,7 @@
     "icpc_id": "991550"
   },
   {
-    "team_id": "131",
+    "id": "131",
     "name": "The University of Texas at Austin",
     "organization": "",
     "group": [
@@ -117,7 +117,7 @@
     "icpc_id": "991551"
   },
   {
-    "team_id": "27",
+    "id": "27",
     "name": "Harvard University",
     "organization": "",
     "group": [
@@ -126,7 +126,7 @@
     "icpc_id": "991552"
   },
   {
-    "team_id": "125",
+    "id": "125",
     "name": "University of Michigan at Ann Arbor",
     "organization": "",
     "group": [
@@ -134,7 +134,7 @@
     ]
   },
   {
-    "team_id": "17",
+    "id": "17",
     "name": "Cornell University",
     "organization": "",
     "group": [
@@ -143,7 +143,7 @@
     "icpc_id": "991554"
   },
   {
-    "team_id": "127",
+    "id": "127",
     "name": "University of Rochester",
     "organization": "",
     "group": [
@@ -152,7 +152,7 @@
     "icpc_id": "991555"
   },
   {
-    "team_id": "133",
+    "id": "133",
     "name": "University of Virginia",
     "organization": "",
     "group": [
@@ -161,7 +161,7 @@
     "icpc_id": "991556"
   },
   {
-    "team_id": "59",
+    "id": "59",
     "name": "Moscow Institute of Physics and Technology",
     "organization": "",
     "group": [
@@ -170,7 +170,7 @@
     "icpc_id": "991557"
   },
   {
-    "team_id": "63",
+    "id": "63",
     "name": "National Research University Higher School of Economics",
     "organization": "",
     "group": [
@@ -179,7 +179,7 @@
     "icpc_id": "991558"
   },
   {
-    "team_id": "85",
+    "id": "85",
     "name": "St. Petersburg ITMO University",
     "organization": "",
     "group": [
@@ -188,7 +188,7 @@
     "icpc_id": "991559"
   },
   {
-    "team_id": "86",
+    "id": "86",
     "name": "St. Petersburg State University",
     "organization": "",
     "group": [
@@ -197,7 +197,7 @@
     "icpc_id": "991560"
   },
   {
-    "team_id": "8",
+    "id": "8",
     "name": "Belarusian State University",
     "organization": "",
     "group": [
@@ -206,7 +206,7 @@
     "icpc_id": "991561"
   },
   {
-    "team_id": "5",
+    "id": "5",
     "name": "Astana IT University",
     "organization": "",
     "group": [
@@ -215,7 +215,7 @@
     "icpc_id": "991562"
   },
   {
-    "team_id": "141",
+    "id": "141",
     "name": "Yerevan State University",
     "organization": "",
     "group": [
@@ -224,7 +224,7 @@
     "icpc_id": "991563"
   },
   {
-    "team_id": "58",
+    "id": "58",
     "name": "Moscow Aviation Institute",
     "organization": "",
     "group": [
@@ -233,7 +233,7 @@
     "icpc_id": "991564"
   },
   {
-    "team_id": "9",
+    "id": "9",
     "name": "Belarusian State University of Informatics and Radioelectronics",
     "organization": "",
     "group": [
@@ -242,7 +242,7 @@
     "icpc_id": "991565"
   },
   {
-    "team_id": "70",
+    "id": "70",
     "name": "Novosibirsk State University",
     "organization": "",
     "group": [
@@ -251,7 +251,7 @@
     "icpc_id": "991566"
   },
   {
-    "team_id": "83",
+    "id": "83",
     "name": "Skolkovo Institute of Science and Technology",
     "organization": "",
     "group": [
@@ -260,7 +260,7 @@
     "icpc_id": "991567"
   },
   {
-    "team_id": "30",
+    "id": "30",
     "name": "I. Javakhishvili Tbilisi State University",
     "organization": "",
     "group": [
@@ -269,7 +269,7 @@
     "icpc_id": "991568"
   },
   {
-    "team_id": "44",
+    "id": "44",
     "name": "International IT University",
     "organization": "",
     "group": [
@@ -278,7 +278,7 @@
     "icpc_id": "991569"
   },
   {
-    "team_id": "54",
+    "id": "54",
     "name": "Kutaisi International University",
     "organization": "",
     "group": [
@@ -286,7 +286,7 @@
     ]
   },
   {
-    "team_id": "87",
+    "id": "87",
     "name": "St. Petersburg State University of Industrial Technologies and Design",
     "organization": "",
     "group": [
@@ -295,7 +295,7 @@
     "icpc_id": "991571"
   },
   {
-    "team_id": "51",
+    "id": "51",
     "name": "Kazakh-British Technical University",
     "organization": "",
     "group": [
@@ -304,7 +304,7 @@
     "icpc_id": "991572"
   },
   {
-    "team_id": "67",
+    "id": "67",
     "name": "Nazarbayev University",
     "organization": "",
     "group": [
@@ -313,7 +313,7 @@
     "icpc_id": "991573"
   },
   {
-    "team_id": "78",
+    "id": "78",
     "name": "SDU University",
     "organization": "",
     "group": [
@@ -322,7 +322,7 @@
     "icpc_id": "991574"
   },
   {
-    "team_id": "109",
+    "id": "109",
     "name": "Universidade Federal de Minas Gerais",
     "organization": "",
     "group": [
@@ -331,7 +331,7 @@
     "icpc_id": "991575"
   },
   {
-    "team_id": "96",
+    "id": "96",
     "name": "Universidad de Buenos Aires - FCEN",
     "organization": "",
     "group": [
@@ -340,7 +340,7 @@
     "icpc_id": "991576"
   },
   {
-    "team_id": "107",
+    "id": "107",
     "name": "Universidade Estadual de Campinas",
     "organization": "",
     "group": [
@@ -349,7 +349,7 @@
     "icpc_id": "991577"
   },
   {
-    "team_id": "103",
+    "id": "103",
     "name": "Universidade de São Paulo",
     "organization": "",
     "group": [
@@ -358,7 +358,7 @@
     "icpc_id": "991578"
   },
   {
-    "team_id": "110",
+    "id": "110",
     "name": "Universidade Federal do Rio de Janeiro",
     "organization": "",
     "group": [
@@ -367,7 +367,7 @@
     "icpc_id": "991579"
   },
   {
-    "team_id": "104",
+    "id": "104",
     "name": "Universidade de São Paulo - Campus de São Carlos",
     "organization": "",
     "group": [
@@ -376,7 +376,7 @@
     "icpc_id": "991580"
   },
   {
-    "team_id": "97",
+    "id": "97",
     "name": "Universidad de Guanajuato - DCNE",
     "organization": "",
     "group": [
@@ -385,7 +385,7 @@
     "icpc_id": "991581"
   },
   {
-    "team_id": "108",
+    "id": "108",
     "name": "Universidade Federal de Goiás",
     "organization": "",
     "group": [
@@ -394,7 +394,7 @@
     "icpc_id": "991582"
   },
   {
-    "team_id": "74",
+    "id": "74",
     "name": "Pontificia Universidad Católica de Chile",
     "organization": "",
     "group": [
@@ -403,7 +403,7 @@
     "icpc_id": "991583"
   },
   {
-    "team_id": "100",
+    "id": "100",
     "name": "Universidad Nacional de Ingeniería - FC",
     "organization": "",
     "group": [
@@ -412,7 +412,7 @@
     "icpc_id": "991584"
   },
   {
-    "team_id": "101",
+    "id": "101",
     "name": "Universidad Nacional de Rosario",
     "organization": "",
     "group": [
@@ -421,7 +421,7 @@
     "icpc_id": "991585"
   },
   {
-    "team_id": "98",
+    "id": "98",
     "name": "Universidad de La Habana",
     "organization": "",
     "group": [
@@ -430,7 +430,7 @@
     "icpc_id": "991586"
   },
   {
-    "team_id": "99",
+    "id": "99",
     "name": "Universidad Nacional de Colombia - Bogotá",
     "organization": "",
     "group": [
@@ -439,7 +439,7 @@
     "icpc_id": "991587"
   },
   {
-    "team_id": "42",
+    "id": "42",
     "name": "Instituto Militar de Engenharia",
     "organization": "",
     "group": [
@@ -448,7 +448,7 @@
     "icpc_id": "991588"
   },
   {
-    "team_id": "105",
+    "id": "105",
     "name": "Universidade do Estado de Santa Catarina",
     "organization": "",
     "group": [
@@ -457,7 +457,7 @@
     "icpc_id": "991589"
   },
   {
-    "team_id": "45",
+    "id": "45",
     "name": "ITESM Campus Guadalajara",
     "organization": "",
     "group": [
@@ -466,7 +466,7 @@
     "icpc_id": "991590"
   },
   {
-    "team_id": "102",
+    "id": "102",
     "name": "Universidad Tecnológica Nacional - Facultad Regional Santa Fe",
     "organization": "",
     "group": [
@@ -475,7 +475,7 @@
     "icpc_id": "991591"
   },
   {
-    "team_id": "43",
+    "id": "43",
     "name": "Instituto Tecnológico de Costa Rica campus Alajuela",
     "organization": "",
     "group": [
@@ -484,7 +484,7 @@
     "icpc_id": "991592"
   },
   {
-    "team_id": "134",
+    "id": "134",
     "name": "University of Warsaw",
     "organization": "",
     "group": [
@@ -493,7 +493,7 @@
     "icpc_id": "991593"
   },
   {
-    "team_id": "138",
+    "id": "138",
     "name": "University of Zagreb",
     "organization": "",
     "group": [
@@ -502,7 +502,7 @@
     "icpc_id": "991594"
   },
   {
-    "team_id": "91",
+    "id": "91",
     "name": "Taras Shevchenko National University of Kyiv",
     "organization": "",
     "group": [
@@ -511,7 +511,7 @@
     "icpc_id": "991595"
   },
   {
-    "team_id": "21",
+    "id": "21",
     "name": "Eötvös Loránd University",
     "organization": "",
     "group": [
@@ -520,7 +520,7 @@
     "icpc_id": "991596"
   },
   {
-    "team_id": "137",
+    "id": "137",
     "name": "University of Wroclaw",
     "organization": "",
     "group": [
@@ -529,7 +529,7 @@
     "icpc_id": "991597"
   },
   {
-    "team_id": "19",
+    "id": "19",
     "name": "École Normale Supérieure de Paris",
     "organization": "",
     "group": [
@@ -538,7 +538,7 @@
     "icpc_id": "991598"
   },
   {
-    "team_id": "126",
+    "id": "126",
     "name": "University of Oxford",
     "organization": "",
     "group": [
@@ -547,7 +547,7 @@
     "icpc_id": "991599"
   },
   {
-    "team_id": "46",
+    "id": "46",
     "name": "Jagiellonian University in Krakow",
     "organization": "",
     "group": [
@@ -556,7 +556,7 @@
     "icpc_id": "991600"
   },
   {
-    "team_id": "106",
+    "id": "106",
     "name": "Universidade do Porto",
     "organization": "",
     "group": [
@@ -565,7 +565,7 @@
     "icpc_id": "991601"
   },
   {
-    "team_id": "112",
+    "id": "112",
     "name": "Universitat Politècnica de Catalunya",
     "organization": "",
     "group": [
@@ -574,7 +574,7 @@
     "icpc_id": "991602"
   },
   {
-    "team_id": "22",
+    "id": "22",
     "name": "ETH Zürich",
     "organization": "",
     "group": [
@@ -583,7 +583,7 @@
     "icpc_id": "991603"
   },
   {
-    "team_id": "56",
+    "id": "56",
     "name": "Lviv National University",
     "organization": "",
     "group": [
@@ -592,7 +592,7 @@
     "icpc_id": "991604"
   },
   {
-    "team_id": "118",
+    "id": "118",
     "name": "University of Cambridge",
     "organization": "",
     "group": [
@@ -601,7 +601,7 @@
     "icpc_id": "991605"
   },
   {
-    "team_id": "113",
+    "id": "113",
     "name": "University of Bergen",
     "organization": "",
     "group": [
@@ -610,7 +610,7 @@
     "icpc_id": "991606"
   },
   {
-    "team_id": "50",
+    "id": "50",
     "name": "Karlsruhe Institute of Technology",
     "organization": "",
     "group": [
@@ -619,7 +619,7 @@
     "icpc_id": "991607"
   },
   {
-    "team_id": "52",
+    "id": "52",
     "name": "Kharkiv National University of Radio Electronics",
     "organization": "",
     "group": [
@@ -628,7 +628,7 @@
     "icpc_id": "991608"
   },
   {
-    "team_id": "77",
+    "id": "77",
     "name": "Saarland University",
     "organization": "",
     "group": [
@@ -637,7 +637,7 @@
     "icpc_id": "991609"
   },
   {
-    "team_id": "20",
+    "id": "20",
     "name": "Ecole Polytechnique",
     "organization": "",
     "group": [
@@ -646,7 +646,7 @@
     "icpc_id": "991610"
   },
   {
-    "team_id": "26",
+    "id": "26",
     "name": "Harbin Institute of Technology",
     "organization": "",
     "group": [
@@ -655,7 +655,7 @@
     "icpc_id": "991611"
   },
   {
-    "team_id": "94",
+    "id": "94",
     "name": "Tsinghua University",
     "organization": "",
     "group": [
@@ -664,7 +664,7 @@
     "icpc_id": "991612"
   },
   {
-    "team_id": "120",
+    "id": "120",
     "name": "University of Electronic Science and Technology of China",
     "organization": "",
     "group": [
@@ -673,7 +673,7 @@
     "icpc_id": "991613"
   },
   {
-    "team_id": "68",
+    "id": "68",
     "name": "Northeastern University (China)",
     "organization": "",
     "group": [
@@ -682,7 +682,7 @@
     "icpc_id": "991614"
   },
   {
-    "team_id": "128",
+    "id": "128",
     "name": "University of Science and Technology of China",
     "organization": "",
     "group": [
@@ -691,7 +691,7 @@
     "icpc_id": "991615"
   },
   {
-    "team_id": "69",
+    "id": "69",
     "name": "Northwestern Polytechnical University",
     "organization": "",
     "group": [
@@ -700,7 +700,7 @@
     "icpc_id": "991616"
   },
   {
-    "team_id": "29",
+    "id": "29",
     "name": "Hunan University",
     "organization": "",
     "group": [
@@ -709,7 +709,7 @@
     "icpc_id": "991617"
   },
   {
-    "team_id": "15",
+    "id": "15",
     "name": "The Chinese University of Hong Kong, Shenzhen",
     "organization": "",
     "group": [
@@ -718,7 +718,7 @@
     "icpc_id": "991618"
   },
   {
-    "team_id": "142",
+    "id": "142",
     "name": "Zhejiang University",
     "organization": "",
     "group": [
@@ -727,7 +727,7 @@
     "icpc_id": "991619"
   },
   {
-    "team_id": "7",
+    "id": "7",
     "name": "Beijing Jiaotong University",
     "organization": "",
     "group": [
@@ -736,7 +736,7 @@
     "icpc_id": "991620"
   },
   {
-    "team_id": "65",
+    "id": "65",
     "name": "National University of Defense Technology",
     "organization": "",
     "group": [
@@ -745,7 +745,7 @@
     "icpc_id": "991621"
   },
   {
-    "team_id": "72",
+    "id": "72",
     "name": "Peking University",
     "organization": "",
     "group": [
@@ -754,7 +754,7 @@
     "icpc_id": "991622"
   },
   {
-    "team_id": "81",
+    "id": "81",
     "name": "Shanghai Jiao Tong University",
     "organization": "",
     "group": [
@@ -763,7 +763,7 @@
     "icpc_id": "991623"
   },
   {
-    "team_id": "60",
+    "id": "60",
     "name": "Nanjing University",
     "organization": "",
     "group": [
@@ -772,7 +772,7 @@
     "icpc_id": "991624"
   },
   {
-    "team_id": "61",
+    "id": "61",
     "name": "Nanjing University of Posts and Telecommunications",
     "organization": "",
     "group": [
@@ -781,7 +781,7 @@
     "icpc_id": "991625"
   },
   {
-    "team_id": "140",
+    "id": "140",
     "name": "Wuhan University of Technology",
     "organization": "",
     "group": [
@@ -789,7 +789,7 @@
     ]
   },
   {
-    "team_id": "14",
+    "id": "14",
     "name": "The Chinese University of Hong Kong",
     "organization": "",
     "group": [
@@ -798,7 +798,7 @@
     "icpc_id": "991627"
   },
   {
-    "team_id": "36",
+    "id": "36",
     "name": "Indian Institute of Technology - Kharagpur",
     "organization": "",
     "group": [
@@ -807,7 +807,7 @@
     "icpc_id": "991628"
   },
   {
-    "team_id": "37",
+    "id": "37",
     "name": "Indian Institute of Technology - Madras",
     "organization": "",
     "group": [
@@ -816,7 +816,7 @@
     "icpc_id": "991629"
   },
   {
-    "team_id": "119",
+    "id": "119",
     "name": "University of Dhaka",
     "organization": "",
     "group": [
@@ -824,7 +824,7 @@
     ]
   },
   {
-    "team_id": "35",
+    "id": "35",
     "name": "Indian Institute of Technology - Kanpur",
     "organization": "",
     "group": [
@@ -833,7 +833,7 @@
     "icpc_id": "991631"
   },
   {
-    "team_id": "24",
+    "id": "24",
     "name": "Ghulam Ishaq Khan Institute of Engineering Sciences and Technology",
     "organization": "",
     "group": [
@@ -842,7 +842,7 @@
     "icpc_id": "991632"
   },
   {
-    "team_id": "33",
+    "id": "33",
     "name": "Indian Institute of Technology - Delhi",
     "organization": "",
     "group": [
@@ -850,7 +850,7 @@
     ]
   },
   {
-    "team_id": "34",
+    "id": "34",
     "name": "Indian Institute of Technology - Guwahati",
     "organization": "",
     "group": [
@@ -859,7 +859,7 @@
     "icpc_id": "991634"
   },
   {
-    "team_id": "80",
+    "id": "80",
     "name": "Shahjalal University of Science and Technology",
     "organization": "",
     "group": [
@@ -868,7 +868,7 @@
     "icpc_id": "991635"
   },
   {
-    "team_id": "31",
+    "id": "31",
     "name": "IIT Bhubaneswar",
     "organization": "",
     "group": [
@@ -877,7 +877,7 @@
     "icpc_id": "991636"
   },
   {
-    "team_id": "39",
+    "id": "39",
     "name": "Indian Institute of Technology - Roorkee",
     "organization": "",
     "group": [
@@ -886,7 +886,7 @@
     "icpc_id": "991637"
   },
   {
-    "team_id": "10",
+    "id": "10",
     "name": "Birla Institute of Technology and Science, Pilani Campus",
     "organization": "",
     "group": [
@@ -895,7 +895,7 @@
     "icpc_id": "991638"
   },
   {
-    "team_id": "32",
+    "id": "32",
     "name": "Indian Institute of Technology - Bombay",
     "organization": "",
     "group": [
@@ -904,7 +904,7 @@
     "icpc_id": "991639"
   },
   {
-    "team_id": "38",
+    "id": "38",
     "name": "Indian Institute of Technology - Patna",
     "organization": "",
     "group": [
@@ -913,7 +913,7 @@
     "icpc_id": "991640"
   },
   {
-    "team_id": "40",
+    "id": "40",
     "name": "Indian Institute of Technology - Varanasi",
     "organization": "",
     "group": [
@@ -922,7 +922,7 @@
     "icpc_id": "991641"
   },
   {
-    "team_id": "53",
+    "id": "53",
     "name": "Khulna University of Engineering & Technology",
     "organization": "",
     "group": [
@@ -931,7 +931,7 @@
     "icpc_id": "991642"
   },
   {
-    "team_id": "79",
+    "id": "79",
     "name": "Seoul National University",
     "organization": "",
     "group": [
@@ -940,7 +940,7 @@
     "icpc_id": "991643"
   },
   {
-    "team_id": "66",
+    "id": "66",
     "name": "National University of Singapore",
     "organization": "",
     "group": [
@@ -949,7 +949,7 @@
     "icpc_id": "991644"
   },
   {
-    "team_id": "132",
+    "id": "132",
     "name": "The University of Tokyo",
     "organization": "",
     "group": [
@@ -958,7 +958,7 @@
     "icpc_id": "991645"
   },
   {
-    "team_id": "64",
+    "id": "64",
     "name": "National Taiwan University",
     "organization": "",
     "group": [
@@ -967,7 +967,7 @@
     "icpc_id": "991646"
   },
   {
-    "team_id": "55",
+    "id": "55",
     "name": "Kyoto University",
     "organization": "",
     "group": [
@@ -976,7 +976,7 @@
     "icpc_id": "991647"
   },
   {
-    "team_id": "84",
+    "id": "84",
     "name": "Soongsil University",
     "organization": "",
     "group": [
@@ -985,7 +985,7 @@
     "icpc_id": "991648"
   },
   {
-    "team_id": "93",
+    "id": "93",
     "name": "Tokyo Institute of Technology",
     "organization": "",
     "group": [
@@ -994,7 +994,7 @@
     "icpc_id": "991649"
   },
   {
-    "team_id": "121",
+    "id": "121",
     "name": "University of Engineering and Technology - VNU",
     "organization": "",
     "group": [
@@ -1003,7 +1003,7 @@
     "icpc_id": "991650"
   },
   {
-    "team_id": "111",
+    "id": "111",
     "name": "Universitas Indonesia",
     "organization": "",
     "group": [
@@ -1012,7 +1012,7 @@
     "icpc_id": "991651"
   },
   {
-    "team_id": "129",
+    "id": "129",
     "name": "University of Science, VNU-HCM",
     "organization": "",
     "group": [
@@ -1021,7 +1021,7 @@
     "icpc_id": "991652"
   },
   {
-    "team_id": "73",
+    "id": "73",
     "name": "Pohang University of Science and Technology",
     "organization": "",
     "group": [
@@ -1030,7 +1030,7 @@
     "icpc_id": "991653"
   },
   {
-    "team_id": "62",
+    "id": "62",
     "name": "Nanyang Technological University",
     "organization": "",
     "group": [
@@ -1039,7 +1039,7 @@
     "icpc_id": "991654"
   },
   {
-    "team_id": "25",
+    "id": "25",
     "name": "Hanoi University of Science and Technology",
     "organization": "",
     "group": [
@@ -1048,7 +1048,7 @@
     "icpc_id": "991655"
   },
   {
-    "team_id": "71",
+    "id": "71",
     "name": "Osaka University",
     "organization": "",
     "group": [
@@ -1057,7 +1057,7 @@
     "icpc_id": "991656"
   },
   {
-    "team_id": "95",
+    "id": "95",
     "name": "Ulsan National Institute of Science and Technology",
     "organization": "",
     "group": [
@@ -1066,7 +1066,7 @@
     "icpc_id": "991657"
   },
   {
-    "team_id": "139",
+    "id": "139",
     "name": "UNSW Sydney",
     "organization": "",
     "group": [
@@ -1075,7 +1075,7 @@
     "icpc_id": "991658"
   },
   {
-    "team_id": "6",
+    "id": "6",
     "name": "The Australian National University",
     "organization": "",
     "group": [
@@ -1084,7 +1084,7 @@
     "icpc_id": "991659"
   },
   {
-    "team_id": "2",
+    "id": "2",
     "name": "Applied Science Private University",
     "organization": "",
     "group": [
@@ -1093,7 +1093,7 @@
     "icpc_id": "991660"
   },
   {
-    "team_id": "23",
+    "id": "23",
     "name": "German University in Cairo",
     "organization": "",
     "group": [
@@ -1102,7 +1102,7 @@
     "icpc_id": "991661"
   },
   {
-    "team_id": "12",
+    "id": "12",
     "name": "Cairo University - Faculty of Computers and Artificial Intelligence",
     "organization": "",
     "group": [
@@ -1111,7 +1111,7 @@
     "icpc_id": "991662"
   },
   {
-    "team_id": "1",
+    "id": "1",
     "name": "Ain Shams University - Faculty of Computer and Information Sciences",
     "organization": "",
     "group": [
@@ -1120,7 +1120,7 @@
     "icpc_id": "991663"
   },
   {
-    "team_id": "28",
+    "id": "28",
     "name": "Higher Institute for Applied Sciences and Technology",
     "organization": "",
     "group": [
@@ -1129,7 +1129,7 @@
     "icpc_id": "991664"
   },
   {
-    "team_id": "90",
+    "id": "90",
     "name": "Syrian Virtual University",
     "organization": "",
     "group": [
@@ -1138,7 +1138,7 @@
     "icpc_id": "991665"
   },
   {
-    "team_id": "3",
+    "id": "3",
     "name": "Arab Academy for Science, Technology and Maritime Transport - Cairo",
     "organization": "",
     "group": [
@@ -1147,7 +1147,7 @@
     "icpc_id": "991666"
   },
   {
-    "team_id": "4",
+    "id": "4",
     "name": "Assiut University",
     "organization": "",
     "group": [
@@ -1156,7 +1156,7 @@
     "icpc_id": "991667"
   },
   {
-    "team_id": "41",
+    "id": "41",
     "name": "Institut Superieur d'Informatique",
     "organization": "",
     "group": [
@@ -1165,7 +1165,7 @@
     "icpc_id": "991668"
   },
   {
-    "team_id": "18",
+    "id": "18",
     "name": "Damascus University",
     "organization": "",
     "group": [
@@ -1174,7 +1174,7 @@
     "icpc_id": "991669"
   },
   {
-    "team_id": "92",
+    "id": "92",
     "name": "Tishreen University",
     "organization": "",
     "group": [
@@ -1183,7 +1183,7 @@
     "icpc_id": "991670"
   },
   {
-    "team_id": "13",
+    "id": "13",
     "name": "Carnegie Mellon University in Qatar",
     "organization": "",
     "group": [
@@ -1192,7 +1192,7 @@
     "icpc_id": "991671"
   },
   {
-    "team_id": "130",
+    "id": "130",
     "name": "University of Tehran",
     "organization": "",
     "group": [
@@ -1201,7 +1201,7 @@
     "icpc_id": "992034"
   },
   {
-    "team_id": "49",
+    "id": "49",
     "name": "KAIST",
     "organization": "",
     "group": [
@@ -1210,7 +1210,7 @@
     "icpc_id": "992343"
   },
   {
-    "team_id": "11",
+    "id": "11",
     "name": "Birzeit University",
     "organization": "",
     "group": [
@@ -1219,7 +1219,7 @@
     "icpc_id": "992345"
   },
   {
-    "team_id": "89",
+    "id": "89",
     "name": "Swarthmore College",
     "organization": "",
     "group": [
@@ -1228,7 +1228,7 @@
     "icpc_id": "992347"
   },
   {
-    "team_id": "48",
+    "id": "48",
     "name": "Kabul University",
     "organization": "",
     "group": [
@@ -1237,7 +1237,7 @@
     "icpc_id": "992355"
   },
   {
-    "team_id": "75",
+    "id": "75",
     "name": "Princess Sumaya University for Technology",
     "organization": "",
     "group": [
@@ -1246,7 +1246,7 @@
     "icpc_id": "992587"
   },
   {
-    "team_id": "82",
+    "id": "82",
     "name": "Sharif University of Technology",
     "organization": "",
     "group": [
@@ -1255,7 +1255,7 @@
     "icpc_id": "992658"
   },
   {
-    "team_id": "123",
+    "id": "123",
     "name": "The University of Jordan",
     "organization": "",
     "group": [

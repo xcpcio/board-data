@@ -1,6 +1,6 @@
 [
   {
-    "team_id": "team:132",
+    "id": "team:132",
     "unofficial": 1,
     "organization": "南京大学",
     "badge": {
@@ -9,7 +9,7 @@
     "name": "Legilimens天下第一!"
   },
   {
-    "team_id": "team:108",
+    "id": "team:108",
     "official": 1,
     "organization": "东南大学",
     "badge": {
@@ -18,7 +18,7 @@
     "name": "艾斯易悠-都行"
   },
   {
-    "team_id": "team:6",
+    "id": "team:6",
     "unofficial": 1,
     "organization": "浙江工业大学",
     "badge": {
@@ -27,7 +27,7 @@
     "name": "眼大鸟"
   },
   {
-    "team_id": "team:133",
+    "id": "team:133",
     "unofficial": 1,
     "organization": "南京大学",
     "badge": {
@@ -36,7 +36,7 @@
     "name": "StayReal"
   },
   {
-    "team_id": "team:96",
+    "id": "team:96",
     "official": 1,
     "organization": "南京大学",
     "badge": {
@@ -45,7 +45,7 @@
     "name": "Calabash!"
   },
   {
-    "team_id": "team:13",
+    "id": "team:13",
     "official": 1,
     "organization": "中国矿业大学",
     "badge": {
@@ -54,7 +54,7 @@
     "name": "黄金矿工"
   },
   {
-    "team_id": "team:57",
+    "id": "team:57",
     "official": 1,
     "organization": "南京航空航天大学",
     "badge": {
@@ -63,7 +63,7 @@
     "name": "我们是没有感情的ICPC杀手"
   },
   {
-    "team_id": "team:109",
+    "id": "team:109",
     "official": 1,
     "organization": "苏州大学",
     "badge": {
@@ -72,7 +72,7 @@
     "name": "wa的人的微博找到了"
   },
   {
-    "team_id": "team:111",
+    "id": "team:111",
     "official": 1,
     "organization": "南京邮电大学",
     "badge": {
@@ -81,7 +81,7 @@
     "name": "从零开始"
   },
   {
-    "team_id": "team:124",
+    "id": "team:124",
     "official": 1,
     "organization": "南京大学",
     "badge": {
@@ -90,7 +90,7 @@
     "name": "鸽了比赛去考试"
   },
   {
-    "team_id": "team:134",
+    "id": "team:134",
     "official": 1,
     "organization": "南京理工大学",
     "badge": {
@@ -99,7 +99,7 @@
     "name": "跃迁引擎"
   },
   {
-    "team_id": "team:141",
+    "id": "team:141",
     "official": 1,
     "organization": "南京理工大学",
     "badge": {
@@ -108,7 +108,7 @@
     "name": "这题不过吃键盘"
   },
   {
-    "team_id": "team:98",
+    "id": "team:98",
     "official": 1,
     "organization": "南京大学",
     "badge": {
@@ -117,7 +117,7 @@
     "name": "啦啦啦"
   },
   {
-    "team_id": "team:55",
+    "id": "team:55",
     "official": 1,
     "organization": "南京航空航天大学",
     "badge": {
@@ -126,7 +126,7 @@
     "name": "起风了"
   },
   {
-    "team_id": "team:125",
+    "id": "team:125",
     "official": 1,
     "organization": "南京大学",
     "badge": {
@@ -135,7 +135,7 @@
     "name": "我是火车王"
   },
   {
-    "team_id": "team:47",
+    "id": "team:47",
     "official": 1,
     "organization": "河海大学",
     "badge": {
@@ -144,7 +144,7 @@
     "name": "我永远喜欢由比滨结衣"
   },
   {
-    "team_id": "team:106",
+    "id": "team:106",
     "official": 1,
     "organization": "东南大学",
     "badge": {
@@ -153,7 +153,7 @@
     "name": "喜欢唱，跳，rap，写代码"
   },
   {
-    "team_id": "team:152",
+    "id": "team:152",
     "unofficial": 1,
     "organization": "南京邮电大学",
     "badge": {
@@ -162,7 +162,7 @@
     "name": "拿铁侠"
   },
   {
-    "team_id": "team:28",
+    "id": "team:28",
     "official": 1,
     "organization": "南京林业大学",
     "badge": {
@@ -171,7 +171,7 @@
     "name": "求工作+934591874"
   },
   {
-    "team_id": "team:103",
+    "id": "team:103",
     "official": 1,
     "organization": "苏州大学",
     "badge": {
@@ -180,7 +180,7 @@
     "name": "键盘冒奶"
   },
   {
-    "team_id": "team:58",
+    "id": "team:58",
     "official": 1,
     "organization": "南京航空航天大学",
     "badge": {
@@ -189,7 +189,7 @@
     "name": "网络连接中断"
   },
   {
-    "team_id": "team:51",
+    "id": "team:51",
     "official": 1,
     "organization": "南通大学",
     "badge": {
@@ -198,7 +198,7 @@
     "name": "我觉得我写的每一行代码都是诗"
   },
   {
-    "team_id": "team:87",
+    "id": "team:87",
     "official": 1,
     "organization": "南京邮电大学",
     "badge": {
@@ -207,7 +207,7 @@
     "name": "拯救世界"
   },
   {
-    "team_id": "team:34",
+    "id": "team:34",
     "official": 1,
     "organization": "南京信息工程大学",
     "badge": {
@@ -216,7 +216,7 @@
     "name": "时光蒸汽喵"
   },
   {
-    "team_id": "team:21",
+    "id": "team:21",
     "official": 1,
     "organization": "南京师范大学",
     "badge": {
@@ -225,7 +225,7 @@
     "name": "队长是猜拳猜出来的"
   },
   {
-    "team_id": "team:48",
+    "id": "team:48",
     "official": 1,
     "organization": "河海大学",
     "badge": {
@@ -234,7 +234,7 @@
     "name": "想要AC"
   },
   {
-    "team_id": "team:131",
+    "id": "team:131",
     "official": 1,
     "organization": "南京大学",
     "badge": {
@@ -243,7 +243,7 @@
     "name": "烈士暮年"
   },
   {
-    "team_id": "team:46",
+    "id": "team:46",
     "official": 1,
     "organization": "河海大学",
     "badge": {
@@ -252,7 +252,7 @@
     "name": "几丁质"
   },
   {
-    "team_id": "team:66",
+    "id": "team:66",
     "official": 1,
     "organization": "常州大学",
     "badge": {
@@ -261,7 +261,7 @@
     "name": "叶落满庭"
   },
   {
-    "team_id": "team:88",
+    "id": "team:88",
     "official": 1,
     "organization": "南京中医药大学",
     "badge": {
@@ -270,7 +270,7 @@
     "name": "葡萄树上黄鹂鸟"
   },
   {
-    "team_id": "team:105",
+    "id": "team:105",
     "official": 1,
     "organization": "东南大学",
     "badge": {
@@ -279,7 +279,7 @@
     "name": "进击的巨噬细胞"
   },
   {
-    "team_id": "team:107",
+    "id": "team:107",
     "official": 1,
     "organization": "东南大学",
     "badge": {
@@ -288,7 +288,7 @@
     "name": "调试中..."
   },
   {
-    "team_id": "team:110",
+    "id": "team:110",
     "official": 1,
     "organization": "南京理工大学",
     "badge": {
@@ -297,7 +297,7 @@
     "name": "这碗真大"
   },
   {
-    "team_id": "team:25",
+    "id": "team:25",
     "official": 1,
     "organization": "南京林业大学",
     "badge": {
@@ -306,7 +306,7 @@
     "name": "斐波那契的兔子"
   },
   {
-    "team_id": "team:95",
+    "id": "team:95",
     "official": 1,
     "organization": "南京邮电大学",
     "badge": {
@@ -315,7 +315,7 @@
     "name": "暴力就完事了"
   },
   {
-    "team_id": "team:104",
+    "id": "team:104",
     "official": 1,
     "organization": "东南大学",
     "badge": {
@@ -324,7 +324,7 @@
     "name": "改革春风吹满地"
   },
   {
-    "team_id": "team:114",
+    "id": "team:114",
     "unofficial": 1,
     "organization": "南京邮电大学",
     "badge": {
@@ -333,7 +333,7 @@
     "name": "珂教兴国"
   },
   {
-    "team_id": "team:101",
+    "id": "team:101",
     "official": 1,
     "organization": "南京理工大学",
     "badge": {
@@ -342,7 +342,7 @@
     "name": "三个麻瓜"
   },
   {
-    "team_id": "team:15",
+    "id": "team:15",
     "official": 1,
     "organization": "中国矿业大学",
     "badge": {
@@ -351,7 +351,7 @@
     "name": "自古英雄秃少年"
   },
   {
-    "team_id": "team:117",
+    "id": "team:117",
     "official": 1,
     "organization": "常州大学",
     "badge": {
@@ -360,7 +360,7 @@
     "name": "教练去哪儿"
   },
   {
-    "team_id": "team:91",
+    "id": "team:91",
     "official": 1,
     "organization": "江苏科技大学(张家港)",
     "badge": {
@@ -369,7 +369,7 @@
     "name": "胜利"
   },
   {
-    "team_id": "team:3",
+    "id": "team:3",
     "official": 1,
     "organization": "江南大学",
     "badge": {
@@ -378,7 +378,7 @@
     "name": "只会断幺九不会取名"
   },
   {
-    "team_id": "team:94",
+    "id": "team:94",
     "official": 1,
     "organization": "南京邮电大学",
     "badge": {
@@ -387,7 +387,7 @@
     "name": "柠檬超人"
   },
   {
-    "team_id": "team:123",
+    "id": "team:123",
     "official": 1,
     "organization": "苏州大学",
     "badge": {
@@ -396,7 +396,7 @@
     "name": "塑料牌子真好看"
   },
   {
-    "team_id": "team:89",
+    "id": "team:89",
     "official": 1,
     "organization": "南京航空航天大学",
     "badge": {
@@ -405,7 +405,7 @@
     "name": "教练我想穿裙子"
   },
   {
-    "team_id": "team:38",
+    "id": "team:38",
     "official": 1,
     "organization": "南京邮电大学通达学院",
     "badge": {
@@ -414,7 +414,7 @@
     "name": "星色男孩坠落"
   },
   {
-    "team_id": "team:130",
+    "id": "team:130",
     "official": 1,
     "organization": "苏州大学",
     "badge": {
@@ -423,7 +423,7 @@
     "name": "听取wa声一片"
   },
   {
-    "team_id": "team:146",
+    "id": "team:146",
     "official": 1,
     "organization": "南京晓庄学院",
     "badge": {
@@ -432,7 +432,7 @@
     "name": "白给"
   },
   {
-    "team_id": "team:115",
+    "id": "team:115",
     "unofficial": 1,
     "organization": "南京邮电大学",
     "badge": {
@@ -441,7 +441,7 @@
     "name": "这可太难了"
   },
   {
-    "team_id": "team:16",
+    "id": "team:16",
     "official": 1,
     "organization": "中国矿业大学",
     "badge": {
@@ -450,7 +450,7 @@
     "name": "我们没有品如的衣服"
   },
   {
-    "team_id": "team:70",
+    "id": "team:70",
     "official": 1,
     "organization": "南京工业大学",
     "badge": {
@@ -459,7 +459,7 @@
     "name": "复联四真好看"
   },
   {
-    "team_id": "team:118",
+    "id": "team:118",
     "official": 1,
     "organization": "南京理工大学",
     "badge": {
@@ -468,7 +468,7 @@
     "name": "码到成功"
   },
   {
-    "team_id": "team:63",
+    "id": "team:63",
     "official": 1,
     "organization": "金陵科技学院",
     "badge": {
@@ -477,7 +477,7 @@
     "name": "祥瑞御免"
   },
   {
-    "team_id": "team:113",
+    "id": "team:113",
     "unofficial": 1,
     "organization": "南京邮电大学",
     "badge": {
@@ -486,7 +486,7 @@
     "name": "断幺九，1000点!"
   },
   {
-    "team_id": "team:8",
+    "id": "team:8",
     "official": 1,
     "organization": "江南大学",
     "badge": {
@@ -495,7 +495,7 @@
     "name": "ak就女装队"
   },
   {
-    "team_id": "team:127",
+    "id": "team:127",
     "official": 1,
     "organization": "中国矿业大学徐海学院",
     "badge": {
@@ -504,7 +504,7 @@
     "name": "猛男"
   },
   {
-    "team_id": "team:65",
+    "id": "team:65",
     "official": 1,
     "organization": "常州大学",
     "badge": {
@@ -513,7 +513,7 @@
     "name": "不打铁就行了"
   },
   {
-    "team_id": "team:9",
+    "id": "team:9",
     "official": 1,
     "organization": "江南大学",
     "badge": {
@@ -522,7 +522,7 @@
     "name": "the wind rises"
   },
   {
-    "team_id": "team:4",
+    "id": "team:4",
     "official": 1,
     "organization": "江南大学",
     "badge": {
@@ -531,7 +531,7 @@
     "name": "起名杀我"
   },
   {
-    "team_id": "team:17",
+    "id": "team:17",
     "official": 1,
     "organization": "中国矿业大学",
     "badge": {
@@ -540,7 +540,7 @@
     "name": "码农五月哭"
   },
   {
-    "team_id": "team:14",
+    "id": "team:14",
     "official": 1,
     "organization": "中国矿业大学",
     "badge": {
@@ -549,7 +549,7 @@
     "name": "二营长的意大利炮"
   },
   {
-    "team_id": "team:73",
+    "id": "team:73",
     "official": 1,
     "organization": "徐州工程学院",
     "badge": {
@@ -558,7 +558,7 @@
     "name": "面具人"
   },
   {
-    "team_id": "team:67",
+    "id": "team:67",
     "official": 1,
     "organization": "常州大学",
     "badge": {
@@ -567,7 +567,7 @@
     "name": "感觉人生已经达到了高潮"
   },
   {
-    "team_id": "team:10",
+    "id": "team:10",
     "unofficial": 1,
     "organization": "浙江中医药大学",
     "badge": {
@@ -576,7 +576,7 @@
     "name": "ZCMU-为什么不去问问神奇的海螺呢"
   },
   {
-    "team_id": "team:100",
+    "id": "team:100",
     "official": 1,
     "organization": "南京理工大学",
     "badge": {
@@ -585,7 +585,7 @@
     "name": "三根麻花"
   },
   {
-    "team_id": "team:78",
+    "id": "team:78",
     "unofficial": 1,
     "organization": "南京信息工程大学",
     "badge": {
@@ -594,7 +594,7 @@
     "name": "谈笑风生"
   },
   {
-    "team_id": "team:144",
+    "id": "team:144",
     "official": 1,
     "organization": "南京晓庄学院",
     "badge": {
@@ -603,7 +603,7 @@
     "name": "全体起立"
   },
   {
-    "team_id": "team:50",
+    "id": "team:50",
     "official": 1,
     "organization": "河海大学",
     "badge": {
@@ -612,7 +612,7 @@
     "name": "WA自动机fail树上乱序维护B树"
   },
   {
-    "team_id": "team:33",
+    "id": "team:33",
     "official": 1,
     "organization": "南京信息工程大学",
     "badge": {
@@ -621,7 +621,7 @@
     "name": "咕咕咕"
   },
   {
-    "team_id": "team:18",
+    "id": "team:18",
     "official": 1,
     "organization": "中国矿业大学",
     "badge": {
@@ -630,7 +630,7 @@
     "name": "我都可"
   },
   {
-    "team_id": "team:29",
+    "id": "team:29",
     "official": 1,
     "organization": "南京林业大学",
     "badge": {
@@ -639,7 +639,7 @@
     "name": "杜甫吴道子颜真卿"
   },
   {
-    "team_id": "team:35",
+    "id": "team:35",
     "official": 1,
     "organization": "南京信息工程大学",
     "badge": {
@@ -648,7 +648,7 @@
     "name": "魔术眼镜盒"
   },
   {
-    "team_id": "team:99",
+    "id": "team:99",
     "official": 1,
     "organization": "苏州大学",
     "badge": {
@@ -657,7 +657,7 @@
     "name": "咸鱼联萌"
   },
   {
-    "team_id": "team:97",
+    "id": "team:97",
     "official": 1,
     "organization": "南京大学",
     "badge": {
@@ -666,7 +666,7 @@
     "name": "听说名字长长的软壳才能涨的筛凝艾慕"
   },
   {
-    "team_id": "team:116",
+    "id": "team:116",
     "unofficial": 1,
     "organization": "南京邮电大学",
     "badge": {
@@ -675,7 +675,7 @@
     "name": "你丑你先睡，我美我学习"
   },
   {
-    "team_id": "team:44",
+    "id": "team:44",
     "official": 1,
     "organization": "常熟理工学院",
     "badge": {
@@ -684,7 +684,7 @@
     "name": "众生平等"
   },
   {
-    "team_id": "team:7",
+    "id": "team:7",
     "official": 1,
     "organization": "江南大学",
     "badge": {
@@ -693,7 +693,7 @@
     "name": "鎏金哇开呀库裂"
   },
   {
-    "team_id": "team:52",
+    "id": "team:52",
     "official": 1,
     "organization": "南通大学",
     "badge": {
@@ -702,7 +702,7 @@
     "name": "你写题像cxk"
   },
   {
-    "team_id": "team:129",
+    "id": "team:129",
     "official": 1,
     "organization": "苏州大学",
     "badge": {
@@ -711,7 +711,7 @@
     "name": "我拒绝"
   },
   {
-    "team_id": "team:149",
+    "id": "team:149",
     "official": 1,
     "organization": "南京晓庄学院",
     "badge": {
@@ -720,7 +720,7 @@
     "name": "你代码码的像cxk"
   },
   {
-    "team_id": "team:36",
+    "id": "team:36",
     "official": 1,
     "organization": "南京信息工程大学",
     "badge": {
@@ -729,7 +729,7 @@
     "name": "守护全宇宙最可爱的晗晗"
   },
   {
-    "team_id": "team:92",
+    "id": "team:92",
     "unofficial": 1,
     "organization": "河海大学",
     "badge": {
@@ -738,7 +738,7 @@
     "name": "河海大学附属幼儿园队"
   },
   {
-    "team_id": "team:138",
+    "id": "team:138",
     "official": 1,
     "organization": "江苏大学",
     "badge": {
@@ -747,7 +747,7 @@
     "name": "五棵松"
   },
   {
-    "team_id": "team:37",
+    "id": "team:37",
     "official": 1,
     "organization": "南京信息工程大学",
     "badge": {
@@ -756,7 +756,7 @@
     "name": "后勤部长队"
   },
   {
-    "team_id": "team:31",
+    "id": "team:31",
     "official": 1,
     "organization": "常熟理工学院",
     "badge": {
@@ -765,7 +765,7 @@
     "name": "炸鸡柳"
   },
   {
-    "team_id": "team:135",
+    "id": "team:135",
     "official": 1,
     "organization": "河海大学常州校区",
     "badge": {
@@ -774,7 +774,7 @@
     "name": "双黄蛋胡了"
   },
   {
-    "team_id": "team:49",
+    "id": "team:49",
     "official": 1,
     "organization": "河海大学",
     "badge": {
@@ -783,7 +783,7 @@
     "name": "我今天也想好好加油"
   },
   {
-    "team_id": "team:137",
+    "id": "team:137",
     "official": 1,
     "organization": "河海大学常州校区",
     "badge": {
@@ -792,7 +792,7 @@
     "name": "酯化反应副产物"
   },
   {
-    "team_id": "team:32",
+    "id": "team:32",
     "official": 1,
     "organization": "南京信息工程大学",
     "badge": {
@@ -801,7 +801,7 @@
     "name": "我不反队"
   },
   {
-    "team_id": "team:40",
+    "id": "team:40",
     "official": 1,
     "organization": "南京邮电大学通达学院",
     "badge": {
@@ -810,7 +810,7 @@
     "name": "地狱求生"
   },
   {
-    "team_id": "team:59",
+    "id": "team:59",
     "official": 1,
     "organization": "金陵科技学院",
     "badge": {
@@ -819,7 +819,7 @@
     "name": "雪风会保护大家的"
   },
   {
-    "team_id": "team:56",
+    "id": "team:56",
     "official": 1,
     "organization": "南京航空航天大学",
     "badge": {
@@ -828,7 +828,7 @@
     "name": "咕^6"
   },
   {
-    "team_id": "team:12",
+    "id": "team:12",
     "official": 1,
     "organization": "江苏科技大学",
     "badge": {
@@ -837,7 +837,7 @@
     "name": "会长请客吃饭"
   },
   {
-    "team_id": "team:24",
+    "id": "team:24",
     "official": 1,
     "organization": "南京师范大学",
     "badge": {
@@ -846,7 +846,7 @@
     "name": "DFY"
   },
   {
-    "team_id": "team:69",
+    "id": "team:69",
     "official": 1,
     "organization": "南京工业大学",
     "badge": {
@@ -855,7 +855,7 @@
     "name": "南工喷壶"
   },
   {
-    "team_id": "team:84",
+    "id": "team:84",
     "unofficial": 1,
     "organization": "南京信息工程大学",
     "badge": {
@@ -864,7 +864,7 @@
     "name": "星之守护者"
   },
   {
-    "team_id": "team:2",
+    "id": "team:2",
     "official": 1,
     "organization": "江南大学",
     "badge": {
@@ -873,7 +873,7 @@
     "name": "三只咸鱼"
   },
   {
-    "team_id": "team:62",
+    "id": "team:62",
     "official": 1,
     "organization": "金陵科技学院",
     "badge": {
@@ -882,7 +882,7 @@
     "name": "老人无海"
   },
   {
-    "team_id": "team:19",
+    "id": "team:19",
     "official": 1,
     "organization": "南京师范大学",
     "badge": {
@@ -891,7 +891,7 @@
     "name": "复联4为什么这么贵"
   },
   {
-    "team_id": "team:39",
+    "id": "team:39",
     "official": 1,
     "organization": "南京邮电大学通达学院",
     "badge": {
@@ -900,7 +900,7 @@
     "name": "WA掘机"
   },
   {
-    "team_id": "team:23",
+    "id": "team:23",
     "official": 1,
     "organization": "南京师范大学",
     "badge": {
@@ -909,7 +909,7 @@
     "name": "WA自动机"
   },
   {
-    "team_id": "team:128",
+    "id": "team:128",
     "official": 1,
     "organization": "中国矿业大学徐海学院",
     "badge": {
@@ -918,7 +918,7 @@
     "name": "硬汉"
   },
   {
-    "team_id": "team:93",
+    "id": "team:93",
     "official": 1,
     "organization": "南京邮电大学",
     "badge": {
@@ -927,7 +927,7 @@
     "name": "美少女壮士"
   },
   {
-    "team_id": "team:147",
+    "id": "team:147",
     "official": 1,
     "organization": "南京晓庄学院",
     "badge": {
@@ -936,7 +936,7 @@
     "name": "树上的鸟儿成三队"
   },
   {
-    "team_id": "team:142",
+    "id": "team:142",
     "official": 1,
     "organization": "南京工业大学",
     "badge": {
@@ -945,7 +945,7 @@
     "name": "工大划水队"
   },
   {
-    "team_id": "team:77",
+    "id": "team:77",
     "official": 1,
     "organization": "江苏师范大学",
     "badge": {
@@ -954,7 +954,7 @@
     "name": "给我们整个气球"
   },
   {
-    "team_id": "team:112",
+    "id": "team:112",
     "official": 1,
     "organization": "南京邮电大学",
     "badge": {
@@ -963,7 +963,7 @@
     "name": "沉迷打铁不能自拔"
   },
   {
-    "team_id": "team:74",
+    "id": "team:74",
     "official": 1,
     "organization": "徐州工程学院",
     "badge": {
@@ -972,7 +972,7 @@
     "name": "气球全往这边插"
   },
   {
-    "team_id": "team:11",
+    "id": "team:11",
     "official": 1,
     "organization": "江苏科技大学",
     "badge": {
@@ -981,7 +981,7 @@
     "name": "还好没考后缀自动机"
   },
   {
-    "team_id": "team:121",
+    "id": "team:121",
     "unofficial": 1,
     "organization": "河海大学",
     "badge": {
@@ -990,7 +990,7 @@
     "name": "ACM菜鸡组"
   },
   {
-    "team_id": "team:22",
+    "id": "team:22",
     "official": 1,
     "organization": "南京师范大学",
     "badge": {
@@ -999,7 +999,7 @@
     "name": "专业水题20年"
   },
   {
-    "team_id": "team:53",
+    "id": "team:53",
     "official": 1,
     "organization": "南通大学",
     "badge": {
@@ -1008,7 +1008,7 @@
     "name": "秃头呱"
   },
   {
-    "team_id": "team:139",
+    "id": "team:139",
     "official": 1,
     "organization": "江苏大学",
     "badge": {
@@ -1017,7 +1017,7 @@
     "name": "三山"
   },
   {
-    "team_id": "team:85",
+    "id": "team:85",
     "official": 1,
     "organization": "南京信息职业技术学院",
     "badge": {
@@ -1026,7 +1026,7 @@
     "name": "菜鸟小分队"
   },
   {
-    "team_id": "team:76",
+    "id": "team:76",
     "official": 1,
     "organization": "徐州工程学院",
     "badge": {
@@ -1035,7 +1035,7 @@
     "name": "以神遇"
   },
   {
-    "team_id": "team:71",
+    "id": "team:71",
     "official": 1,
     "organization": "南京工业大学",
     "badge": {
@@ -1044,7 +1044,7 @@
     "name": "全对"
   },
   {
-    "team_id": "team:60",
+    "id": "team:60",
     "official": 1,
     "organization": "金陵科技学院",
     "badge": {
@@ -1053,7 +1053,7 @@
     "name": "咸鱼"
   },
   {
-    "team_id": "team:140",
+    "id": "team:140",
     "official": 1,
     "organization": "江苏大学",
     "badge": {
@@ -1062,7 +1062,7 @@
     "name": "三江岸"
   },
   {
-    "team_id": "team:81",
+    "id": "team:81",
     "official": 1,
     "organization": "中国人民解放军陆军工程大学",
     "badge": {
@@ -1071,7 +1071,7 @@
     "name": "强军"
   },
   {
-    "team_id": "team:26",
+    "id": "team:26",
     "official": 1,
     "organization": "三江学院",
     "badge": {
@@ -1080,7 +1080,7 @@
     "name": "打完这把就回老家结婚"
   },
   {
-    "team_id": "team:5",
+    "id": "team:5",
     "official": 1,
     "organization": "常熟理工学院",
     "badge": {
@@ -1089,7 +1089,7 @@
     "name": "做的都队"
   },
   {
-    "team_id": "team:30",
+    "id": "team:30",
     "official": 1,
     "organization": "三江学院",
     "badge": {
@@ -1098,7 +1098,7 @@
     "name": "超越"
   },
   {
-    "team_id": "team:75",
+    "id": "team:75",
     "official": 1,
     "organization": "河海大学",
     "badge": {
@@ -1107,7 +1107,7 @@
     "name": "欢天喜地三仙女"
   },
   {
-    "team_id": "team:90",
+    "id": "team:90",
     "official": 1,
     "organization": "江苏师范大学",
     "badge": {
@@ -1116,7 +1116,7 @@
     "name": "给我们AC钙奶"
   },
   {
-    "team_id": "team:64",
+    "id": "team:64",
     "official": 1,
     "organization": "扬州大学",
     "badge": {
@@ -1125,7 +1125,7 @@
     "name": "螺旋笔锋"
   },
   {
-    "team_id": "team:136",
+    "id": "team:136",
     "official": 1,
     "organization": "河海大学常州校区",
     "badge": {
@@ -1134,7 +1134,7 @@
     "name": "Wrong Answer只要哇一声"
   },
   {
-    "team_id": "team:1",
+    "id": "team:1",
     "official": 1,
     "organization": "南京工业大学",
     "badge": {
@@ -1143,7 +1143,7 @@
     "name": "怎么都队"
   },
   {
-    "team_id": "team:102",
+    "id": "team:102",
     "official": 1,
     "organization": "东南大学",
     "badge": {
@@ -1152,7 +1152,7 @@
     "name": "奶茶不加糖"
   },
   {
-    "team_id": "team:20",
+    "id": "team:20",
     "official": 1,
     "organization": "南京师范大学",
     "badge": {
@@ -1161,7 +1161,7 @@
     "name": "敏行队"
   },
   {
-    "team_id": "team:61",
+    "id": "team:61",
     "official": 1,
     "organization": "金陵科技学院",
     "badge": {
@@ -1170,7 +1170,7 @@
     "name": "隐藏着星星力量的钥匙"
   },
   {
-    "team_id": "team:27",
+    "id": "team:27",
     "official": 1,
     "organization": "三江学院",
     "badge": {
@@ -1179,7 +1179,7 @@
     "name": "三玖天下第一"
   },
   {
-    "team_id": "team:145",
+    "id": "team:145",
     "official": 1,
     "organization": "南京晓庄学院",
     "badge": {
@@ -1188,7 +1188,7 @@
     "name": "软柿子"
   },
   {
-    "team_id": "team:150",
+    "id": "team:150",
     "official": 1,
     "organization": "常州工学院",
     "badge": {
@@ -1197,7 +1197,7 @@
     "name": "czu_dream"
   },
   {
-    "team_id": "team:68",
+    "id": "team:68",
     "official": 1,
     "organization": "常州大学",
     "badge": {
@@ -1206,7 +1206,7 @@
     "name": "origin"
   },
   {
-    "team_id": "team:143",
+    "id": "team:143",
     "official": 1,
     "organization": "南京工业大学",
     "badge": {
@@ -1215,7 +1215,7 @@
     "name": "这也太imba了"
   },
   {
-    "team_id": "team:83",
+    "id": "team:83",
     "official": 1,
     "organization": "中国人民解放军陆军工程大学",
     "badge": {
@@ -1224,7 +1224,7 @@
     "name": "使命"
   },
   {
-    "team_id": "team:54",
+    "id": "team:54",
     "official": 1,
     "organization": "南京大学金陵学院",
     "badge": {
@@ -1233,7 +1233,7 @@
     "name": "琪露诺是最强的"
   },
   {
-    "team_id": "team:72",
+    "id": "team:72",
     "official": 1,
     "organization": "徐州工程学院",
     "badge": {
@@ -1242,7 +1242,7 @@
     "name": "爆0队"
   },
   {
-    "team_id": "team:86",
+    "id": "team:86",
     "official": 1,
     "organization": "南京信息职业技术学院",
     "badge": {
@@ -1251,7 +1251,7 @@
     "name": "出来吧 杰尼龟"
   },
   {
-    "team_id": "team:42",
+    "id": "team:42",
     "official": 1,
     "organization": "常熟理工学院",
     "badge": {
@@ -1260,7 +1260,7 @@
     "name": "编译五月哭"
   },
   {
-    "team_id": "team:43",
+    "id": "team:43",
     "official": 1,
     "organization": "三江学院",
     "badge": {
@@ -1269,7 +1269,7 @@
     "name": "hrz"
   },
   {
-    "team_id": "team:148",
+    "id": "team:148",
     "official": 1,
     "organization": "南京晓庄学院",
     "badge": {
@@ -1278,7 +1278,7 @@
     "name": "听取蛙声一片"
   },
   {
-    "team_id": "team:41",
+    "id": "team:41",
     "official": 1,
     "organization": "南京邮电大学通达学院",
     "badge": {
@@ -1287,7 +1287,7 @@
     "name": "金刚三角"
   },
   {
-    "team_id": "team:122",
+    "id": "team:122",
     "official": 1,
     "organization": "苏州科技大学",
     "badge": {
@@ -1296,7 +1296,7 @@
     "name": "寒山钟声(2)"
   },
   {
-    "team_id": "team:45",
+    "id": "team:45",
     "official": 1,
     "organization": "三江学院",
     "badge": {
@@ -1305,7 +1305,7 @@
     "name": "地平线"
   },
   {
-    "team_id": "team:80",
+    "id": "team:80",
     "official": 1,
     "organization": "中国人民解放军陆军工程大学",
     "badge": {
@@ -1314,7 +1314,7 @@
     "name": "精武"
   },
   {
-    "team_id": "team:79",
+    "id": "team:79",
     "official": 1,
     "organization": "中国人民解放军陆军工程大学",
     "badge": {
@@ -1323,7 +1323,7 @@
     "name": "厚德"
   },
   {
-    "team_id": "team:120",
+    "id": "team:120",
     "official": 1,
     "organization": "苏州科技大学",
     "badge": {
@@ -1332,7 +1332,7 @@
     "name": "寒山钟声"
   },
   {
-    "team_id": "team:82",
+    "id": "team:82",
     "official": 1,
     "organization": "中国人民解放军陆军工程大学",
     "badge": {
@@ -1341,7 +1341,7 @@
     "name": "召唤"
   },
   {
-    "team_id": "team:151",
+    "id": "team:151",
     "official": 1,
     "organization": "南京工业职业技术学院",
     "badge": {
@@ -1350,7 +1350,7 @@
     "name": "开心就好"
   },
   {
-    "team_id": "team:119",
+    "id": "team:119",
     "official": 1,
     "organization": "苏州科技大学",
     "badge": {
@@ -1359,7 +1359,7 @@
     "name": "江枫渔火"
   },
   {
-    "team_id": "team:126",
+    "id": "team:126",
     "official": 1,
     "organization": "江苏建筑职业技术学院",
     "badge": {

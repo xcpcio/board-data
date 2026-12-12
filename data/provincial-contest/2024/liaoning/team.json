@@ -1,6 +1,6 @@
 [
   {
-    "team_id": "team1",
+    "id": "team1",
     "name": "蛋壳特工队",
     "organization": "大连东软信息学院",
     "members": [
@@ -15,7 +15,7 @@
     ]
   },
   {
-    "team_id": "team101",
+    "id": "team101",
     "name": "没AC的题都会对",
     "organization": "大连民族大学",
     "members": [
@@ -30,7 +30,7 @@
     ]
   },
   {
-    "team_id": "team102",
+    "id": "team102",
     "name": "无敌gogogo",
     "organization": "沈阳师范大学",
     "members": [
@@ -45,7 +45,7 @@
     ]
   },
   {
-    "team_id": "team103",
+    "id": "team103",
     "name": "断幺截役满",
     "organization": "辽宁省实验中学",
     "members": [
@@ -60,7 +60,7 @@
     ]
   },
   {
-    "team_id": "team104",
+    "id": "team104",
     "name": "金属老登转生二次元竟然成为acmer",
     "organization": "辽宁科技大学",
     "members": [
@@ -75,7 +75,7 @@
     ]
   },
   {
-    "team_id": "team105",
+    "id": "team105",
     "name": "类人群星闪耀",
     "organization": "大连东软信息学院",
     "members": [
@@ -90,7 +90,7 @@
     ]
   },
   {
-    "team_id": "team106",
+    "id": "team106",
     "name": "东北大学_不会取名",
     "organization": "东北大学",
     "members": [
@@ -105,7 +105,7 @@
     ]
   },
   {
-    "team_id": "team107",
+    "id": "team107",
     "name": "24K_Ultra",
     "organization": "大连市第二十四中学金普学校",
     "members": [
@@ -120,7 +120,7 @@
     ]
   },
   {
-    "team_id": "team108",
+    "id": "team108",
     "name": "与发际线作队",
     "organization": "大连大学",
     "members": [
@@ -135,7 +135,7 @@
     ]
   },
   {
-    "team_id": "team109",
+    "id": "team109",
     "name": "上海爱丽丝幻乐团",
     "organization": "大连市第二十四中学",
     "members": [
@@ -150,7 +150,7 @@
     ]
   },
   {
-    "team_id": "team11",
+    "id": "team11",
     "name": "0624RP++",
     "organization": "辽宁省实验中学",
     "members": [
@@ -165,7 +165,7 @@
     ]
   },
   {
-    "team_id": "team111",
+    "id": "team111",
     "name": "拿个签到吃自助",
     "organization": "大连东软信息学院",
     "members": [
@@ -180,7 +180,7 @@
     ]
   },
   {
-    "team_id": "team112",
+    "id": "team112",
     "name": "你说的队",
     "organization": "沈阳航空航天大学",
     "members": [
@@ -195,7 +195,7 @@
     ]
   },
   {
-    "team_id": "team113",
+    "id": "team113",
     "name": "Last Dance",
     "organization": "大连理工大学城市学院",
     "members": [
@@ -210,7 +210,7 @@
     ]
   },
   {
-    "team_id": "team114",
+    "id": "team114",
     "name": "海底小纵队",
     "organization": "大连海洋大学",
     "members": [
@@ -225,7 +225,7 @@
     ]
   },
   {
-    "team_id": "team115",
+    "id": "team115",
     "name": "屁股带火别惹我",
     "organization": "辽宁科技大学",
     "members": [
@@ -240,7 +240,7 @@
     ]
   },
   {
-    "team_id": "team116",
+    "id": "team116",
     "name": "网瘾病友会",
     "organization": "沈阳师范大学",
     "members": [
@@ -255,7 +255,7 @@
     ]
   },
   {
-    "team_id": "team117",
+    "id": "team117",
     "name": "爱玩金铲铲",
     "organization": "辽宁科技大学",
     "members": [
@@ -270,7 +270,7 @@
     ]
   },
   {
-    "team_id": "team118",
+    "id": "team118",
     "name": "Echo",
     "organization": "沈阳化工大学",
     "members": [
@@ -285,7 +285,7 @@
     ]
   },
   {
-    "team_id": "team119",
+    "id": "team119",
     "name": "Incpc windows killer",
     "organization": "辽宁省实验中学",
     "members": [
@@ -300,7 +300,7 @@
     ]
   },
   {
-    "team_id": "team12",
+    "id": "team12",
     "name": "再多过一道题她就会回来找我",
     "organization": "大连理工大学",
     "members": [
@@ -315,7 +315,7 @@
     ]
   },
   {
-    "team_id": "team121",
+    "id": "team121",
     "name": "东北大学_dream",
     "organization": "东北大学",
     "members": [
@@ -330,7 +330,7 @@
     ]
   },
   {
-    "team_id": "team122",
+    "id": "team122",
     "name": "胆小菇",
     "organization": "大连理工大学",
     "members": [
@@ -345,7 +345,7 @@
     ]
   },
   {
-    "team_id": "team123",
+    "id": "team123",
     "name": "重装小兔不会敲算法",
     "organization": "辽宁科技大学",
     "members": [
@@ -360,7 +360,7 @@
     ]
   },
   {
-    "team_id": "team124",
+    "id": "team124",
     "name": "重生之成为java高手和玛卡巴卡一起爆零",
     "organization": "大连民族大学",
     "members": [
@@ -375,7 +375,7 @@
     ]
   },
   {
-    "team_id": "team125",
+    "id": "team125",
     "name": "队名带个缪缪队",
     "organization": "辽宁石油化工大学",
     "members": [
@@ -390,7 +390,7 @@
     ]
   },
   {
-    "team_id": "team126",
+    "id": "team126",
     "name": "switch",
     "organization": "大连东软信息学院",
     "members": [
@@ -405,7 +405,7 @@
     ]
   },
   {
-    "team_id": "team127",
+    "id": "team127",
     "name": "熹妃回宫",
     "organization": "辽东学院",
     "members": [
@@ -421,7 +421,7 @@
     ]
   },
   {
-    "team_id": "team128",
+    "id": "team128",
     "name": "24K_T2",
     "organization": "大连市第二十四中学金普学校",
     "members": [
@@ -436,7 +436,7 @@
     ]
   },
   {
-    "team_id": "team129",
+    "id": "team129",
     "name": "东北大学_DesperateDebuggers",
     "organization": "东北大学",
     "members": [
@@ -451,7 +451,7 @@
     ]
   },
   {
-    "team_id": "team13",
+    "id": "team13",
     "name": "氪金队",
     "organization": "大连理工大学盘锦校区",
     "members": [
@@ -466,7 +466,7 @@
     ]
   },
   {
-    "team_id": "team131",
+    "id": "team131",
     "name": "YMOI打星队",
     "organization": "大连育明高级中学",
     "members": [
@@ -481,7 +481,7 @@
     ]
   },
   {
-    "team_id": "team132",
+    "id": "team132",
     "name": "不知怎么答才队",
     "organization": "大连大学",
     "members": [
@@ -496,7 +496,7 @@
     ]
   },
   {
-    "team_id": "team133",
+    "id": "team133",
     "name": "东北大学_不再哦莫",
     "organization": "东北大学",
     "members": [
@@ -511,7 +511,7 @@
     ]
   },
   {
-    "team_id": "team134",
+    "id": "team134",
     "name": "Acmer不嘻嘻",
     "organization": "大连东软信息学院",
     "members": [
@@ -526,7 +526,7 @@
     ]
   },
   {
-    "team_id": "team135",
+    "id": "team135",
     "name": "LHP",
     "organization": "沈阳化工大学",
     "members": [
@@ -541,7 +541,7 @@
     ]
   },
   {
-    "team_id": "team136",
+    "id": "team136",
     "name": "我打省赛？真的假的",
     "organization": "大连理工大学",
     "members": [
@@ -556,7 +556,7 @@
     ]
   },
   {
-    "team_id": "team137",
+    "id": "team137",
     "name": "这一罚，贯穿星辰",
     "organization": "沈阳航空航天大学",
     "members": [
@@ -571,7 +571,7 @@
     ]
   },
   {
-    "team_id": "team138",
+    "id": "team138",
     "name": "我制Bug队友改",
     "organization": "大连民族大学",
     "members": [
@@ -586,7 +586,7 @@
     ]
   },
   {
-    "team_id": "team139",
+    "id": "team139",
     "name": "三个顶俩",
     "organization": "大连大学",
     "members": [
@@ -601,7 +601,7 @@
     ]
   },
   {
-    "team_id": "team14",
+    "id": "team14",
     "name": "月影宵行",
     "organization": "辽宁大学",
     "members": [
@@ -616,7 +616,7 @@
     ]
   },
   {
-    "team_id": "team141",
+    "id": "team141",
     "name": "氦闪队",
     "organization": "大连理工大学盘锦校区",
     "members": [
@@ -631,7 +631,7 @@
     ]
   },
   {
-    "team_id": "team142",
+    "id": "team142",
     "name": "火箭汪汪队",
     "organization": "大连交通大学",
     "members": [
@@ -646,7 +646,7 @@
     ]
   },
   {
-    "team_id": "team143",
+    "id": "team143",
     "name": "过了样例就算对",
     "organization": "大连民族大学",
     "members": [
@@ -661,7 +661,7 @@
     ]
   },
   {
-    "team_id": "team144",
+    "id": "team144",
     "name": "不祈者",
     "organization": "沈阳理工大学",
     "members": [
@@ -676,7 +676,7 @@
     ]
   },
   {
-    "team_id": "team145",
+    "id": "team145",
     "name": "BHL",
     "organization": "沈阳化工大学",
     "members": [
@@ -691,7 +691,7 @@
     ]
   },
   {
-    "team_id": "team146",
+    "id": "team146",
     "name": "三行四列行列式",
     "organization": "沈阳工业大学",
     "members": [
@@ -706,7 +706,7 @@
     ]
   },
   {
-    "team_id": "team147",
+    "id": "team147",
     "name": "东北大学_对对对",
     "organization": "东北大学",
     "members": [
@@ -721,7 +721,7 @@
     ]
   },
   {
-    "team_id": "team148",
+    "id": "team148",
     "name": "大连第一信息大队",
     "organization": "大连理工大学",
     "members": [
@@ -736,7 +736,7 @@
     ]
   },
   {
-    "team_id": "team149",
+    "id": "team149",
     "name": "为什么沈师CCPC不加分",
     "organization": "沈阳师范大学",
     "members": [
@@ -751,7 +751,7 @@
     ]
   },
   {
-    "team_id": "team15",
+    "id": "team15",
     "name": "队友都是我大爹",
     "organization": "黑龙江科技大学",
     "members": [
@@ -766,7 +766,7 @@
     ]
   },
   {
-    "team_id": "team151",
+    "id": "team151",
     "name": "喵嘤喵",
     "organization": "大连理工大学",
     "members": [
@@ -781,7 +781,7 @@
     ]
   },
   {
-    "team_id": "team152",
+    "id": "team152",
     "name": "常青树",
     "organization": "沈阳航空航天大学",
     "members": [
@@ -796,7 +796,7 @@
     ]
   },
   {
-    "team_id": "team153",
+    "id": "team153",
     "name": "USTL-十年老兵",
     "organization": "辽宁科技大学",
     "members": [
@@ -811,7 +811,7 @@
     ]
   },
   {
-    "team_id": "team154",
+    "id": "team154",
     "name": "Miracle Pilot",
     "organization": "大连市第二十四中学",
     "members": [
@@ -826,7 +826,7 @@
     ]
   },
   {
-    "team_id": "team155",
+    "id": "team155",
     "name": "做的题都队",
     "organization": "辽宁省实验中学",
     "members": [
@@ -841,7 +841,7 @@
     ]
   },
   {
-    "team_id": "team156",
+    "id": "team156",
     "name": "马超轻轻碎了",
     "organization": "大连东软信息学院",
     "members": [
@@ -856,7 +856,7 @@
     ]
   },
   {
-    "team_id": "team157",
+    "id": "team157",
     "name": "icpc毁了我的编程梦",
     "organization": "沈阳航空航天大学",
     "members": [
@@ -871,7 +871,7 @@
     ]
   },
   {
-    "team_id": "team158",
+    "id": "team158",
     "name": "WA的速度是每秒五发",
     "organization": "大连民族大学",
     "members": [
@@ -886,7 +886,7 @@
     ]
   },
   {
-    "team_id": "team159",
+    "id": "team159",
     "name": "三元一次方程组",
     "organization": "沈阳化工大学",
     "members": [
@@ -901,7 +901,7 @@
     ]
   },
   {
-    "team_id": "team16",
+    "id": "team16",
     "name": "大宝宝",
     "organization": "辽宁科技大学",
     "members": [
@@ -916,7 +916,7 @@
     ]
   },
   {
-    "team_id": "team161",
+    "id": "team161",
     "name": "XXX",
     "organization": "辽宁大学",
     "members": [
@@ -931,7 +931,7 @@
     ]
   },
   {
-    "team_id": "team162",
+    "id": "team162",
     "name": "502 Bad Gateway",
     "organization": "大连理工大学",
     "members": [
@@ -946,7 +946,7 @@
     ]
   },
   {
-    "team_id": "team163",
+    "id": "team163",
     "name": "听说拿着一本数学书念出上面的公式就可以打出火球",
     "organization": "沈阳航空航天大学",
     "members": [
@@ -961,7 +961,7 @@
     ]
   },
   {
-    "team_id": "team164",
+    "id": "team164",
     "name": "code",
     "organization": "大连东软信息学院",
     "members": [
@@ -976,7 +976,7 @@
     ]
   },
   {
-    "team_id": "team165",
+    "id": "team165",
     "name": "旺仔小分队",
     "organization": "大连大学",
     "members": [
@@ -991,7 +991,7 @@
     ]
   },
   {
-    "team_id": "team166",
+    "id": "team166",
     "name": "除以二向上取整",
     "organization": "东北育才学校",
     "members": [
@@ -1006,7 +1006,7 @@
     ]
   },
   {
-    "team_id": "team167",
+    "id": "team167",
     "name": "这还抽象?",
     "organization": "大连民族大学",
     "members": [
@@ -1021,7 +1021,7 @@
     ]
   },
   {
-    "team_id": "team168",
+    "id": "team168",
     "name": "24K_Mini2",
     "organization": "大连市第二十四中学金普学校",
     "members": [
@@ -1036,7 +1036,7 @@
     ]
   },
   {
-    "team_id": "team169",
+    "id": "team169",
     "name": "☆听泉鉴题",
     "organization": "辽东学院",
     "members": [
@@ -1052,7 +1052,7 @@
     ]
   },
   {
-    "team_id": "team17",
+    "id": "team17",
     "name": "压力队友",
     "organization": "沈阳农业大学",
     "members": [
@@ -1067,7 +1067,7 @@
     ]
   },
   {
-    "team_id": "team171",
+    "id": "team171",
     "name": "广告招租位",
     "organization": "沈阳工业大学",
     "members": [
@@ -1082,7 +1082,7 @@
     ]
   },
   {
-    "team_id": "team172",
+    "id": "team172",
     "name": "就签到题队",
     "organization": "大连大学",
     "members": [
@@ -1097,7 +1097,7 @@
     ]
   },
   {
-    "team_id": "team173",
+    "id": "team173",
     "name": "队名总不能再叫喵喵喵了吧",
     "organization": "大连理工大学",
     "members": [
@@ -1112,7 +1112,7 @@
     ]
   },
   {
-    "team_id": "team174",
+    "id": "team174",
     "name": "管午饭吗",
     "organization": "大连外国语大学",
     "members": [
@@ -1127,7 +1127,7 @@
     ]
   },
   {
-    "team_id": "team175",
+    "id": "team175",
     "name": "东北大学_neulfox",
     "organization": "东北大学",
     "members": [
@@ -1142,7 +1142,7 @@
     ]
   },
   {
-    "team_id": "team176",
+    "id": "team176",
     "name": "今天又没加训",
     "organization": "大连大学",
     "members": [
@@ -1157,7 +1157,7 @@
     ]
   },
   {
-    "team_id": "team177",
+    "id": "team177",
     "name": "牛郎年年念刘娘，刘娘连连恋牛郎",
     "organization": "辽宁科技大学",
     "members": [
@@ -1172,7 +1172,7 @@
     ]
   },
   {
-    "team_id": "team178",
+    "id": "team178",
     "name": "来都来了，别打铁就行",
     "organization": "大连民族大学",
     "members": [
@@ -1187,7 +1187,7 @@
     ]
   },
   {
-    "team_id": "team179",
+    "id": "team179",
     "name": "金陵守望",
     "organization": "大连海事大学",
     "members": [
@@ -1202,7 +1202,7 @@
     ]
   },
   {
-    "team_id": "team18",
+    "id": "team18",
     "name": "XGA",
     "organization": "沈阳工业大学",
     "members": [
@@ -1217,7 +1217,7 @@
     ]
   },
   {
-    "team_id": "team181",
+    "id": "team181",
     "name": "这么六！",
     "organization": "大连理工大学",
     "members": [
@@ -1232,7 +1232,7 @@
     ]
   },
   {
-    "team_id": "team182",
+    "id": "team182",
     "name": "东北大学_谁说这省赛水啊？这省赛太~棒了!",
     "organization": "东北大学",
     "members": [
@@ -1247,7 +1247,7 @@
     ]
   },
   {
-    "team_id": "team19",
+    "id": "team19",
     "name": "沈航旅游团",
     "organization": "沈阳航空航天大学",
     "members": [
@@ -1262,7 +1262,7 @@
     ]
   },
   {
-    "team_id": "team2",
+    "id": "team2",
     "name": "一打一挨一看戏",
     "organization": "大连市第二十四中学",
     "members": [
@@ -1277,7 +1277,7 @@
     ]
   },
   {
-    "team_id": "team21",
+    "id": "team21",
     "name": "Tiramisu Intelligence",
     "organization": "大连理工大学",
     "members": [
@@ -1292,7 +1292,7 @@
     ]
   },
   {
-    "team_id": "team22",
+    "id": "team22",
     "name": "至强大之人",
     "organization": "沈阳航空航天大学",
     "members": [
@@ -1307,7 +1307,7 @@
     ]
   },
   {
-    "team_id": "team23",
+    "id": "team23",
     "name": "能多对就多队",
     "organization": "大连理工大学城市学院",
     "members": [
@@ -1322,7 +1322,7 @@
     ]
   },
   {
-    "team_id": "team24",
+    "id": "team24",
     "name": "重生之这次一定不是罚时战神",
     "organization": "大连理工大学",
     "members": [
@@ -1337,7 +1337,7 @@
     ]
   },
   {
-    "team_id": "team25",
+    "id": "team25",
     "name": "654",
     "organization": "大连海事大学",
     "members": [
@@ -1352,7 +1352,7 @@
     ]
   },
   {
-    "team_id": "team26",
+    "id": "team26",
     "name": "只会hello world",
     "organization": "沈阳化工大学",
     "members": [
@@ -1367,7 +1367,7 @@
     ]
   },
   {
-    "team_id": "team27",
+    "id": "team27",
     "name": "初一",
     "organization": "沈阳市第一二六中学和东北育才学校",
     "members": [
@@ -1381,7 +1381,7 @@
     ]
   },
   {
-    "team_id": "team28",
+    "id": "team28",
     "name": "ACCS2",
     "organization": "大连东软信息学院",
     "members": [
@@ -1396,7 +1396,7 @@
     ]
   },
   {
-    "team_id": "team29",
+    "id": "team29",
     "name": "想把红的染成绿的，wawawawa",
     "organization": "大连理工大学",
     "members": [
@@ -1411,7 +1411,7 @@
     ]
   },
   {
-    "team_id": "team3",
+    "id": "team3",
     "name": "vegetable reality",
     "organization": "辽宁省实验中学",
     "members": [
@@ -1426,7 +1426,7 @@
     ]
   },
   {
-    "team_id": "team31",
+    "id": "team31",
     "name": "人机",
     "organization": "大连东软信息学院",
     "members": [
@@ -1442,7 +1442,7 @@
     ]
   },
   {
-    "team_id": "team32",
+    "id": "team32",
     "name": "我不会写O(1)的代码，但能调O(n^2)的美",
     "organization": "沈阳化工大学",
     "members": [
@@ -1457,7 +1457,7 @@
     ]
   },
   {
-    "team_id": "team33",
+    "id": "team33",
     "name": "欢迎报考辽宁大学",
     "organization": "辽宁大学",
     "members": [
@@ -1472,7 +1472,7 @@
     ]
   },
   {
-    "team_id": "team34",
+    "id": "team34",
     "name": "东北大学_奇迹星轨",
     "organization": "东北大学",
     "members": [
@@ -1487,7 +1487,7 @@
     ]
   },
   {
-    "team_id": "team35",
+    "id": "team35",
     "name": "憧憬成为算法高手队",
     "organization": "大连交通大学",
     "members": [
@@ -1502,7 +1502,7 @@
     ]
   },
   {
-    "team_id": "team36",
+    "id": "team36",
     "name": "蛋仔派队",
     "organization": "沈阳工业大学",
     "members": [
@@ -1517,7 +1517,7 @@
     ]
   },
   {
-    "team_id": "team37",
+    "id": "team37",
     "name": "是我不队",
     "organization": "大连民族大学",
     "members": [
@@ -1532,7 +1532,7 @@
     ]
   },
   {
-    "team_id": "team38",
+    "id": "team38",
     "name": "V我50鸡翅分你一队",
     "organization": "大连大学",
     "members": [
@@ -1548,7 +1548,7 @@
     ]
   },
   {
-    "team_id": "team39",
+    "id": "team39",
     "name": "三月二十八",
     "organization": "沈阳化工大学",
     "members": [
@@ -1563,7 +1563,7 @@
     ]
   },
   {
-    "team_id": "team4",
+    "id": "team4",
     "name": "怎么不得拿个三等奖队",
     "organization": "大连大学",
     "members": [
@@ -1578,7 +1578,7 @@
     ]
   },
   {
-    "team_id": "team41",
+    "id": "team41",
     "name": "What can i say",
     "organization": "沈阳航空航天大学",
     "members": [
@@ -1593,7 +1593,7 @@
     ]
   },
   {
-    "team_id": "team42",
+    "id": "team42",
     "name": "Farewell, OI",
     "organization": "大连市第二十四中学",
     "members": [
@@ -1607,7 +1607,7 @@
     ]
   },
   {
-    "team_id": "team43",
+    "id": "team43",
     "name": "SUPER耐肘王",
     "organization": "大连东软信息学院",
     "members": [
@@ -1622,7 +1622,7 @@
     ]
   },
   {
-    "team_id": "team44",
+    "id": "team44",
     "name": "仿生孙笑川会梦见电子东雪莲吗？",
     "organization": "东北育才学校",
     "members": [
@@ -1637,7 +1637,7 @@
     ]
   },
   {
-    "team_id": "team45",
+    "id": "team45",
     "name": "我心澎湃",
     "organization": "大连民族大学",
     "members": [
@@ -1652,7 +1652,7 @@
     ]
   },
   {
-    "team_id": "team46",
+    "id": "team46",
     "name": "东北大学_青春dp少年不会梦到TLE学姐",
     "organization": "东北大学",
     "members": [
@@ -1667,7 +1667,7 @@
     ]
   },
   {
-    "team_id": "team47",
+    "id": "team47",
     "name": "三人凑钱买黑神话悟空",
     "organization": "大连理工大学",
     "members": [
@@ -1682,7 +1682,7 @@
     ]
   },
   {
-    "team_id": "team48",
+    "id": "team48",
     "name": "没嗯点嘻皮皮",
     "organization": "辽宁省实验中学",
     "members": [
@@ -1697,7 +1697,7 @@
     ]
   },
   {
-    "team_id": "team49",
+    "id": "team49",
     "name": "时不时就被罚时的临时%%%",
     "organization": "大连理工大学",
     "members": [
@@ -1712,7 +1712,7 @@
     ]
   },
   {
-    "team_id": "team5",
+    "id": "team5",
     "name": "我重生了重生在省赛前一晚这一次我要",
     "organization": "大连民族大学",
     "members": [
@@ -1727,7 +1727,7 @@
     ]
   },
   {
-    "team_id": "team51",
+    "id": "team51",
     "name": "拿个学妹给au",
     "organization": "大连东软信息学院",
     "members": [
@@ -1742,7 +1742,7 @@
     ]
   },
   {
-    "team_id": "team52",
+    "id": "team52",
     "name": "我们怎么做都队",
     "organization": "沈阳航空航天大学",
     "members": [
@@ -1757,7 +1757,7 @@
     ]
   },
   {
-    "team_id": "team53",
+    "id": "team53",
     "name": "NAT",
     "organization": "辽宁科技大学",
     "members": [
@@ -1772,7 +1772,7 @@
     ]
   },
   {
-    "team_id": "team54",
+    "id": "team54",
     "name": "给个牌子，这辈子没求过人",
     "organization": "大连民族大学",
     "members": [
@@ -1787,7 +1787,7 @@
     ]
   },
   {
-    "team_id": "team55",
+    "id": "team55",
     "name": "能不能给我一个offer",
     "organization": "大连大学",
     "members": [
@@ -1802,7 +1802,7 @@
     ]
   },
   {
-    "team_id": "team56",
+    "id": "team56",
     "name": "燃冬",
     "organization": "辽宁科技大学",
     "members": [
@@ -1817,7 +1817,7 @@
     ]
   },
   {
-    "team_id": "team57",
+    "id": "team57",
     "name": "东北大学_我们不玩星穹铁道",
     "organization": "东北大学",
     "members": [
@@ -1832,7 +1832,7 @@
     ]
   },
   {
-    "team_id": "team58",
+    "id": "team58",
     "name": "24K_Mini1",
     "organization": "大连市第二十四中学金普学校",
     "members": [
@@ -1847,7 +1847,7 @@
     ]
   },
   {
-    "team_id": "team59",
+    "id": "team59",
     "name": "篮球杯只会暴力也要来打省赛",
     "organization": "沈阳理工大学",
     "members": [
@@ -1862,7 +1862,7 @@
     ]
   },
   {
-    "team_id": "team6",
+    "id": "team6",
     "name": "杏菜",
     "organization": "辽宁科技大学",
     "members": [
@@ -1877,7 +1877,7 @@
     ]
   },
   {
-    "team_id": "team61",
+    "id": "team61",
     "name": "红绿色盲",
     "organization": "大连大学",
     "members": [
@@ -1892,7 +1892,7 @@
     ]
   },
   {
-    "team_id": "team62",
+    "id": "team62",
     "name": "南通想在大工守银摄金",
     "organization": "沈阳化工大学",
     "members": [
@@ -1907,7 +1907,7 @@
     ]
   },
   {
-    "team_id": "team63",
+    "id": "team63",
     "name": "签完到就撤退",
     "organization": "沈阳航空航天大学",
     "members": [
@@ -1922,7 +1922,7 @@
     ]
   },
   {
-    "team_id": "team64",
+    "id": "team64",
     "name": "我推的育才oi✌带我俩嘎嘎乱杀",
     "organization": "大连外国语大学",
     "members": [
@@ -1937,7 +1937,7 @@
     ]
   },
   {
-    "team_id": "team65",
+    "id": "team65",
     "name": "CCPC能不能给新手一点福利",
     "organization": "沈阳师范大学",
     "members": [
@@ -1952,7 +1952,7 @@
     ]
   },
   {
-    "team_id": "team66",
+    "id": "team66",
     "name": "依依揪葭妻",
     "organization": "沈阳化工大学",
     "members": [
@@ -1967,7 +1967,7 @@
     ]
   },
   {
-    "team_id": "team67",
+    "id": "team67",
     "name": "超终极无敌暴龙战队",
     "organization": "大连东软信息学院",
     "members": [
@@ -1982,7 +1982,7 @@
     ]
   },
   {
-    "team_id": "team68",
+    "id": "team68",
     "name": "ac不太行，打瓦第一名",
     "organization": "沈阳师范大学",
     "members": [
@@ -1997,7 +1997,7 @@
     ]
   },
   {
-    "team_id": "team69",
+    "id": "team69",
     "name": "随便10086",
     "organization": "沈阳航空航天大学",
     "members": [
@@ -2012,7 +2012,7 @@
     ]
   },
   {
-    "team_id": "team7",
+    "id": "team7",
     "name": "什么都队",
     "organization": "沈阳航空航天大学",
     "members": [
@@ -2028,7 +2028,7 @@
     ]
   },
   {
-    "team_id": "team71",
+    "id": "team71",
     "name": "要怎么做才能ac，只要是我能做的我都会做的，欧内盖，瓦塔西",
     "organization": "大连民族大学",
     "members": [
@@ -2043,7 +2043,7 @@
     ]
   },
   {
-    "team_id": "team72",
+    "id": "team72",
     "name": "翻斗花园突击队",
     "organization": "大连东软信息学院",
     "members": [
@@ -2058,7 +2058,7 @@
     ]
   },
   {
-    "team_id": "team73",
+    "id": "team73",
     "name": "Accepted",
     "organization": "辽宁大学",
     "members": [
@@ -2073,7 +2073,7 @@
     ]
   },
   {
-    "team_id": "team74",
+    "id": "team74",
     "name": "我觉得这个事吧，在研究研究",
     "organization": "沈阳师范大学",
     "members": [
@@ -2088,7 +2088,7 @@
     ]
   },
   {
-    "team_id": "team75",
+    "id": "team75",
     "name": "我比赛和训练的报销还没下来我要死了",
     "organization": "大连理工大学",
     "members": [
@@ -2103,7 +2103,7 @@
     ]
   },
   {
-    "team_id": "team76",
+    "id": "team76",
     "name": "一碰到键盘就想吐",
     "organization": "沈阳航空航天大学",
     "members": [
@@ -2118,7 +2118,7 @@
     ]
   },
   {
-    "team_id": "team77",
+    "id": "team77",
     "name": "东北大学_unwaretle",
     "organization": "东北大学",
     "members": [
@@ -2133,7 +2133,7 @@
     ]
   },
   {
-    "team_id": "team78",
+    "id": "team78",
     "name": "9块9拼出来的夸克会员学算法",
     "organization": "沈阳化工大学",
     "members": [
@@ -2148,7 +2148,7 @@
     ]
   },
   {
-    "team_id": "team79",
+    "id": "team79",
     "name": "若是月亮还没来",
     "organization": "大连理工大学城市学院",
     "members": [
@@ -2163,7 +2163,7 @@
     ]
   },
   {
-    "team_id": "team8",
+    "id": "team8",
     "name": "东北大学_美女与美女与野兽",
     "organization": "东北大学",
     "members": [
@@ -2178,7 +2178,7 @@
     ]
   },
   {
-    "team_id": "team81",
+    "id": "team81",
     "name": "～O～分队",
     "organization": "大连海事大学",
     "members": [
@@ -2193,7 +2193,7 @@
     ]
   },
   {
-    "team_id": "team82",
+    "id": "team82",
     "name": "24K_T1",
     "organization": "大连市第二十四中学金普学校",
     "members": [
@@ -2208,7 +2208,7 @@
     ]
   },
   {
-    "team_id": "team83",
+    "id": "team83",
     "name": "沈阳师范大学CCPC四队",
     "organization": "沈阳师范大学",
     "members": [
@@ -2223,7 +2223,7 @@
     ]
   },
   {
-    "team_id": "team84",
+    "id": "team84",
     "name": "芝麻开门队",
     "organization": "辽东学院",
     "members": [
@@ -2238,7 +2238,7 @@
     ]
   },
   {
-    "team_id": "team85",
+    "id": "team85",
     "name": "你看我这题做的对不队",
     "organization": "大连大学",
     "members": [
@@ -2253,7 +2253,7 @@
     ]
   },
   {
-    "team_id": "team86",
+    "id": "team86",
     "name": "林海",
     "organization": "沈阳航空航天大学",
     "members": [
@@ -2268,7 +2268,7 @@
     ]
   },
   {
-    "team_id": "team87",
+    "id": "team87",
     "name": "铁血驾兵队",
     "organization": "大连海事大学",
     "members": [
@@ -2283,7 +2283,7 @@
     ]
   },
   {
-    "team_id": "team88",
+    "id": "team88",
     "name": "创新创业产教融合",
     "organization": "大连东软信息学院",
     "members": [
@@ -2298,7 +2298,7 @@
     ]
   },
   {
-    "team_id": "team89",
+    "id": "team89",
     "name": "东北大学_ChatGPTo1-preview",
     "organization": "东北大学",
     "members": [
@@ -2313,7 +2313,7 @@
     ]
   },
   {
-    "team_id": "team9",
+    "id": "team9",
     "name": "蔚蓝山的猫",
     "organization": "沈阳师范大学",
     "members": [
@@ -2328,7 +2328,7 @@
     ]
   },
   {
-    "team_id": "team91",
+    "id": "team91",
     "name": "过一道就算赢",
     "organization": "大连东软信息学院",
     "members": [
@@ -2343,7 +2343,7 @@
     ]
   },
   {
-    "team_id": "team92",
+    "id": "team92",
     "name": "12345",
     "organization": "沈阳理工大学",
     "members": [
@@ -2358,7 +2358,7 @@
     ]
   },
   {
-    "team_id": "team93",
+    "id": "team93",
     "name": "Master",
     "organization": "沈阳航空航天大学",
     "members": [
@@ -2373,7 +2373,7 @@
     ]
   },
   {
-    "team_id": "team94",
+    "id": "team94",
     "name": "点击查看题解",
     "organization": "沈阳化工大学",
     "members": [
@@ -2388,7 +2388,7 @@
     ]
   },
   {
-    "team_id": "team95",
+    "id": "team95",
     "name": "哟，咋都来大黑山了",
     "organization": "大连理工大学",
     "members": [
@@ -2403,7 +2403,7 @@
     ]
   },
   {
-    "team_id": "team96",
+    "id": "team96",
     "name": "三位一体",
     "organization": "辽宁大学",
     "members": [
@@ -2418,7 +2418,7 @@
     ]
   },
   {
-    "team_id": "team97",
+    "id": "team97",
     "name": "渣男再爱我一次",
     "organization": "沈阳化工大学",
     "members": [
@@ -2433,7 +2433,7 @@
     ]
   },
   {
-    "team_id": "team98",
+    "id": "team98",
     "name": "东北大学_BinaryBrawlers",
     "organization": "东北大学",
     "members": [
@@ -2448,7 +2448,7 @@
     ]
   },
   {
-    "team_id": "team99",
+    "id": "team99",
     "name": "超级666",
     "organization": "沈阳师范大学",
     "members": [

@@ -49,7 +49,6 @@ ALLOWED_EXTRA_FIELDS: dict[type[BaseModel], frozenset[str]] = {
     Team: frozenset(
         {
             # legacy aliases normalised by @xcpcio/core createTeam()
-            "team_id",
             "team_name",
             "official",
             "unofficial",

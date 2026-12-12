@@ -1,6 +1,6 @@
 [
   {
-    "team_id": "108",
+    "id": "108",
     "name": "National Research University Higher School of Economics",
     "organization": "",
     "official": true,
@@ -8,7 +8,7 @@
     "girl": false
   },
   {
-    "team_id": "31",
+    "id": "31",
     "name": "Peking University",
     "organization": "",
     "official": true,
@@ -16,7 +16,7 @@
     "girl": false
   },
   {
-    "team_id": "107",
+    "id": "107",
     "name": "Moscow Institute of Physics and Technology",
     "organization": "",
     "official": true,
@@ -24,7 +24,7 @@
     "girl": false
   },
   {
-    "team_id": "128",
+    "id": "128",
     "name": "Harbour.Space University - Barcelona Campus",
     "organization": "",
     "official": true,
@@ -32,7 +32,7 @@
     "girl": false
   },
   {
-    "team_id": "33",
+    "id": "33",
     "name": "Tsinghua University",
     "organization": "",
     "official": true,
@@ -40,7 +40,7 @@
     "girl": false
   },
   {
-    "team_id": "34",
+    "id": "34",
     "name": "Nanjing University",
     "organization": "",
     "official": true,
@@ -48,7 +48,7 @@
     "girl": false
   },
   {
-    "team_id": "131",
+    "id": "131",
     "name": "Seoul National University",
     "organization": "",
     "official": true,
@@ -56,7 +56,7 @@
     "girl": false
   },
   {
-    "team_id": "4",
+    "id": "4",
     "name": "University of Waterloo",
     "organization": "",
     "official": true,
@@ -64,7 +64,7 @@
     "girl": false
   },
   {
-    "team_id": "50",
+    "id": "50",
     "name": "The University of Tokyo",
     "organization": "",
     "official": true,
@@ -72,7 +72,7 @@
     "girl": false
   },
   {
-    "team_id": "51",
+    "id": "51",
     "name": "Tokyo Institute of Technology",
     "organization": "",
     "official": true,
@@ -80,7 +80,7 @@
     "girl": false
   },
   {
-    "team_id": "16",
+    "id": "16",
     "name": "Brigham Young University",
     "organization": "",
     "official": true,
@@ -88,7 +88,7 @@
     "girl": false
   },
   {
-    "team_id": "78",
+    "id": "78",
     "name": "University of Warsaw",
     "organization": "",
     "official": true,
@@ -96,7 +96,7 @@
     "girl": false
   },
   {
-    "team_id": "100",
+    "id": "100",
     "name": "Universidad de Buenos Aires - FCEN",
     "organization": "",
     "official": true,
@@ -104,7 +104,7 @@
     "girl": false
   },
   {
-    "team_id": "52",
+    "id": "52",
     "name": "National Taiwan University",
     "organization": "",
     "official": true,
@@ -112,7 +112,7 @@
     "girl": false
   },
   {
-    "team_id": "80",
+    "id": "80",
     "name": "University of Cambridge",
     "organization": "",
     "official": true,
@@ -120,7 +120,7 @@
     "girl": false
   },
   {
-    "team_id": "41",
+    "id": "41",
     "name": "Xi'an Jiaotong University",
     "organization": "",
     "official": true,
@@ -128,7 +128,7 @@
     "girl": false
   },
   {
-    "team_id": "73",
+    "id": "73",
     "name": "University of Novi Sad",
     "organization": "",
     "official": true,
@@ -136,7 +136,7 @@
     "girl": false
   },
   {
-    "team_id": "12",
+    "id": "12",
     "name": "Massachusetts Institute of Technology",
     "organization": "",
     "official": true,
@@ -144,7 +144,7 @@
     "girl": false
   },
   {
-    "team_id": "49",
+    "id": "49",
     "name": "Kyoto University",
     "organization": "",
     "official": true,
@@ -152,7 +152,7 @@
     "girl": false
   },
   {
-    "team_id": "85",
+    "id": "85",
     "name": "École Normale Supérieure de Paris",
     "organization": "",
     "official": true,
@@ -160,7 +160,7 @@
     "girl": false
   },
   {
-    "team_id": "2",
+    "id": "2",
     "name": "University of Central Florida",
     "organization": "",
     "official": true,
@@ -168,7 +168,7 @@
     "girl": false
   },
   {
-    "team_id": "75",
+    "id": "75",
     "name": "Lviv National University",
     "organization": "",
     "official": true,
@@ -176,7 +176,7 @@
     "girl": false
   },
   {
-    "team_id": "77",
+    "id": "77",
     "name": "Jagiellonian University in Krakow",
     "organization": "",
     "official": true,
@@ -184,7 +184,7 @@
     "girl": false
   },
   {
-    "team_id": "109",
+    "id": "109",
     "name": "St. Petersburg State University",
     "organization": "",
     "official": true,
@@ -192,7 +192,7 @@
     "girl": false
   },
   {
-    "team_id": "130",
+    "id": "130",
     "name": "University of Belgrade",
     "organization": "",
     "official": true,
@@ -200,7 +200,7 @@
     "girl": false
   },
   {
-    "team_id": "126",
+    "id": "126",
     "name": "Zhejiang University",
     "organization": "",
     "official": true,
@@ -208,7 +208,7 @@
     "girl": false
   },
   {
-    "team_id": "119",
+    "id": "119",
     "name": "Saratov State University",
     "organization": "",
     "official": true,
@@ -216,7 +216,7 @@
     "girl": false
   },
   {
-    "team_id": "8",
+    "id": "8",
     "name": "University of California San Diego",
     "organization": "",
     "official": true,
@@ -224,7 +224,7 @@
     "girl": false
   },
   {
-    "team_id": "38",
+    "id": "38",
     "name": "Huazhong University of Science and Technology",
     "organization": "",
     "official": true,
@@ -232,7 +232,7 @@
     "girl": false
   },
   {
-    "team_id": "110",
+    "id": "110",
     "name": "Belarusian State University",
     "organization": "",
     "official": true,
@@ -240,7 +240,7 @@
     "girl": false
   },
   {
-    "team_id": "7",
+    "id": "7",
     "name": "Purdue University",
     "organization": "",
     "official": true,
@@ -248,7 +248,7 @@
     "girl": false
   },
   {
-    "team_id": "11",
+    "id": "11",
     "name": "Georgia Institute of Technology",
     "organization": "",
     "official": true,
@@ -256,7 +256,7 @@
     "girl": false
   },
   {
-    "team_id": "88",
+    "id": "88",
     "name": "Universidade do Porto",
     "organization": "",
     "official": true,
@@ -264,7 +264,7 @@
     "girl": false
   },
   {
-    "team_id": "5",
+    "id": "5",
     "name": "Carnegie Mellon University",
     "organization": "",
     "official": true,
@@ -272,7 +272,7 @@
     "girl": false
   },
   {
-    "team_id": "122",
+    "id": "122",
     "name": "UNSW Sydney",
     "organization": "",
     "official": true,
@@ -280,7 +280,7 @@
     "girl": false
   },
   {
-    "team_id": "81",
+    "id": "81",
     "name": "Lund University",
     "organization": "",
     "official": true,
@@ -288,7 +288,7 @@
     "girl": false
   },
   {
-    "team_id": "102",
+    "id": "102",
     "name": "Pontificia Universidad Católica de Chile",
     "organization": "",
     "official": true,
@@ -296,7 +296,7 @@
     "girl": false
   },
   {
-    "team_id": "86",
+    "id": "86",
     "name": "ETH Zürich",
     "organization": "",
     "official": true,
@@ -304,7 +304,7 @@
     "girl": false
   },
   {
-    "team_id": "10",
+    "id": "10",
     "name": "Stanford University",
     "organization": "",
     "official": true,
@@ -312,7 +312,7 @@
     "girl": false
   },
   {
-    "team_id": "79",
+    "id": "79",
     "name": "Charles University",
     "organization": "",
     "official": true,
@@ -320,7 +320,7 @@
     "girl": false
   },
   {
-    "team_id": "83",
+    "id": "83",
     "name": "University of Oxford",
     "organization": "",
     "official": true,
@@ -328,7 +328,7 @@
     "girl": false
   },
   {
-    "team_id": "58",
+    "id": "58",
     "name": "Indian Institute of Technology - Delhi",
     "organization": "",
     "official": true,
@@ -336,7 +336,7 @@
     "girl": false
   },
   {
-    "team_id": "70",
+    "id": "70",
     "name": "Indian Institute of Technology - Bombay",
     "organization": "",
     "official": true,
@@ -344,7 +344,7 @@
     "girl": false
   },
   {
-    "team_id": "43",
+    "id": "43",
     "name": "University of Science and Technology of China",
     "organization": "",
     "official": true,
@@ -352,7 +352,7 @@
     "girl": false
   },
   {
-    "team_id": "84",
+    "id": "84",
     "name": "Saarland University",
     "organization": "",
     "official": true,
@@ -360,7 +360,7 @@
     "girl": false
   },
   {
-    "team_id": "89",
+    "id": "89",
     "name": "Universidad de La Habana",
     "organization": "",
     "official": true,
@@ -368,7 +368,7 @@
     "girl": false
   },
   {
-    "team_id": "111",
+    "id": "111",
     "name": "St. Petersburg ITMO University",
     "organization": "",
     "official": true,
@@ -376,7 +376,7 @@
     "girl": false
   },
   {
-    "team_id": "124",
+    "id": "124",
     "name": "Shanghai Jiao Tong University",
     "organization": "",
     "official": true,
@@ -384,7 +384,7 @@
     "girl": false
   },
   {
-    "team_id": "17",
+    "id": "17",
     "name": "New York University",
     "organization": "",
     "official": true,
@@ -392,7 +392,7 @@
     "girl": false
   },
   {
-    "team_id": "40",
+    "id": "40",
     "name": "University of Hong Kong",
     "organization": "",
     "official": true,
@@ -400,7 +400,7 @@
     "girl": false
   },
   {
-    "team_id": "13",
+    "id": "13",
     "name": "University of Toronto",
     "organization": "",
     "official": true,
@@ -408,7 +408,7 @@
     "girl": false
   },
   {
-    "team_id": "15",
+    "id": "15",
     "name": "University of California Los Angeles",
     "organization": "",
     "official": true,
@@ -416,7 +416,7 @@
     "girl": false
   },
   {
-    "team_id": "68",
+    "id": "68",
     "name": "Jadavpur University, Kolkata",
     "organization": "",
     "official": true,
@@ -424,7 +424,7 @@
     "girl": false
   },
   {
-    "team_id": "14",
+    "id": "14",
     "name": "University of California, Berkeley",
     "organization": "",
     "official": true,
@@ -432,7 +432,7 @@
     "girl": false
   },
   {
-    "team_id": "61",
+    "id": "61",
     "name": "Indian Institute of Technology - Kanpur",
     "organization": "",
     "official": true,
@@ -440,7 +440,7 @@
     "girl": false
   },
   {
-    "team_id": "42",
+    "id": "42",
     "name": "University of Electronic Science and Technology of China",
     "organization": "",
     "official": true,
@@ -448,7 +448,7 @@
     "girl": false
   },
   {
-    "team_id": "97",
+    "id": "97",
     "name": "Universidade Estadual de Campinas",
     "organization": "",
     "official": true,
@@ -456,7 +456,7 @@
     "girl": false
   },
   {
-    "team_id": "113",
+    "id": "113",
     "name": "St. Petersburg Campus of Higher School of Economics",
     "organization": "",
     "official": true,
@@ -464,7 +464,7 @@
     "girl": false
   },
   {
-    "team_id": "46",
+    "id": "46",
     "name": "Nanyang Technological University",
     "organization": "",
     "official": true,
@@ -472,7 +472,7 @@
     "girl": false
   },
   {
-    "team_id": "47",
+    "id": "47",
     "name": "KAIST",
     "organization": "",
     "official": true,
@@ -480,7 +480,7 @@
     "girl": false
   },
   {
-    "team_id": "37",
+    "id": "37",
     "name": "Beihang University",
     "organization": "",
     "official": true,
@@ -488,7 +488,7 @@
     "girl": false
   },
   {
-    "team_id": "104",
+    "id": "104",
     "name": "EAFIT University",
     "organization": "",
     "official": true,
@@ -496,7 +496,7 @@
     "girl": false
   },
   {
-    "team_id": "118",
+    "id": "118",
     "name": "Novosibirsk State University",
     "organization": "",
     "official": true,
@@ -504,7 +504,7 @@
     "girl": false
   },
   {
-    "team_id": "36",
+    "id": "36",
     "name": "Central South University",
     "organization": "",
     "official": true,
@@ -512,7 +512,7 @@
     "girl": false
   },
   {
-    "team_id": "66",
+    "id": "66",
     "name": "Bangladesh University of Engineering and Technology",
     "organization": "",
     "official": true,
@@ -520,7 +520,7 @@
     "girl": false
   },
   {
-    "team_id": "56",
+    "id": "56",
     "name": "University of Science, VNU-HCM",
     "organization": "",
     "official": true,
@@ -528,7 +528,7 @@
     "girl": false
   },
   {
-    "team_id": "39",
+    "id": "39",
     "name": "Hunan University",
     "organization": "",
     "official": true,
@@ -536,7 +536,7 @@
     "girl": false
   },
   {
-    "team_id": "98",
+    "id": "98",
     "name": "Instituto Militar de Engenharia",
     "organization": "",
     "official": true,
@@ -544,7 +544,7 @@
     "girl": false
   },
   {
-    "team_id": "35",
+    "id": "35",
     "name": "Shandong University",
     "organization": "",
     "official": true,
@@ -552,7 +552,7 @@
     "girl": false
   },
   {
-    "team_id": "27",
+    "id": "27",
     "name": "Higher Institute for Applied Sciences and Technology",
     "organization": "",
     "official": true,
@@ -560,7 +560,7 @@
     "girl": false
   },
   {
-    "team_id": "18",
+    "id": "18",
     "name": "The University of Texas at Dallas",
     "organization": "",
     "official": true,
@@ -568,7 +568,7 @@
     "girl": false
   },
   {
-    "team_id": "9",
+    "id": "9",
     "name": "University of California Irvine",
     "organization": "",
     "official": true,
@@ -576,7 +576,7 @@
     "girl": false
   },
   {
-    "team_id": "116",
+    "id": "116",
     "name": "Moscow State University",
     "organization": "",
     "official": true,
@@ -584,7 +584,7 @@
     "girl": false
   },
   {
-    "team_id": "112",
+    "id": "112",
     "name": "Kazakh-British Technical University",
     "organization": "",
     "official": true,
@@ -592,7 +592,7 @@
     "girl": false
   },
   {
-    "team_id": "69",
+    "id": "69",
     "name": "BRAC University",
     "organization": "",
     "official": true,
@@ -600,7 +600,7 @@
     "girl": false
   },
   {
-    "team_id": "127",
+    "id": "127",
     "name": "Universitas Indonesia",
     "organization": "",
     "official": true,
@@ -608,7 +608,7 @@
     "girl": false
   },
   {
-    "team_id": "87",
+    "id": "87",
     "name": "Università di Pisa",
     "organization": "",
     "official": true,
@@ -616,7 +616,7 @@
     "girl": false
   },
   {
-    "team_id": "44",
+    "id": "44",
     "name": "Bina Nusantara University",
     "organization": "",
     "official": true,
@@ -624,7 +624,7 @@
     "girl": false
   },
   {
-    "team_id": "74",
+    "id": "74",
     "name": "Neapolis University Pafos",
     "organization": "",
     "official": true,
@@ -632,7 +632,7 @@
     "girl": false
   },
   {
-    "team_id": "62",
+    "id": "62",
     "name": "Indian Institute of Technology - Kharagpur",
     "organization": "",
     "official": true,
@@ -640,7 +640,7 @@
     "girl": false
   },
   {
-    "team_id": "53",
+    "id": "53",
     "name": "National Tsing Hua University",
     "organization": "",
     "official": true,
@@ -648,7 +648,7 @@
     "girl": false
   },
   {
-    "team_id": "32",
+    "id": "32",
     "name": "Southern University of Science and Technology",
     "organization": "",
     "official": true,
@@ -656,7 +656,7 @@
     "girl": false
   },
   {
-    "team_id": "20",
+    "id": "20",
     "name": "Al-Baath University",
     "organization": "",
     "official": true,
@@ -664,7 +664,7 @@
     "girl": false
   },
   {
-    "team_id": "82",
+    "id": "82",
     "name": "University of Bergen",
     "organization": "",
     "official": true,
@@ -672,7 +672,7 @@
     "girl": false
   },
   {
-    "team_id": "45",
+    "id": "45",
     "name": "Chulalongkorn University",
     "organization": "",
     "official": true,
@@ -680,7 +680,7 @@
     "girl": false
   },
   {
-    "team_id": "63",
+    "id": "63",
     "name": "Indian Institute of Technology - Madras",
     "organization": "",
     "official": true,
@@ -688,7 +688,7 @@
     "girl": false
   },
   {
-    "team_id": "115",
+    "id": "115",
     "name": "Astana IT University",
     "organization": "",
     "official": true,
@@ -696,7 +696,7 @@
     "girl": false
   },
   {
-    "team_id": "129",
+    "id": "129",
     "name": "National Yang Ming Chiao Tung University",
     "organization": "",
     "official": true,
@@ -704,7 +704,7 @@
     "girl": false
   },
   {
-    "team_id": "99",
+    "id": "99",
     "name": "Universidade de Brasília",
     "organization": "",
     "official": true,
@@ -712,7 +712,7 @@
     "girl": false
   },
   {
-    "team_id": "19",
+    "id": "19",
     "name": "Arab Academy for Science, Technology and Maritime Transport - Cairo",
     "organization": "",
     "official": true,
@@ -720,7 +720,7 @@
     "girl": false
   },
   {
-    "team_id": "54",
+    "id": "54",
     "name": "National University of Singapore",
     "organization": "",
     "official": true,
@@ -728,7 +728,7 @@
     "girl": false
   },
   {
-    "team_id": "59",
+    "id": "59",
     "name": "Indian Institute of Technology - Indore",
     "organization": "",
     "official": true,
@@ -736,7 +736,7 @@
     "girl": false
   },
   {
-    "team_id": "114",
+    "id": "114",
     "name": "Nazarbayev University",
     "organization": "",
     "official": true,
@@ -744,7 +744,7 @@
     "girl": false
   },
   {
-    "team_id": "121",
+    "id": "121",
     "name": "International IT University",
     "organization": "",
     "official": true,
@@ -752,7 +752,7 @@
     "girl": false
   },
   {
-    "team_id": "3",
+    "id": "3",
     "name": "Taras Shevchenko National University of Kyiv",
     "organization": "",
     "official": true,
@@ -760,7 +760,7 @@
     "girl": false
   },
   {
-    "team_id": "67",
+    "id": "67",
     "name": "BITS-Pilani, Hyderabad Campus",
     "organization": "",
     "official": true,
@@ -768,7 +768,7 @@
     "girl": false
   },
   {
-    "team_id": "101",
+    "id": "101",
     "name": "Universidad Nacional de Rosario",
     "organization": "",
     "official": true,
@@ -776,7 +776,7 @@
     "girl": false
   },
   {
-    "team_id": "96",
+    "id": "96",
     "name": "Universidade Federal de Minas Gerais",
     "organization": "",
     "official": true,
@@ -784,7 +784,7 @@
     "girl": false
   },
   {
-    "team_id": "71",
+    "id": "71",
     "name": "Birla Institute of Technology and Science, Pilani Campus",
     "organization": "",
     "official": true,
@@ -792,7 +792,7 @@
     "girl": false
   },
   {
-    "team_id": "72",
+    "id": "72",
     "name": "Dhirubhai Ambani Institute of Information and Communication Technology, Gandhinagar",
     "organization": "",
     "official": true,
@@ -800,7 +800,7 @@
     "girl": false
   },
   {
-    "team_id": "64",
+    "id": "64",
     "name": "Indian Institute of Technology - Patna",
     "organization": "",
     "official": true,
@@ -808,7 +808,7 @@
     "girl": false
   },
   {
-    "team_id": "55",
+    "id": "55",
     "name": "University of Engineering and Technology - VNU",
     "organization": "",
     "official": true,
@@ -816,7 +816,7 @@
     "girl": false
   },
   {
-    "team_id": "60",
+    "id": "60",
     "name": "Ghulam Ishaq Khan Institute of Engineering Sciences and Technology",
     "organization": "",
     "official": true,
@@ -824,7 +824,7 @@
     "girl": false
   },
   {
-    "team_id": "95",
+    "id": "95",
     "name": "Universidade Federal do Rio de Janeiro",
     "organization": "",
     "official": true,
@@ -832,7 +832,7 @@
     "girl": false
   },
   {
-    "team_id": "6",
+    "id": "6",
     "name": "University of Maryland",
     "organization": "",
     "official": true,
@@ -840,7 +840,7 @@
     "girl": false
   },
   {
-    "team_id": "125",
+    "id": "125",
     "name": "Carleton College",
     "organization": "",
     "official": true,
@@ -848,7 +848,7 @@
     "girl": false
   },
   {
-    "team_id": "76",
+    "id": "76",
     "name": "University of Bucharest",
     "organization": "",
     "official": true,
@@ -856,7 +856,7 @@
     "girl": false
   },
   {
-    "team_id": "120",
+    "id": "120",
     "name": "National Research Nuclear University MEPhI (Moscow Engineering Physics Institute)",
     "organization": "",
     "official": true,
@@ -864,7 +864,7 @@
     "girl": false
   },
   {
-    "team_id": "117",
+    "id": "117",
     "name": "Belarusian State University of Informatics and Radioelectronics",
     "organization": "",
     "official": true,
@@ -872,7 +872,7 @@
     "girl": false
   },
   {
-    "team_id": "91",
+    "id": "91",
     "name": "Universidad Panamericana Campus Bonaterra",
     "organization": "",
     "official": true,
@@ -880,7 +880,7 @@
     "girl": false
   },
   {
-    "team_id": "123",
+    "id": "123",
     "name": "University of Melbourne",
     "organization": "",
     "official": true,
@@ -888,7 +888,7 @@
     "girl": false
   },
   {
-    "team_id": "90",
+    "id": "90",
     "name": "Universidad de Guanajuato - DCNE",
     "organization": "",
     "official": true,
@@ -896,7 +896,7 @@
     "girl": false
   },
   {
-    "team_id": "94",
+    "id": "94",
     "name": "Universidad de Guadalajara CUCEI",
     "organization": "",
     "official": true,
@@ -904,7 +904,7 @@
     "girl": false
   },
   {
-    "team_id": "106",
+    "id": "106",
     "name": "Universidad Mayor de San Simón",
     "organization": "",
     "official": true,
@@ -912,7 +912,7 @@
     "girl": false
   },
   {
-    "team_id": "28",
+    "id": "28",
     "name": "American University of Beirut",
     "organization": "",
     "official": true,
@@ -920,7 +920,7 @@
     "girl": false
   },
   {
-    "team_id": "23",
+    "id": "23",
     "name": "German University in Cairo",
     "organization": "",
     "official": true,
@@ -928,7 +928,7 @@
     "girl": false
   },
   {
-    "team_id": "22",
+    "id": "22",
     "name": "Damascus University",
     "organization": "",
     "official": true,
@@ -936,7 +936,7 @@
     "girl": false
   },
   {
-    "team_id": "48",
+    "id": "48",
     "name": "Soongsil University",
     "organization": "",
     "official": true,
@@ -944,7 +944,7 @@
     "girl": false
   },
   {
-    "team_id": "29",
+    "id": "29",
     "name": "Assiut University",
     "organization": "",
     "official": true,
@@ -952,7 +952,7 @@
     "girl": false
   },
   {
-    "team_id": "92",
+    "id": "92",
     "name": "Facultad de Ciencias-Universidad Nacional Autónoma de México",
     "organization": "",
     "official": true,
@@ -960,7 +960,7 @@
     "girl": false
   },
   {
-    "team_id": "21",
+    "id": "21",
     "name": "Ain Shams University - Faculty of Computer and Information Sciences",
     "organization": "",
     "official": true,
@@ -968,7 +968,7 @@
     "girl": false
   },
   {
-    "team_id": "25",
+    "id": "25",
     "name": "Syrian Virtual University",
     "organization": "",
     "official": true,
@@ -976,7 +976,7 @@
     "girl": false
   },
   {
-    "team_id": "30",
+    "id": "30",
     "name": "Jordan University of Science and Technology",
     "organization": "",
     "official": true,
@@ -984,7 +984,7 @@
     "girl": false
   },
   {
-    "team_id": "57",
+    "id": "57",
     "name": "University of Dhaka",
     "organization": "",
     "official": true,
@@ -992,7 +992,7 @@
     "girl": false
   },
   {
-    "team_id": "65",
+    "id": "65",
     "name": "Indian Institute Of Technology Jodhpur",
     "organization": "",
     "official": true,
@@ -1000,7 +1000,7 @@
     "girl": false
   },
   {
-    "team_id": "24",
+    "id": "24",
     "name": "Cairo University - Faculty of Computers and Artificial Intelligence",
     "organization": "",
     "official": true,
@@ -1008,7 +1008,7 @@
     "girl": false
   },
   {
-    "team_id": "105",
+    "id": "105",
     "name": "Universidad de Costa Rica",
     "organization": "",
     "official": true,
@@ -1016,7 +1016,7 @@
     "girl": false
   },
   {
-    "team_id": "103",
+    "id": "103",
     "name": "Universidad Nacional de Colombia - Bogotá",
     "organization": "",
     "official": true,
@@ -1024,7 +1024,7 @@
     "girl": false
   },
   {
-    "team_id": "26",
+    "id": "26",
     "name": "Aleppo University",
     "organization": "",
     "official": true,
@@ -1032,7 +1032,7 @@
     "girl": false
   },
   {
-    "team_id": "93",
+    "id": "93",
     "name": "Escuela Superior De Computo Instituto Politecnico Nacional",
     "organization": "",
     "official": true,

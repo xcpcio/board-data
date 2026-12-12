@@ -1,6 +1,6 @@
 [
   {
-    "team_id": "3000202403310129",
+    "id": "3000202403310129",
     "name": "三条可怜（夏季限定）",
     "organization": "安徽大学",
     "members": [
@@ -13,7 +13,7 @@
     "girl": false
   },
   {
-    "team_id": "3000202403310128",
+    "id": "3000202403310128",
     "name": "思路打开",
     "organization": "北京大学",
     "members": [
@@ -26,7 +26,7 @@
     "girl": false
   },
   {
-    "team_id": "3000202403310127",
+    "id": "3000202403310127",
     "name": "摆烂人",
     "organization": "北京大学",
     "members": [
@@ -39,7 +39,7 @@
     "girl": false
   },
   {
-    "team_id": "3000202403310126",
+    "id": "3000202403310126",
     "name": "口嗨战神",
     "organization": "北京航空航天大学",
     "members": [
@@ -52,7 +52,7 @@
     "girl": false
   },
   {
-    "team_id": "3000202403310125",
+    "id": "3000202403310125",
     "name": "羊羊羊",
     "organization": "北京交通大学",
     "members": [
@@ -65,7 +65,7 @@
     "girl": false
   },
   {
-    "team_id": "3000202403310124",
+    "id": "3000202403310124",
     "name": "阿夸滑滑蛋喝冰红茶",
     "organization": "北京理工大学",
     "members": [
@@ -78,7 +78,7 @@
     "girl": false
   },
   {
-    "team_id": "3000202403310123",
+    "id": "3000202403310123",
     "name": "ddl战神",
     "organization": "北京理工大学",
     "members": [
@@ -91,7 +91,7 @@
     "girl": false
   },
   {
-    "team_id": "3000202403310122",
+    "id": "3000202403310122",
     "name": "星火燎原",
     "organization": "北京理工大学珠海学院",
     "members": [
@@ -104,7 +104,7 @@
     "girl": false
   },
   {
-    "team_id": "3000202403310121",
+    "id": "3000202403310121",
     "name": "我们差点就要拿到优胜奖了不是吗",
     "organization": "北京林业大学",
     "members": [
@@ -117,7 +117,7 @@
     "girl": false
   },
   {
-    "team_id": "3000202403310120",
+    "id": "3000202403310120",
     "name": "苹果狗",
     "organization": "北京师范大学",
     "members": [
@@ -130,7 +130,7 @@
     "girl": false
   },
   {
-    "team_id": "3000202403310119",
+    "id": "3000202403310119",
     "name": "暂时不能给你明确的队名",
     "organization": "北京邮电大学",
     "members": [
@@ -143,7 +143,7 @@
     "girl": false
   },
   {
-    "team_id": "3000202403310118",
+    "id": "3000202403310118",
     "name": "关注带工喵，关注带工谢谢喵(≧^.^≦)",
     "organization": "大连理工大学",
     "members": [
@@ -156,7 +156,7 @@
     "girl": false
   },
   {
-    "team_id": "3000202403310117",
+    "id": "3000202403310117",
     "name": "UESTC_Host_WiFi",
     "organization": "电子科技大学",
     "members": [
@@ -169,7 +169,7 @@
     "girl": false
   },
   {
-    "team_id": "3000202403310116",
+    "id": "3000202403310116",
     "name": "东北大学_天狐座",
     "organization": "东北大学",
     "members": [
@@ -182,7 +182,7 @@
     "girl": false
   },
   {
-    "team_id": "3000202403310115",
+    "id": "3000202403310115",
     "name": "小饼卷大葱",
     "organization": "东北大学秦皇岛分校",
     "members": [
@@ -195,7 +195,7 @@
     "girl": false
   },
   {
-    "team_id": "3000202403310114",
+    "id": "3000202403310114",
     "name": "No,Thank You!",
     "organization": "东北电力大学",
     "members": [
@@ -208,7 +208,7 @@
     "girl": false
   },
   {
-    "team_id": "3000202403310113",
+    "id": "3000202403310113",
     "name": "灵魂之汁，浇给～",
     "organization": "东北农业大学",
     "members": [
@@ -221,7 +221,7 @@
     "girl": false
   },
   {
-    "team_id": "3000202403310112",
+    "id": "3000202403310112",
     "name": "运行错误",
     "organization": "东北师范大学",
     "members": [
@@ -234,7 +234,7 @@
     "girl": false
   },
   {
-    "team_id": "3000202403310110",
+    "id": "3000202403310110",
     "name": "Biri不可视境界线Biri",
     "organization": "东华大学",
     "members": [
@@ -247,7 +247,7 @@
     "girl": false
   },
   {
-    "team_id": "3000202403310109",
+    "id": "3000202403310109",
     "name": "不休独舞",
     "organization": "东南大学",
     "members": [
@@ -260,7 +260,7 @@
     "girl": false
   },
   {
-    "team_id": "3000202403310108",
+    "id": "3000202403310108",
     "name": "何物朝向死亡",
     "organization": "福州大学",
     "members": [
@@ -273,7 +273,7 @@
     "girl": false
   },
   {
-    "team_id": "3000202403310107",
+    "id": "3000202403310107",
     "name": "再多一眼看一眼就会 AC",
     "organization": "复旦大学",
     "members": [
@@ -286,7 +286,7 @@
     "girl": false
   },
   {
-    "team_id": "3000202403310106",
+    "id": "3000202403310106",
     "name": "有密码",
     "organization": "复旦大学",
     "members": [
@@ -299,7 +299,7 @@
     "girl": false
   },
   {
-    "team_id": "3000202403310105",
+    "id": "3000202403310105",
     "name": "绿豆沙",
     "organization": "广东工业大学",
     "members": [
@@ -312,7 +312,7 @@
     "girl": false
   },
   {
-    "team_id": "3000202403310104",
+    "id": "3000202403310104",
     "name": "彼岸之约",
     "organization": "广东工业大学揭阳校区",
     "members": [
@@ -325,7 +325,7 @@
     "girl": false
   },
   {
-    "team_id": "3000202403310103",
+    "id": "3000202403310103",
     "name": "无名之辈",
     "organization": "桂林电子科技大学",
     "members": [
@@ -338,7 +338,7 @@
     "girl": false
   },
   {
-    "team_id": "3000202403310102",
+    "id": "3000202403310102",
     "name": "自然选择号",
     "organization": "国防科技大学",
     "members": [
@@ -351,7 +351,7 @@
     "girl": false
   },
   {
-    "team_id": "3000202403310101",
+    "id": "3000202403310101",
     "name": "奇怪队名gkd",
     "organization": "哈尔滨工程大学",
     "members": [
@@ -364,7 +364,7 @@
     "girl": false
   },
   {
-    "team_id": "3000202403310100",
+    "id": "3000202403310100",
     "name": "三只虾头蝻",
     "organization": "哈尔滨工业大学",
     "members": [
@@ -377,7 +377,7 @@
     "girl": false
   },
   {
-    "team_id": "3000202403310099",
+    "id": "3000202403310099",
     "name": "月间天路",
     "organization": "哈尔滨工业大学",
     "members": [
@@ -390,7 +390,7 @@
     "girl": false
   },
   {
-    "team_id": "3000202403310098",
+    "id": "3000202403310098",
     "name": "猫猫骗分跑路",
     "organization": "哈尔滨工业大学（深圳）",
     "members": [
@@ -403,7 +403,7 @@
     "girl": false
   },
   {
-    "team_id": "3000202403310097",
+    "id": "3000202403310097",
     "name": "帅比队长再次征婚QQ2216541094",
     "organization": "哈尔滨工业大学（威海）",
     "members": [
@@ -416,7 +416,7 @@
     "girl": false
   },
   {
-    "team_id": "3000202403310096",
+    "id": "3000202403310096",
     "name": "哈理工02队CD",
     "organization": "哈尔滨理工大学",
     "members": [
@@ -429,7 +429,7 @@
     "girl": false
   },
   {
-    "team_id": "3000202403310095",
+    "id": "3000202403310095",
     "name": "哈商大先行者",
     "organization": "哈尔滨商业大学",
     "members": [
@@ -442,7 +442,7 @@
     "girl": false
   },
   {
-    "team_id": "3000202403310094",
+    "id": "3000202403310094",
     "name": "对称起源",
     "organization": "杭州电子科技大学",
     "members": [
@@ -455,7 +455,7 @@
     "girl": false
   },
   {
-    "team_id": "3000202403310093",
+    "id": "3000202403310093",
     "name": "Slayers Come",
     "organization": "杭州电子科技大学",
     "members": [
@@ -468,7 +468,7 @@
     "girl": false
   },
   {
-    "team_id": "3000202403310092",
+    "id": "3000202403310092",
     "name": "清蒸狮子头",
     "organization": "杭州电子科技大学信息工程学院",
     "members": [
@@ -481,7 +481,7 @@
     "girl": false
   },
   {
-    "team_id": "3000202403310091",
+    "id": "3000202403310091",
     "name": "我的ACM铁牌物语果然有问题",
     "organization": "河海大学",
     "members": [
@@ -494,7 +494,7 @@
     "girl": false
   },
   {
-    "team_id": "3000202403310090",
+    "id": "3000202403310090",
     "name": "不搞抽象",
     "organization": "河南农业大学",
     "members": [
@@ -507,7 +507,7 @@
     "girl": false
   },
   {
-    "team_id": "3000202403310089",
+    "id": "3000202403310089",
     "name": "无留意",
     "organization": "衡阳师范学院",
     "members": [
@@ -520,7 +520,7 @@
     "girl": false
   },
   {
-    "team_id": "3000202403310088",
+    "id": "3000202403310088",
     "name": "队里有神，但是原神",
     "organization": "湖北工业大学",
     "members": [
@@ -533,7 +533,7 @@
     "girl": false
   },
   {
-    "team_id": "3000202403310087",
+    "id": "3000202403310087",
     "name": "金色传说",
     "organization": "湖南大学",
     "members": [
@@ -546,7 +546,7 @@
     "girl": false
   },
   {
-    "team_id": "3000202403310086",
+    "id": "3000202403310086",
     "name": "好久不见",
     "organization": "湖南理工学院",
     "members": [
@@ -559,7 +559,7 @@
     "girl": false
   },
   {
-    "team_id": "3000202403310085",
+    "id": "3000202403310085",
     "name": "师大之星",
     "organization": "湖南师范大学",
     "members": [
@@ -572,7 +572,7 @@
     "girl": false
   },
   {
-    "team_id": "3000202403310084",
+    "id": "3000202403310084",
     "name": "狂点技能树",
     "organization": "湖南文理学院",
     "members": [
@@ -585,7 +585,7 @@
     "girl": false
   },
   {
-    "team_id": "3000202403310083",
+    "id": "3000202403310083",
     "name": "SEI1",
     "organization": "华东师范大学",
     "members": [
@@ -598,7 +598,7 @@
     "girl": false
   },
   {
-    "team_id": "3000202403310082",
+    "id": "3000202403310082",
     "name": "某不科学的AC",
     "organization": "华南理工大学",
     "members": [
@@ -611,7 +611,7 @@
     "girl": false
   },
   {
-    "team_id": "3000202403310081",
+    "id": "3000202403310081",
     "name": "红日初升",
     "organization": "华侨大学",
     "members": [
@@ -624,7 +624,7 @@
     "girl": false
   },
   {
-    "team_id": "3000202403310080",
+    "id": "3000202403310080",
     "name": "双爸扶",
     "organization": "华中科技大学",
     "members": [
@@ -637,7 +637,7 @@
     "girl": false
   },
   {
-    "team_id": "3000202403310079",
+    "id": "3000202403310079",
     "name": "小鲤鱼历险记",
     "organization": "华中科技大学",
     "members": [
@@ -650,7 +650,7 @@
     "girl": false
   },
   {
-    "team_id": "3000202403310078",
+    "id": "3000202403310078",
     "name": "热辣滚烫",
     "organization": "华中师范大学",
     "members": [
@@ -663,7 +663,7 @@
     "girl": false
   },
   {
-    "team_id": "3000202403310077",
+    "id": "3000202403310077",
     "name": "Nan 上加 Nan",
     "organization": "吉林大学",
     "members": [
@@ -676,7 +676,7 @@
     "girl": false
   },
   {
-    "team_id": "3000202403310075",
+    "id": "3000202403310075",
     "name": "三人四级怒砍800+",
     "organization": "吉首大学",
     "members": [
@@ -689,7 +689,7 @@
     "girl": false
   },
   {
-    "team_id": "3000202403310074",
+    "id": "3000202403310074",
     "name": "抱歉，这没有集美",
     "organization": "集美大学",
     "members": [
@@ -702,7 +702,7 @@
     "girl": false
   },
   {
-    "team_id": "3000202403310073",
+    "id": "3000202403310073",
     "name": "樱之重生",
     "organization": "济南大学",
     "members": [
@@ -715,7 +715,7 @@
     "girl": false
   },
   {
-    "team_id": "3000202403310072",
+    "id": "3000202403310072",
     "name": "ero automaton",
     "organization": "江西师范大学",
     "members": [
@@ -728,7 +728,7 @@
     "girl": false
   },
   {
-    "team_id": "3000202403310071",
+    "id": "3000202403310071",
     "name": "哥，我真的不想打铁了",
     "organization": "金华职业技术学院",
     "members": [
@@ -741,7 +741,7 @@
     "girl": false
   },
   {
-    "team_id": "3000202403310070",
+    "id": "3000202403310070",
     "name": "队长四级没过",
     "organization": "金华职业技术学院",
     "members": [
@@ -754,7 +754,7 @@
     "girl": false
   },
   {
-    "team_id": "3000202403310069",
+    "id": "3000202403310069",
     "name": "三位一体",
     "organization": "辽宁大学",
     "members": [
@@ -767,7 +767,7 @@
     "girl": false
   },
   {
-    "team_id": "3000202403310068",
+    "id": "3000202403310068",
     "name": "最后的倔强",
     "organization": "南昌大学",
     "members": [
@@ -780,7 +780,7 @@
     "girl": false
   },
   {
-    "team_id": "3000202403310067",
+    "id": "3000202403310067",
     "name": "小八是最可爱的宝宝队不队",
     "organization": "南昌理工学院",
     "members": [
@@ -793,7 +793,7 @@
     "girl": false
   },
   {
-    "team_id": "3000202403310066",
+    "id": "3000202403310066",
     "name": "我都写程序了你就让让我吧",
     "organization": "南方科技大学",
     "members": [
@@ -806,7 +806,7 @@
     "girl": false
   },
   {
-    "team_id": "3000202403310065",
+    "id": "3000202403310065",
     "name": "南方科技大学-赫尔辛基",
     "organization": "南方科技大学",
     "members": [
@@ -819,7 +819,7 @@
     "girl": false
   },
   {
-    "team_id": "3000202403310064",
+    "id": "3000202403310064",
     "name": "平流层",
     "organization": "南京大学",
     "members": [
@@ -832,7 +832,7 @@
     "girl": false
   },
   {
-    "team_id": "3000202403310063",
+    "id": "3000202403310063",
     "name": "After Image",
     "organization": "南京大学",
     "members": [
@@ -845,7 +845,7 @@
     "girl": false
   },
   {
-    "team_id": "3000202403310062",
+    "id": "3000202403310062",
     "name": "错误",
     "organization": "南京航空航天大学",
     "members": [
@@ -858,7 +858,7 @@
     "girl": false
   },
   {
-    "team_id": "3000202403310061",
+    "id": "3000202403310061",
     "name": "帮帮我，鲍汁锅先生",
     "organization": "南京理工大学",
     "members": [
@@ -871,7 +871,7 @@
     "girl": false
   },
   {
-    "team_id": "3000202403310060",
+    "id": "3000202403310060",
     "name": "牧濑红莉栖",
     "organization": "南京信息工程大学",
     "members": [
@@ -884,7 +884,7 @@
     "girl": false
   },
   {
-    "team_id": "3000202403310059",
+    "id": "3000202403310059",
     "name": "Cirtrus",
     "organization": "南京邮电大学",
     "members": [
@@ -897,7 +897,7 @@
     "girl": false
   },
   {
-    "team_id": "3000202403310058",
+    "id": "3000202403310058",
     "name": "强基计划我爱你",
     "organization": "南开大学",
     "members": [
@@ -910,7 +910,7 @@
     "girl": false
   },
   {
-    "team_id": "3000202403310057",
+    "id": "3000202403310057",
     "name": "水仙十字结社",
     "organization": "宁波大学",
     "members": [
@@ -923,7 +923,7 @@
     "girl": false
   },
   {
-    "team_id": "3000202403310056",
+    "id": "3000202403310056",
     "name": "你不能拿我们和那些本科队伍比",
     "organization": "宁波职业技术学院",
     "members": [
@@ -936,7 +936,7 @@
     "girl": false
   },
   {
-    "team_id": "3000202403310055",
+    "id": "3000202403310055",
     "name": "嗷呜呜",
     "organization": "清华大学",
     "members": [
@@ -949,7 +949,7 @@
     "girl": false
   },
   {
-    "team_id": "3000202403310054",
+    "id": "3000202403310054",
     "name": "world.search(you);",
     "organization": "清华大学",
     "members": [
@@ -962,7 +962,7 @@
     "girl": false
   },
   {
-    "team_id": "3000202403310053",
+    "id": "3000202403310053",
     "name": "一路向北",
     "organization": "清华大学",
     "members": [
@@ -975,7 +975,7 @@
     "girl": false
   },
   {
-    "team_id": "3000202403310052",
+    "id": "3000202403310052",
     "name": "点分治分点",
     "organization": "厦门大学",
     "members": [
@@ -988,7 +988,7 @@
     "girl": false
   },
   {
-    "team_id": "3000202403310051",
+    "id": "3000202403310051",
     "name": "世伊鸾涧渊",
     "organization": "山东大学",
     "members": [
@@ -1001,7 +1001,7 @@
     "girl": false
   },
   {
-    "team_id": "3000202403310050",
+    "id": "3000202403310050",
     "name": "银色子弹",
     "organization": "上海交通大学",
     "members": [
@@ -1014,7 +1014,7 @@
     "girl": false
   },
   {
-    "team_id": "3000202403310049",
+    "id": "3000202403310049",
     "name": "柳",
     "organization": "上海交通大学",
     "members": [
@@ -1027,7 +1027,7 @@
     "girl": false
   },
   {
-    "team_id": "3000202403310048",
+    "id": "3000202403310048",
     "name": "星が降るユメ",
     "organization": "深圳大学",
     "members": [
@@ -1040,7 +1040,7 @@
     "girl": false
   },
   {
-    "team_id": "3000202403310047",
+    "id": "3000202403310047",
     "name": "SZTU_小呆猫猫",
     "organization": "深圳技术大学",
     "members": [
@@ -1053,7 +1053,7 @@
     "girl": false
   },
   {
-    "team_id": "3000202403310046",
+    "id": "3000202403310046",
     "name": "难题肉搏小队",
     "organization": "四川大学",
     "members": [
@@ -1066,7 +1066,7 @@
     "girl": false
   },
   {
-    "team_id": "3000202403310045",
+    "id": "3000202403310045",
     "name": "Ariadne",
     "organization": "苏州大学",
     "members": [
@@ -1079,7 +1079,7 @@
     "girl": false
   },
   {
-    "team_id": "3000202403310044",
+    "id": "3000202403310044",
     "name": "沧浪之水--为梦而战",
     "organization": "台州学院",
     "members": [
@@ -1092,7 +1092,7 @@
     "girl": false
   },
   {
-    "team_id": "3000202403310043",
+    "id": "3000202403310043",
     "name": "吃黄瓜要趁绿",
     "organization": "太原理工大学",
     "members": [
@@ -1105,7 +1105,7 @@
     "girl": false
   },
   {
-    "team_id": "3000202403310042",
+    "id": "3000202403310042",
     "name": "天津大学",
     "organization": "天津大学",
     "members": [
@@ -1118,7 +1118,7 @@
     "girl": false
   },
   {
-    "team_id": "3000202403310041",
+    "id": "3000202403310041",
     "name": "本来挺喜欢ACM的",
     "organization": "同济大学",
     "members": [
@@ -1131,7 +1131,7 @@
     "girl": false
   },
   {
-    "team_id": "3000202403310040",
+    "id": "3000202403310040",
     "name": "车里雅宾斯克研究所",
     "organization": "武汉大学",
     "members": [
@@ -1144,7 +1144,7 @@
     "girl": false
   },
   {
-    "team_id": "3000202403310039",
+    "id": "3000202403310039",
     "name": "机械降神",
     "organization": "武汉理工大学",
     "members": [
@@ -1157,7 +1157,7 @@
     "girl": false
   },
   {
-    "team_id": "3000202403310038",
+    "id": "3000202403310038",
     "name": "﻿来成都旅游",
     "organization": "武汉职业技术学院",
     "members": [
@@ -1170,7 +1170,7 @@
     "girl": false
   },
   {
-    "team_id": "3000202403310037",
+    "id": "3000202403310037",
     "name": "喵喵喵",
     "organization": "西安电子科技大学",
     "members": [
@@ -1183,7 +1183,7 @@
     "girl": false
   },
   {
-    "team_id": "3000202403310036",
+    "id": "3000202403310036",
     "name": "唐人",
     "organization": "西安交通大学",
     "members": [
@@ -1196,7 +1196,7 @@
     "girl": false
   },
   {
-    "team_id": "3000202403310035",
+    "id": "3000202403310035",
     "name": "诀别之旅",
     "organization": "西北农林科技大学",
     "members": [
@@ -1209,7 +1209,7 @@
     "girl": false
   },
   {
-    "team_id": "3000202403310034",
+    "id": "3000202403310034",
     "name": "旅行者",
     "organization": "西南财经大学",
     "members": [
@@ -1222,7 +1222,7 @@
     "girl": false
   },
   {
-    "team_id": "3000202403310033",
+    "id": "3000202403310033",
     "name": "公主殿下护卫队",
     "organization": "西南交通大学",
     "members": [
@@ -1235,7 +1235,7 @@
     "girl": false
   },
   {
-    "team_id": "3000202403310032",
+    "id": "3000202403310032",
     "name": "导师叫我们来打比赛",
     "organization": "香港城市大学",
     "members": [
@@ -1248,7 +1248,7 @@
     "girl": false
   },
   {
-    "team_id": "3000202403310031",
+    "id": "3000202403310031",
     "name": "建设美好香港科技大学广州",
     "organization": "香港科技大学（广州）",
     "members": [
@@ -1261,7 +1261,7 @@
     "girl": false
   },
   {
-    "team_id": "3000202403310028",
+    "id": "3000202403310028",
     "name": "维度待定",
     "organization": "香港中文大学（深圳）",
     "members": [
@@ -1274,7 +1274,7 @@
     "girl": false
   },
   {
-    "team_id": "3000202403310030",
+    "id": "3000202403310030",
     "name": "参宿一",
     "organization": "湘潭大学",
     "members": [
@@ -1287,7 +1287,7 @@
     "girl": false
   },
   {
-    "team_id": "3000202403310029",
+    "id": "3000202403310029",
     "name": "塔山之巅",
     "organization": "燕山大学",
     "members": [
@@ -1300,7 +1300,7 @@
     "girl": false
   },
   {
-    "team_id": "3000202403310027",
+    "id": "3000202403310027",
     "name": "干饭第一名",
     "organization": "长沙理工大学",
     "members": [
@@ -1313,7 +1313,7 @@
     "girl": false
   },
   {
-    "team_id": "3000202403310026",
+    "id": "3000202403310026",
     "name": "最后一舞",
     "organization": "长沙学院",
     "members": [
@@ -1326,7 +1326,7 @@
     "girl": false
   },
   {
-    "team_id": "3000202403310023",
+    "id": "3000202403310023",
     "name": "星辰雨",
     "organization": "浙大城市学院",
     "members": [
@@ -1339,7 +1339,7 @@
     "girl": false
   },
   {
-    "team_id": "3000202403310025",
+    "id": "3000202403310025",
     "name": "Vengeful Spirit",
     "organization": "浙江大学",
     "members": [
@@ -1352,7 +1352,7 @@
     "girl": false
   },
   {
-    "team_id": "3000202403310024",
+    "id": "3000202403310024",
     "name": "Delay for five minutes",
     "organization": "浙江大学",
     "members": [
@@ -1365,7 +1365,7 @@
     "girl": false
   },
   {
-    "team_id": "3000202403310022",
+    "id": "3000202403310022",
     "name": "Plenty of Penalty",
     "organization": "浙江大学",
     "members": [
@@ -1378,7 +1378,7 @@
     "girl": false
   },
   {
-    "team_id": "3000202403310021",
+    "id": "3000202403310021",
     "name": "猫猫火锅",
     "organization": "浙江工商大学",
     "members": [
@@ -1391,7 +1391,7 @@
     "girl": false
   },
   {
-    "team_id": "3000202403310018",
+    "id": "3000202403310018",
     "name": "ZJUT1",
     "organization": "浙江工业大学",
     "members": [
@@ -1404,7 +1404,7 @@
     "girl": false
   },
   {
-    "team_id": "3000202403310020",
+    "id": "3000202403310020",
     "name": "爆米花的花语是看电影的时候不要说话",
     "organization": "浙江工业职业技术学院",
     "members": [
@@ -1417,7 +1417,7 @@
     "girl": false
   },
   {
-    "team_id": "3000202403310019",
+    "id": "3000202403310019",
     "name": "步步通",
     "organization": "浙江工业职业技术学院",
     "members": [
@@ -1430,7 +1430,7 @@
     "girl": false
   },
   {
-    "team_id": "3000202403310017",
+    "id": "3000202403310017",
     "name": "机电8队",
     "organization": "浙江机电职业技术学院",
     "members": [
@@ -1443,7 +1443,7 @@
     "girl": false
   },
   {
-    "team_id": "3000202403310016",
+    "id": "3000202403310016",
     "name": "巴拉知道如何应队",
     "organization": "浙江金融职业学院",
     "members": [
@@ -1456,7 +1456,7 @@
     "girl": false
   },
   {
-    "team_id": "3000202403310014",
+    "id": "3000202403310014",
     "name": "谢幕",
     "organization": "浙江警官职业学院",
     "members": [
@@ -1469,7 +1469,7 @@
     "girl": false
   },
   {
-    "team_id": "3000202403310013",
+    "id": "3000202403310013",
     "name": "浙理一队",
     "organization": "浙江理工大学",
     "members": [
@@ -1482,7 +1482,7 @@
     "girl": false
   },
   {
-    "team_id": "3000202403310015",
+    "id": "3000202403310015",
     "name": "ZJNU_7队",
     "organization": "浙江师范大学",
     "members": [
@@ -1495,7 +1495,7 @@
     "girl": false
   },
   {
-    "team_id": "3000202403310012",
+    "id": "3000202403310012",
     "name": "MikuFans",
     "organization": "浙江万里学院",
     "members": [
@@ -1508,7 +1508,7 @@
     "girl": false
   },
   {
-    "team_id": "3000202403310011",
+    "id": "3000202403310011",
     "name": "育英10086队",
     "organization": "浙江育英职业技术学院",
     "members": [
@@ -1521,7 +1521,7 @@
     "girl": false
   },
   {
-    "team_id": "3000202403310009",
+    "id": "3000202403310009",
     "name": "兄弟你好香",
     "organization": "郑州大学",
     "members": [
@@ -1534,7 +1534,7 @@
     "girl": false
   },
   {
-    "team_id": "3000202403310008",
+    "id": "3000202403310008",
     "name": "VP Master",
     "organization": "郑州轻工业大学",
     "members": [
@@ -1547,7 +1547,7 @@
     "girl": false
   },
   {
-    "team_id": "3000202403310010",
+    "id": "3000202403310010",
     "name": "来只daix",
     "organization": "中北大学",
     "members": [
@@ -1560,7 +1560,7 @@
     "girl": false
   },
   {
-    "team_id": "3000202403310007",
+    "id": "3000202403310007",
     "name": "我不想加入Ranking俯冲",
     "organization": "中国计量大学",
     "members": [
@@ -1573,7 +1573,7 @@
     "girl": false
   },
   {
-    "team_id": "3000202403310006",
+    "id": "3000202403310006",
     "name": "果壳挂科王",
     "organization": "中国科学院大学",
     "members": [
@@ -1586,7 +1586,7 @@
     "girl": false
   },
   {
-    "team_id": "3000202403310005",
+    "id": "3000202403310005",
     "name": "千帆星河",
     "organization": "中南大学",
     "members": [
@@ -1599,7 +1599,7 @@
     "girl": false
   },
   {
-    "team_id": "3000202403310001",
+    "id": "3000202403310001",
     "name": "中山大学_破晓之旅",
     "organization": "中山大学",
     "members": [
@@ -1612,7 +1612,7 @@
     "girl": false
   },
   {
-    "team_id": "3000202403310004",
+    "id": "3000202403310004",
     "name": "菜也不练",
     "organization": "重庆大学",
     "members": [
@@ -1625,7 +1625,7 @@
     "girl": false
   },
   {
-    "team_id": "3000202403310003",
+    "id": "3000202403310003",
     "name": "君与彼CCPC与彼CCPC之恋",
     "organization": "重庆邮电大学",
     "members": [
@@ -1638,7 +1638,7 @@
     "girl": false
   },
   {
-    "team_id": "3000202403310002",
+    "id": "3000202403310002",
     "name": "神里绫华",
     "organization": "周口师范学院",
     "members": [
@@ -1651,7 +1651,7 @@
     "girl": false
   },
   {
-    "team_id": "3000202403310076",
+    "id": "3000202403310076",
     "name": "一汽先锋",
     "organization": "吉林大学",
     "members": [
@@ -1664,7 +1664,7 @@
     "girl": false
   },
   {
-    "team_id": "3000202403310111",
+    "id": "3000202403310111",
     "name": "红旗精英",
     "organization": "东北师范大学",
     "members": [
