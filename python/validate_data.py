@@ -3,6 +3,7 @@
 
 from __future__ import annotations
 
+import difflib
 import json
 import os
 import re
@@ -13,9 +14,9 @@ from pathlib import Path
 from typing import Iterable
 
 import click
-from pydantic import BaseModel, ValidationError
-from utils import json_input
-from xcpcio.types import Contest, Organizations, SeatMap, Submissions, Teams
+import xcpcio.types as xcpcio_types
+from pydantic import BaseModel, ConfigDict, RootModel, ValidationError
+from xcpcio.types import Contest, Organizations, SeatMap, Submission, Submissions, Team, Teams
 
 Model = type[BaseModel]
 Location = tuple[int | str, ...]
@@ -26,6 +27,50 @@ TARGETS: dict[str, Model] = {
     "team.json": Teams,
     "seat_map.json": SeatMap,
     "organizations.json": Organizations,
+}
+
+# Pydantic ignores unknown fields by default, so a misspelled key such as
+# "offical" would silently disappear. The validator rebuilds the models with
+# extra="allow" (see enable_extra_collection) and fails on any key that is not
+# a model field.
+#
+# The entries below are keys that the TypeScript implementation understands
+# (or that older data uses) but the Python models do not declare yet. Keep the
+# list explicit: it is the place to look when a new key appears, while a typo
+# still fails validation.
+# TODO: drop the legacy entries once xcpcio's Python models match the TS models.
+ALLOWED_EXTRA_FIELDS: dict[type[BaseModel], frozenset[str]] = {
+    Contest: frozenset(
+        {
+            "problem_quantity",  # superseded by problems/problem_id, still present in old configs
+            "link",  # legacy metadata, not consumed by the board
+        }
+    ),
+    Team: frozenset(
+        {
+            # legacy aliases normalised by @xcpcio/core createTeam()
+            "team_id",
+            "team_name",
+            "official",
+            "unofficial",
+            "girl",
+            "coach",
+            # contest-specific boolean flags normalised into `group`
+            "undergraduate",
+            "vocational",
+            "junior",
+            "xiangtan",
+            "jiangsu",
+            "invite",
+            "group_a",
+            "group_b",
+            "xx",
+            "highschool",
+            "gaozhi",
+            "girls",
+        }
+    ),
+    Submission: frozenset({"submission_id"}),
 }
 
 
@@ -162,6 +207,105 @@ def get_error_line(location: Location, path_lines: dict[Location, int]) -> int |
     return None
 
 
+_extra_collection_enabled = False
+
+
+def enable_extra_collection() -> None:
+    """Make Pydantic keep unknown keys in ``model_extra`` instead of dropping them.
+
+    Only models defined in ``xcpcio.types`` are rebuilt, and only in the
+    current process; the stored data and the board app are unaffected.
+    """
+    global _extra_collection_enabled
+    if _extra_collection_enabled:
+        return
+
+    models: list[type[BaseModel]] = []
+    for model in vars(xcpcio_types).values():
+        if (
+            isinstance(model, type)
+            and issubclass(model, BaseModel)
+            and model.__module__ == "xcpcio.types"
+            and model not in models
+        ):
+            models.append(model)
+
+    for model in models:
+        model.model_config = ConfigDict(**{**model.model_config, "extra": "allow"})
+    # A parent schema caches the schema of its children, so a single pass can
+    # rebuild a child after the parent already captured the old (extra="ignore")
+    # version. The model nesting in xcpcio.types is at most three levels deep,
+    # so three passes make the order irrelevant.
+    for _ in range(3):
+        for model in models:
+            model.model_rebuild(force=True)
+
+    _extra_collection_enabled = True
+
+
+def iter_extra_fields(value: object, location: Location = ()) -> Iterable[tuple[BaseModel, Location]]:
+    """Yield ``(owner_model, location)`` for every key kept in ``model_extra``."""
+    if isinstance(value, RootModel):
+        yield from iter_extra_fields(value.root, location)
+    elif isinstance(value, BaseModel):
+        for key in value.model_extra or ():
+            yield value, (*location, key)
+        for key, child in value:
+            yield from iter_extra_fields(child, (*location, key))
+    elif isinstance(value, list):
+        for index, child in enumerate(value):
+            yield from iter_extra_fields(child, (*location, index))
+    elif isinstance(value, dict):
+        for key, child in value.items():
+            yield from iter_extra_fields(child, (*location, key))
+
+
+def unknown_field_message(owner: BaseModel, key: str) -> str:
+    suggestions = difflib.get_close_matches(key, type(owner).model_fields, n=1, cutoff=0.6)
+    if suggestions:
+        return f'unknown field "{key}" (did you mean "{suggestions[0]}"?)'
+    return f'unknown field "{key}"'
+
+
+def collect_unknown_field_issues(
+    instance: BaseModel,
+    *,
+    path: str,
+    text: str,
+    max_errors: int | None,
+) -> list[ValidationIssue]:
+    unknown_fields = [
+        (owner, location)
+        for owner, location in iter_extra_fields(instance)
+        if location[-1] not in ALLOWED_EXTRA_FIELDS.get(type(owner), frozenset())
+    ]
+    if not unknown_fields:
+        return []
+
+    shown_fields = unknown_fields if max_errors is None else unknown_fields[:max_errors]
+    path_lines = JSONPathLineMapper(text).parse()
+    issues = [
+        ValidationIssue(
+            path=path,
+            line=get_error_line(location, path_lines),
+            location=format_location(location),
+            message=unknown_field_message(owner, str(location[-1])),
+        )
+        for owner, location in shown_fields
+    ]
+
+    hidden_fields = len(unknown_fields) - len(shown_fields)
+    if hidden_fields > 0:
+        issues.append(
+            ValidationIssue(
+                path=path,
+                location="<summary>",
+                message=f"{hidden_fields} more error(s) hidden; use --all-errors to show all",
+            )
+        )
+    return issues
+
+
 def escape_github_annotation(value: str) -> str:
     return value.replace("%", "%25").replace("\r", "%0D").replace("\n", "%0A")
 
@@ -177,9 +321,12 @@ def emit_github_annotation(issue: ValidationIssue) -> None:
 
 
 def collect_file_issues(path: Path, model: Model, max_errors_per_file: int | None) -> list[ValidationIssue]:
+    enable_extra_collection()
+
     rel_path = path.as_posix()
     try:
-        model.model_validate(json_input(str(path)))
+        text = path.read_text()
+        data = json.loads(text)
     except json.JSONDecodeError as e:
         return [
             ValidationIssue(
@@ -189,10 +336,12 @@ def collect_file_issues(path: Path, model: Model, max_errors_per_file: int | Non
                 message=f"invalid JSON: {e.msg}",
             )
         ]
+    try:
+        instance = model.model_validate(data)
     except ValidationError as e:
         validation_errors = e.errors()
         shown_errors = validation_errors[:max_errors_per_file]
-        path_lines = JSONPathLineMapper(path.read_text()).parse() if shown_errors else {}
+        path_lines = JSONPathLineMapper(text).parse() if shown_errors else {}
         issues = [
             ValidationIssue(
                 path=rel_path,
@@ -213,7 +362,12 @@ def collect_file_issues(path: Path, model: Model, max_errors_per_file: int | Non
             )
         return issues
 
-    return []
+    return collect_unknown_field_issues(
+        instance,
+        path=rel_path,
+        text=text,
+        max_errors=max_errors_per_file,
+    )
 
 
 def report_issues(issues: list[ValidationIssue], *, github_annotations: bool) -> None:
@@ -266,7 +420,11 @@ def validate_data(
     report_json: Path | None,
     github_annotations: bool | None,
 ):
-    """Validate config.json, run.json, and team.json files under DATA_DIRS.
+    """Validate contest JSON files under DATA_DIRS.
+
+    Checks config.json, run.json, team.json, seat_map.json, and
+    organizations.json against the xcpcio models, including fields that the
+    models do not know about.
 
     If no DATA_DIRS are given, validates the default ./data directory.
     """
@@ -275,9 +433,7 @@ def validate_data(
     invalid_files = 0
     issues: list[ValidationIssue] = []
     output_limit = None if all_errors else max_errors_per_file
-    use_annotations = (
-        bool(os.environ.get("GITHUB_ACTIONS")) if github_annotations is None else github_annotations
-    )
+    use_annotations = bool(os.environ.get("GITHUB_ACTIONS")) if github_annotations is None else github_annotations
 
     for data_dir in dirs:
         for path, model in iter_target_files(data_dir):
