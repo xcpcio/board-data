@@ -47,5 +47,8 @@
   "penalty": 1200,
   "options": {
     "enable_organization": true
+  },
+  "team": {
+    "url": "../shanghai/team.json"
   }
 }

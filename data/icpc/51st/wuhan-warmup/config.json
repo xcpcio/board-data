@@ -61,7 +61,10 @@
     "enable_organization": true,
     "submission_timestamp_unit": "millisecond"
   },
+  "team": {
+    "url": "../wuhan/team.json"
+  },
   "organizations": {
-    "url": "organizations.json"
+    "url": "../wuhan/organizations.json"
   }
 }

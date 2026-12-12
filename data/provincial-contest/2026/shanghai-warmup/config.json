@@ -48,7 +48,10 @@
       "mime": "image/png"
     }
   },
+  "team": {
+    "url": "../shanghai/team.json"
+  },
   "organizations": {
-    "url": "organizations.json"
+    "url": "../shanghai/organizations.json"
   }
 }

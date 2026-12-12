@@ -67,7 +67,10 @@
       "height": 320
     }
   },
+  "team": {
+    "url": "../hongkong/team.json"
+  },
   "organizations": {
-    "url": "organizations.json"
+    "url": "../hongkong/organizations.json"
   }
 }

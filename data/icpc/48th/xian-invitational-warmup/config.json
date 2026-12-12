@@ -46,7 +46,10 @@
   "options": {
     "enable_organization": true
   },
+  "team": {
+    "url": "../xian-invitational/team.json"
+  },
   "organizations": {
-    "url": "organizations.json"
+    "url": "../xian-invitational/organizations.json"
   }
 }

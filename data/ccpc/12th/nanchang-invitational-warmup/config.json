@@ -62,7 +62,10 @@
     "enable_organization": true,
     "submission_timestamp_unit": "millisecond"
   },
+  "team": {
+    "url": "../nanchang-invitational/team.json"
+  },
   "organizations": {
-    "url": "organizations.json"
+    "url": "../nanchang-invitational/organizations.json"
   }
 }

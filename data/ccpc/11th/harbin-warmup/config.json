@@ -56,5 +56,8 @@
     "calculation_of_penalty": "accumulate_in_seconds_and_finally_to_the_minute",
     "submission_timestamp_unit": "millisecond",
     "enable_organization": true
+  },
+  "team": {
+    "url": "../harbin/team.json"
   }
 }

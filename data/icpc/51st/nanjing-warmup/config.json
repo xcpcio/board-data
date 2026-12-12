@@ -70,10 +70,13 @@
       "url": "https://r2.xcpcio.com/images/icpc/51st/nanjing/organizations/${organization_id}.png"
     }
   },
+  "team": {
+    "url": "../nanjing/team.json"
+  },
   "organizations": {
-    "url": "organizations.json"
+    "url": "../nanjing/organizations.json"
   },
   "seat_map": {
-    "url": "seat_map.json"
+    "url": "../nanjing/seat_map.json"
   }
 }

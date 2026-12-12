@@ -67,7 +67,10 @@
     "enable_organization": true,
     "submission_timestamp_unit": "millisecond"
   },
+  "team": {
+    "url": "../chengdu/team.json"
+  },
   "organizations": {
-    "url": "organizations.json"
+    "url": "../chengdu/organizations.json"
   }
 }
