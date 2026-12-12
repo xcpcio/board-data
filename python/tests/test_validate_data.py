@@ -133,14 +133,23 @@ def test_accepts_arbitrary_dict_keys(tmp_path):
     assert collect_file_issues(path, Contest, None) == []
 
 
-def test_accepts_known_legacy_submission_field(tmp_path):
+def test_accepts_submission_id_field(tmp_path):
     path = write_json(
         tmp_path,
         "run.json",
-        [{"submission_id": "s1", "team_id": "t1", "problem_id": "0", "timestamp": 1}],
+        [{"id": "s1", "team_id": "t1", "problem_id": "0", "timestamp": 1}],
     )
 
     assert collect_file_issues(path, Submissions, None) == []
+
+
+def test_rejects_legacy_submission_id_field(tmp_path):
+    path = write_json(tmp_path, "run.json", [{"submission_id": "s1", "team_id": "t1"}])
+
+    issues = collect_file_issues(path, Submissions, None)
+
+    assert locations(issues) == ["[0].submission_id"]
+    assert 'unknown field "submission_id"' in issues[0].message
 
 
 def test_rejects_unknown_submission_field(tmp_path):
