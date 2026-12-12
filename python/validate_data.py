@@ -53,7 +53,6 @@ ALLOWED_EXTRA_FIELDS: dict[type[BaseModel], frozenset[str]] = {
             "official",
             "unofficial",
             "girl",
-            "coach",
             # contest-specific boolean flags normalised into `group`
             "undergraduate",
             "vocational",
