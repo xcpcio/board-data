@@ -38,21 +38,13 @@ def locations(issues) -> list[str]:
     return [issue.location for issue in issues]
 
 
-def test_accepts_known_legacy_team_fields(tmp_path):
-    path = write_json(
-        tmp_path,
-        "team.json",
-        [
-            {
-                "id": "t1",
-                "team_name": "Team 1",
-                "coaches": "Coach",
-                "group": ["official", "girl", "undergraduate"],
-            }
-        ],
-    )
+def test_rejects_legacy_team_name_field(tmp_path):
+    path = write_json(tmp_path, "team.json", [{"id": "t1", "team_name": "Team 1"}])
 
-    assert collect_file_issues(path, Teams, None) == []
+    issues = collect_file_issues(path, Teams, None)
+
+    assert locations(issues) == ["[0].team_name"]
+    assert 'unknown field "team_name"' in issues[0].message
 
 
 def test_rejects_legacy_team_id_field(tmp_path):
