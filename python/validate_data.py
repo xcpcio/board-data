@@ -16,7 +16,7 @@ from typing import Iterable
 import click
 import xcpcio.types as xcpcio_types
 from pydantic import BaseModel, ConfigDict, RootModel, ValidationError
-from xcpcio.types import Contest, Organizations, SeatMap, Submission, Submissions, Team, Teams
+from xcpcio.types import Contest, Organizations, SeatMap, Submissions, Team, Teams
 
 Model = type[BaseModel]
 Location = tuple[int | str, ...]
@@ -70,7 +70,6 @@ ALLOWED_EXTRA_FIELDS: dict[type[BaseModel], frozenset[str]] = {
             "girls",
         }
     ),
-    Submission: frozenset({"submission_id"}),
 }
 
 
