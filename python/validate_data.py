@@ -16,7 +16,7 @@ from typing import Iterable
 import click
 import xcpcio.types as xcpcio_types
 from pydantic import BaseModel, ConfigDict, RootModel, ValidationError
-from xcpcio.types import Contest, Organizations, SeatMap, Submissions, Team, Teams
+from xcpcio.types import Contest, Organizations, SeatMap, Submissions, Teams
 
 Model = type[BaseModel]
 Location = tuple[int | str, ...]
@@ -43,12 +43,6 @@ ALLOWED_EXTRA_FIELDS: dict[type[BaseModel], frozenset[str]] = {
     Contest: frozenset(
         {
             "link",  # legacy metadata, not consumed by the board
-        }
-    ),
-    Team: frozenset(
-        {
-            # legacy alias normalised by @xcpcio/core createTeam()
-            "team_name",
         }
     ),
 }
