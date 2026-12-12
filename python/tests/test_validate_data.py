@@ -148,12 +148,20 @@ def test_accepts_known_legacy_contest_fields(tmp_path):
         "config.json",
         {
             "contest_name": "Test",
-            "problem_quantity": 3,
             "link": {"homepage": "https://example.com"},
         },
     )
 
     assert collect_file_issues(path, Contest, None) == []
+
+
+def test_rejects_legacy_problem_quantity_field(tmp_path):
+    path = write_json(tmp_path, "config.json", {"contest_name": "Test", "problem_quantity": 3})
+
+    issues = collect_file_issues(path, Contest, None)
+
+    assert locations(issues) == ["problem_quantity"]
+    assert 'did you mean "problem_id"' in issues[0].message
 
 
 def test_rejects_unknown_contest_field(tmp_path):
