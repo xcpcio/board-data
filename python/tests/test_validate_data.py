@@ -153,7 +153,7 @@ def test_rejects_legacy_problem_quantity_field(tmp_path):
     issues = collect_file_issues(path, Contest, None)
 
     assert locations(issues) == ["problem_quantity"]
-    assert 'did you mean "problem_id"' in issues[0].message
+    assert 'unknown field "problem_quantity"' in issues[0].message
 
 
 def test_rejects_unknown_contest_field(tmp_path):
@@ -162,7 +162,7 @@ def test_rejects_unknown_contest_field(tmp_path):
     issues = collect_file_issues(path, Contest, None)
 
     assert locations(issues) == ["problem_qty"]
-    assert 'did you mean "problem_id"' in issues[0].message
+    assert 'unknown field "problem_qty"' in issues[0].message
 
 
 def test_accepts_arbitrary_dict_keys(tmp_path):
